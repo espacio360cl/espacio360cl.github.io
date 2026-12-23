@@ -87,4 +87,10 @@ await writeFile(OUT + "rss.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<rss v
 await writeFile(OUT + "robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\nSitemap: ${BASE}noticias-sitemap.xml\n`);
 await writeFile(OUT + CLAVE + ".txt", CLAVE);
 const pub = ((S.publicidad || {}).adsense || "").match(/^ca-(pub-\d+)$/); if (pub) await writeFile(OUT + "ads.txt", `google.com, ${pub[1]}, DIRECT, f08c47fec0942fa0\n`);
+// Marca de versión: así nadie ve una mezcla de archivos viejos y nuevos guardados en su navegador
+const V = Date.now().toString(36);
+for (const f of ["index.html", "acerca.html", "articulos/index.html", ...TODO.map(p => p.ruta)]) {
+  const h = await readFile(OUT + f, "utf8");
+  await writeFile(OUT + f, h.replace(/(<script src="(?:\.\.\/)?[\w-]+\.js)"/g, `$1?v=${V}"`).replace(/(href="(?:\.\.\/)?pagina\.css)"/g, `$1?v=${V}"`));
+}
 console.log("Páginas:", ART.length, "artículos y", PAI.length, "países");
