@@ -1,0 +1,922 @@
+{
+ "petroleo-mar": {
+  "src": "img/petroleo-mar.jpg",
+  "archivo": "Iwafune-oki oil platform in Japan.jpg",
+  "alt": "Plataforma petrolera en el mar de Japón",
+  "temas": "petróleo, energía, gas, mar",
+  "autor": "tsuda",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Iwafune-oki_oil_platform_in_Japan.jpg"
+ },
+ "codigo": {
+  "src": "img/codigo.jpg",
+  "archivo": "Code on computer monitor (Unsplash).jpg",
+  "alt": "Código de programación en una pantalla",
+  "temas": "tecnología, programación, inteligencia artificial, ciberseguridad",
+  "autor": "Markus Spiske markusspiske",
+  "licencia": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
+ },
+ "dolares": {
+  "src": "img/dolares.jpg",
+  "archivo": "1 dollar bill.jpg",
+  "alt": "Billetes de un dólar",
+  "temas": "dólar, finanzas, Estados Unidos, inflación, deuda",
+  "autor": "Pictures of Money",
+  "licencia": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:1_dollar_bill.jpg"
+ },
+ "euros": {
+  "src": "img/euros.jpg",
+  "archivo": "Euro-Geld auf Scheinen und Banknoten - 1 Euro Fokus mit Stapel.jpg",
+  "alt": "Monedas y billetes de euro",
+  "temas": "euro, Europa, finanzas, inflación, comercio",
+  "autor": "Christoph Scholz",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Euro-Geld_auf_Scheinen_und_Banknoten_-_1_Euro_Fokus_mit_Stapel.jpg"
+ },
+ "bolsa": {
+  "src": "img/bolsa.jpg",
+  "archivo": "Wall Street - New York Stock Exchange.jpg",
+  "alt": "Bolsa de Nueva York, en Wall Street",
+  "temas": "bolsa, acciones, mercados, inversión, Estados Unidos",
+  "autor": "Carlos Delgado",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg"
+ },
+ "capitolio": {
+  "src": "img/capitolio.jpg",
+  "archivo": "US Capitol and Grant Memorial.JPG",
+  "alt": "Capitolio de Estados Unidos, en Washington",
+  "temas": "Congreso de Estados Unidos, leyes, política",
+  "autor": "Martin Falbisoner",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:US_Capitol_and_Grant_Memorial.JPG"
+ },
+ "casa-blanca": {
+  "src": "img/casa-blanca.jpg",
+  "archivo": "The White House from North Lawn - panoramio.jpg",
+  "alt": "La Casa Blanca, en Washington",
+  "temas": "Estados Unidos, presidencia, política, sanciones",
+  "autor": "Aaron Zhu",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:The_White_House_from_North_Lawn_-_panoramio.jpg"
+ },
+ "kremlin": {
+  "src": "img/kremlin.jpg",
+  "archivo": "Moscow - 2025 - General view of the Kremlin embankment1.jpg",
+  "alt": "El Kremlin, en Moscú",
+  "temas": "Rusia, política, geopolítica",
+  "autor": "Юрий Д.К.",
+  "licencia": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Moscow_-_2025_-_General_view_of_the_Kremlin_embankment1.jpg"
+ },
+ "la-moneda": {
+  "src": "img/la-moneda.jpg",
+  "archivo": "Palacio de la Moneda. Santiago de Chile.jpg",
+  "alt": "Palacio de La Moneda, en Santiago",
+  "temas": "Chile, gobierno, política, presidencia",
+  "autor": "Chofaska",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Moneda._Santiago_de_Chile.jpg"
+ },
+ "congreso-chile": {
+  "src": "img/congreso-chile.jpg",
+  "archivo": "Edificio del Congreso Nacional, Valparaíso 20230903 01.jpg",
+  "alt": "Congreso Nacional de Chile, en Valparaíso",
+  "temas": "Chile, leyes, Congreso, política",
+  "autor": "Carlos Figueroa Rojas",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Edificio_del_Congreso_Nacional,_Valpara%C3%ADso_20230903_01.jpg"
+ },
+ "bandera-india": {
+  "src": "img/bandera-india.jpg",
+  "archivo": "The waving Indian flag.jpg",
+  "alt": "Bandera de India",
+  "temas": "India, política, diplomacia",
+  "autor": "Sisheer Philip",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:The_waving_Indian_flag.jpg"
+ },
+ "brasilia": {
+  "src": "img/brasilia.jpg",
+  "archivo": "Congresso do Brasil.jpg",
+  "alt": "Congreso Nacional de Brasil, en Brasilia",
+  "temas": "Brasil, política, leyes",
+  "autor": "P - A - S",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Congresso_do_Brasil.jpg"
+ },
+ "cobre": {
+  "src": "img/cobre.jpg",
+  "archivo": "Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 110-112 PAN.JPG",
+  "alt": "Mina de cobre de Chuquicamata, en Chile",
+  "temas": "cobre, minería, Chile, Codelco",
+  "autor": "Diego Delso",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Mina_de_Chuquicamata,_Calama,_Chile,_2016-02-01,_DD_110-112_PAN.JPG"
+ },
+ "cobre-camiones": {
+  "src": "img/cobre-camiones.jpg",
+  "archivo": "Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 125.JPG",
+  "alt": "Camiones en la mina de Chuquicamata, en Chile",
+  "temas": "cobre, minería, Chile, camiones",
+  "autor": "Diego Delso",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Mina_de_Chuquicamata,_Calama,_Chile,_2016-02-01,_DD_125.JPG"
+ },
+ "litio": {
+  "src": "img/litio.jpg",
+  "archivo": "Salar de Olaroz Lithium Mine, Argentina by Planet Labs.jpg",
+  "alt": "Piscinas de litio en el salar de Olaroz, Argentina, vistas desde el espacio",
+  "temas": "litio, minería, baterías, Argentina, salares",
+  "autor": "Planet Labs, Inc.",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Salar_de_Olaroz_Lithium_Mine,_Argentina_by_Planet_Labs.jpg"
+ },
+ "solar": {
+  "src": "img/solar.jpg",
+  "archivo": "Solar Power Plant of Brežice Hydroelectric Power Plant 08.jpg",
+  "alt": "Planta de energía solar",
+  "temas": "energía solar, renovables, clima",
+  "autor": "Janezdrilc",
+  "licencia": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Solar_Power_Plant_of_Bre%C5%BEice_Hydroelectric_Power_Plant_08.jpg"
+ },
+ "eolica": {
+  "src": "img/eolica.jpg",
+  "archivo": "Middelgrunden wind farm 2009-07-01 edit filtered.jpg",
+  "alt": "Parque eólico en el mar de Dinamarca",
+  "temas": "energía eólica, renovables, clima",
+  "autor": "Photo by Kim Hansen . Postprocessing (crop, rotation, color adjustment, dust spot removal and noise reduction) by Richar",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Middelgrunden_wind_farm_2009-07-01_edit_filtered.jpg"
+ },
+ "refineria": {
+  "src": "img/refineria.jpg",
+  "archivo": "Mina-Al-Ahmadi oil refinery night.jpg",
+  "alt": "Refinería de Mina Al-Ahmadi, en Kuwait, de noche",
+  "temas": "petróleo, refinería, Golfo Pérsico, energía",
+  "autor": "Grubb ( talk )",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Mina-Al-Ahmadi_oil_refinery_night.jpg"
+ },
+ "gas": {
+  "src": "img/gas.jpg",
+  "archivo": "Shahamah LNG carrier.jpg",
+  "alt": "Barco que transporta gas natural licuado",
+  "temas": "gas natural, GNL, energía, comercio marítimo",
+  "autor": "青空白帆",
+  "licencia": "CC BY 2.1 jp",
+  "licUrl": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Shahamah_LNG_carrier.jpg"
+ },
+ "trigo": {
+  "src": "img/trigo.jpg",
+  "archivo": "Claas combine in Denmark.jpg",
+  "alt": "Cosecha de trigo con maquinaria",
+  "temas": "agricultura, trigo, alimentos, granos",
+  "autor": "Larsz / Lars Plougmann",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Claas_combine_in_Denmark.jpg"
+ },
+ "vinedos": {
+  "src": "img/vinedos.jpg",
+  "archivo": "Chilean vineyard in Andes foothills.jpg",
+  "alt": "Viñedo chileno al pie de los Andes",
+  "temas": "vino, viñas, agricultura, Chile, Maule, exportaciones",
+  "autor": "Beatrice Murch",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Chilean_vineyard_in_Andes_foothills.jpg"
+ },
+ "frutas": {
+  "src": "img/frutas.jpg",
+  "archivo": "Bieberbach Kirschgarten-20230709-RM-171332.jpg",
+  "alt": "Huerto de cerezos",
+  "temas": "fruta, cerezas, agricultura, exportaciones",
+  "autor": "Ermell",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bieberbach_Kirschgarten-20230709-RM-171332.jpg"
+ },
+ "sequia": {
+  "src": "img/sequia.jpg",
+  "archivo": "CSIRO ScienceImage 607 Effects of Drought on the Soil.jpg",
+  "alt": "Suelo agrietado por la sequía",
+  "temas": "sequía, agua, cambio climático",
+  "autor": "Atmospheric Research, CSIRO",
+  "licencia": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_607_Effects_of_Drought_on_the_Soil.jpg"
+ },
+ "incendio": {
+  "src": "img/incendio.jpg",
+  "archivo": "Sun behind the smoke from the forest fires in Chile.jpg",
+  "alt": "El sol tras el humo de los incendios forestales en Chile",
+  "temas": "incendios forestales, Chile, emergencia",
+  "autor": "lopezlago",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sun_behind_the_smoke_from_the_forest_fires_in_Chile.jpg"
+ },
+ "inundacion": {
+  "src": "img/inundacion.jpg",
+  "archivo": "FEMA - 32096 - Cars drives though flooded street in an Oklahoma neighborhood.jpg",
+  "alt": "Autos en una calle inundada",
+  "temas": "inundación, lluvias, emergencia, clima",
+  "autor": "Marvin Nauman",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:FEMA_-_32096_-_Cars_drives_though_flooded_street_in_an_Oklahoma_neighborhood.jpg"
+ },
+ "glaciar": {
+  "src": "img/glaciar.jpg",
+  "archivo": "Perito Moreno Glacier Patagonia Argentina Luca Galuzzi 2005.JPG",
+  "alt": "Glaciar Perito Moreno, en la Patagonia argentina",
+  "temas": "glaciares, Patagonia, Argentina, cambio climático",
+  "autor": "Luca Galuzzi ( Lucag )",
+  "licencia": "CC BY-SA 2.5",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG"
+ },
+ "antartica": {
+  "src": "img/antartica.jpg",
+  "archivo": "00 0444 Table iceberg, Antarctica.jpg",
+  "alt": "Témpano en la Antártica",
+  "temas": "Antártica, hielo, cambio climático, ciencia",
+  "autor": "W. Bulach",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:00_0444_Table_iceberg,_Antarctica.jpg"
+ },
+ "cohete": {
+  "src": "img/cohete.jpg",
+  "archivo": "Third Falcon 9 climb up from Launch Pad 40.jpg",
+  "alt": "Despegue de un cohete Falcon 9",
+  "temas": "espacio, cohetes, NASA, tecnología",
+  "autor": "NASA/Rick Wetherington, Tim Powers and Tim Terry",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Third_Falcon_9_climb_up_from_Launch_Pad_40.jpg"
+ },
+ "estacion-espacial": {
+  "src": "img/estacion-espacial.jpg",
+  "archivo": "ISS March 2009.jpg",
+  "alt": "Estación Espacial Internacional sobre la Tierra",
+  "temas": "espacio, astronautas, ciencia",
+  "autor": "National Aeronautics and Space Administration",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:ISS_March_2009.jpg"
+ },
+ "genetica": {
+  "src": "img/genetica.jpg",
+  "archivo": "APHIS-Moore Air Base in Texas-Plant Protection and Quarantine Science and Technology Insect Management and Molecular Diagnostics Laboratory (20230621-CDP-APHIS-0577).jpg",
+  "alt": "Muestras en un laboratorio de biología molecular",
+  "temas": "genética, ADN, biología, medicina, ciencia",
+  "autor": "USDAgov",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:APHIS-Moore_Air_Base_in_Texas-Plant_Protection_and_Quarantine_Science_and_Technology_Insect_Management_and_Molecular_Diagnostics_Laboratory_(20230621-CDP-APHIS-0577).jpg"
+ },
+ "robot": {
+  "src": "img/robot.jpg",
+  "archivo": "Robot arm handles an assay plate.jpg",
+  "alt": "Brazo robótico en un laboratorio",
+  "temas": "robots, automatización, industria, tecnología",
+  "autor": "National Institute of Allergy and Infectious Diseases",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Robot_arm_handles_an_assay_plate.jpg"
+ },
+ "hospital": {
+  "src": "img/hospital.jpg",
+  "archivo": "Dülmen, Kapelle des Franz-Hospitals -- 2012 -- 8117.jpg",
+  "alt": "Edificio de un hospital en Alemania",
+  "temas": "salud, hospitales",
+  "autor": "Dietmar Rabich",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kapelle_des_Franz-Hospitals_--_2012_--_8117.jpg"
+ },
+ "universidad": {
+  "src": "img/universidad.jpg",
+  "archivo": "Lecture Hall TH325 at Brock University.jpg",
+  "alt": "Auditorio de una universidad",
+  "temas": "universidad, educación superior",
+  "autor": "AvroInterceptor",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lecture_Hall_TH325_at_Brock_University.jpg"
+ },
+ "la-haya": {
+  "src": "img/la-haya.jpg",
+  "archivo": "International Court of Justice HQ 2006.jpg",
+  "alt": "Corte Internacional de Justicia, en La Haya",
+  "temas": "justicia, derecho internacional, tratados, tribunales",
+  "autor": "International Court of Justice ; originally uploaded by Yeu Ninje at en.wikipedia .",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:International_Court_of_Justice_HQ_2006.jpg"
+ },
+ "pekin": {
+  "src": "img/pekin.jpg",
+  "archivo": "Great Hall of the People (20200825114146).jpg",
+  "alt": "Gran Salón del Pueblo, en Pekín",
+  "temas": "China, política, gobierno",
+  "autor": "N509FZ",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(20200825114146).jpg"
+ },
+ "tiananmen": {
+  "src": "img/tiananmen.jpg",
+  "archivo": "Tiananmen Square, Beijing, China 1988 (1).jpg",
+  "alt": "Plaza de Tiananmén, en Pekín, en 1988",
+  "temas": "China, historia, banderas",
+  "autor": "Derzsi Elekes Andor",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Tiananmen_Square,_Beijing,_China_1988_(1).jpg"
+ },
+ "shanghai": {
+  "src": "img/shanghai.jpg",
+  "archivo": "2008 Shanghai Pudong skyline 03.jpg",
+  "alt": "Distrito financiero de Shanghái",
+  "temas": "China, economía, comercio, finanzas",
+  "autor": "Nicholas Hartmann",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:2008_Shanghai_Pudong_skyline_03.jpg"
+ },
+ "tokio": {
+  "src": "img/tokio.jpg",
+  "archivo": "Minato City, Tokyo, Japan.jpg",
+  "alt": "Vista de Tokio",
+  "temas": "Japón, economía, Asia",
+  "autor": "David Kernan",
+  "licencia": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Minato_City,_Tokyo,_Japan.jpg"
+ },
+ "seul": {
+  "src": "img/seul.jpg",
+  "archivo": "Seoul View 2017.jpg",
+  "alt": "Vista de Seúl",
+  "temas": "Corea del Sur, Asia",
+  "autor": "Anthony Surace",
+  "licencia": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Seoul_View_2017.jpg"
+ },
+ "taipei": {
+  "src": "img/taipei.jpg",
+  "archivo": "Taipei skyline 2014.jpg",
+  "alt": "Vista de Taipéi",
+  "temas": "Taiwán, chips, Asia",
+  "autor": "Andrew Van Ova",
+  "licencia": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Taipei_skyline_2014.jpg"
+ },
+ "teheran": {
+  "src": "img/teheran.jpg",
+  "archivo": "North of Tehran Skyline view.jpg",
+  "alt": "Vista del norte de Teherán",
+  "temas": "Irán, Medio Oriente",
+  "autor": "Ninara from Helsinki, Finland",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg"
+ },
+ "jerusalen": {
+  "src": "img/jerusalen.jpg",
+  "archivo": "Rooftops of the Old City of Jerusalem 2.jpg",
+  "alt": "Ciudad Vieja de Jerusalén",
+  "temas": "Israel, Palestina, Medio Oriente, religión",
+  "autor": "Askii",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Rooftops_of_the_Old_City_of_Jerusalem_2.jpg"
+ },
+ "gaza": {
+  "src": "img/gaza.jpg",
+  "archivo": "أنقاض المباني المدمرة في شارع الثورة، مدينة غزة خلال حرب 23-25.jpg",
+  "alt": "Edificios destruidos en la ciudad de Gaza",
+  "temas": "Gaza, guerra, Palestina, Medio Oriente",
+  "autor": "Hla.bashbash",
+  "licencia": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:%D8%A3%D9%86%D9%82%D8%A7%D8%B6_%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D9%85%D8%AF%D9%85%D8%B1%D8%A9_%D9%81%D9%8A_%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9%D8%8C_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%BA%D8%B2%D8%A9_%D8%AE%D9%84%D8%A7%D9%84_%D8%AD%D8%B1%D8%A8_23-25.jpg"
+ },
+ "nairobi": {
+  "src": "img/nairobi.jpg",
+  "archivo": "Skyline of Nairobi 06.jpg",
+  "alt": "Vista de Nairobi, Kenia",
+  "temas": "África, Kenia, economía",
+  "autor": "Cynthia Omondi",
+  "licencia": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Skyline_of_Nairobi_06.jpg"
+ },
+ "sudafrica": {
+  "src": "img/sudafrica.jpg",
+  "archivo": "Cape Town City Bowl and Table Mountain at dawn.jpg",
+  "alt": "Ciudad del Cabo, Sudáfrica",
+  "temas": "África, Sudáfrica",
+  "autor": "Daniel Case",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Cape_Town_City_Bowl_and_Table_Mountain_at_dawn.jpg"
+ },
+ "mexico": {
+  "src": "img/mexico.jpg",
+  "archivo": "Mexico City Reforma skyline (cropped).jpg",
+  "alt": "Ciudad de México",
+  "temas": "México, América Latina",
+  "autor": "Jonathan Salvador",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Mexico_City_Reforma_skyline_(cropped).jpg"
+ },
+ "bogota": {
+  "src": "img/bogota.jpg",
+  "archivo": "Bogotá, Santa Fe, 2023-06 CN-02.jpg",
+  "alt": "Centro de Bogotá",
+  "temas": "Colombia, América Latina",
+  "autor": "Steffen Schmitz ( more photos )",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1,_Santa_Fe,_2023-06_CN-02.jpg"
+ },
+ "lima": {
+  "src": "img/lima.jpg",
+  "archivo": "Peru - Lima 104 - evening light over Limas gorgeous coast (7012752445).jpg",
+  "alt": "Costa de Lima",
+  "temas": "Perú, América Latina",
+  "autor": "McKay Savage from London, UK",
+  "licencia": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Peru_-_Lima_104_-_evening_light_over_Limas_gorgeous_coast_(7012752445).jpg"
+ },
+ "la-paz": {
+  "src": "img/la-paz.jpg",
+  "archivo": "La Paz a Illimani - panoramio.jpg",
+  "alt": "La Paz y el nevado Illimani",
+  "temas": "Bolivia, América Latina",
+  "autor": "Pavel Špindler",
+  "licencia": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:La_Paz_a_Illimani_-_panoramio.jpg"
+ },
+ "caracas": {
+  "src": "img/caracas.jpg",
+  "archivo": "Panoramic view of Caracas 3.jpg",
+  "alt": "Vista de Caracas",
+  "temas": "Venezuela, América Latina",
+  "autor": "Wilfredo Rodríguez (Wilfredor)",
+  "licencia": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Caracas_3.jpg"
+ },
+ "londres": {
+  "src": "img/londres.jpg",
+  "archivo": "At London 2025 566 - Westminster Bridge with Palace of Westminster .jpg",
+  "alt": "Parlamento británico, en Londres",
+  "temas": "Reino Unido, política, leyes",
+  "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:At_London_2025_566_-_Westminster_Bridge_with_Palace_of_Westminster_.jpg"
+ },
+ "berlin": {
+  "src": "img/berlin.jpg",
+  "archivo": "Reichstagsgebäude von Westen.jpg",
+  "alt": "Parlamento alemán, en Berlín",
+  "temas": "Alemania, política, leyes",
+  "autor": "Jörg Braukmann",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg"
+ },
+ "madrid": {
+  "src": "img/madrid.jpg",
+  "archivo": "Congreso de los Diputados (España) 01.jpg",
+  "alt": "Congreso de los Diputados, en Madrid",
+  "temas": "España, política, leyes",
+  "autor": "Luis García ( Zaqarbal )",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_01.jpg"
+ },
+ "roma": {
+  "src": "img/roma.jpg",
+  "archivo": "Colosseum in Rome-April 2007-1- copie 2B.jpg",
+  "alt": "Coliseo de Roma",
+  "temas": "historia, arqueología, Italia, Roma",
+  "autor": "Diliff",
+  "licencia": "CC BY-SA 2.5",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg"
+ },
+ "otan": {
+  "src": "img/otan.jpg",
+  "archivo": "Finnish Flag-Raising Ceremony at NATO Headquarters (52807658997).jpg",
+  "alt": "Banderas en la sede de la OTAN, en Bruselas",
+  "temas": "OTAN, defensa, alianzas, Europa",
+  "autor": "U.S. Department of State from United States",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Finnish_Flag-Raising_Ceremony_at_NATO_Headquarters_(52807658997).jpg"
+ },
+ "libros": {
+  "src": "img/libros.jpg",
+  "archivo": "Books on library shelves, Davison Building, Royal Holloway University of London, Surrey - September 2026 - 01.jpg",
+  "alt": "Estantes de una biblioteca",
+  "temas": "libros, cultura, ciencia política, investigación, historia",
+  "autor": "Mertbiol",
+  "licencia": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Books_on_library_shelves,_Davison_Building,_Royal_Holloway_University_of_London,_Surrey_-_September_2026_-_01.jpg"
+ },
+ "escuela": {
+  "src": "img/escuela.jpg",
+  "archivo": "Today's a work day.jpg",
+  "alt": "Sala de clases vacía",
+  "temas": "educación, escuelas",
+  "autor": "Mercedes Steph",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Today%27s_a_work_day.jpg"
+ },
+ "frontera": {
+  "src": "img/frontera.jpg",
+  "archivo": "U.S - Mexico Border Wall.jpg",
+  "alt": "Muro fronterizo entre Estados Unidos y México",
+  "temas": "migración, fronteras, México, Estados Unidos",
+  "autor": "Amyyfory",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:U.S_-_Mexico_Border_Wall.jpg"
+ },
+ "emisiones": {
+  "src": "img/emisiones.jpg",
+  "archivo": "Power plant of Ptolemaida, Greece (in winter).jpg",
+  "alt": "Central eléctrica con emisión de humo, en Grecia",
+  "temas": "contaminación, emisiones, cambio climático, energía",
+  "autor": "Annatsach",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Power_plant_of_Ptolemaida,_Greece_(in_winter).jpg"
+ },
+ "amazonia": {
+  "src": "img/amazonia.jpg",
+  "archivo": "Aerial view of the Amazon Rainforest.jpg",
+  "alt": "Selva amazónica vista desde el aire",
+  "temas": "Amazonía, bosques, medio ambiente, Brasil",
+  "autor": "lubasi",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg"
+ },
+ "campo-palmeras": {
+  "src": "img/campo-palmeras.jpg",
+  "archivo": "Agricultural Farmland (15).jpg",
+  "alt": "Campo con palmeras",
+  "temas": "agricultura, palma, campo tropical",
+  "autor": "Myousry6666",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Agricultural_Farmland_(15).jpg"
+ },
+ "defensa-aerea": {
+  "src": "img/defensa-aerea.jpg",
+  "archivo": "Sun rises over Patriot missile launcher in Slovakia (7337597).jpg",
+  "alt": "Lanzador de misiles antiaéreos Patriot, en Eslovaquia",
+  "temas": "misiles, guerra, defensa, ataques",
+  "autor": "U.S. Army photo by 2nd Lt. Emily Park",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sun_rises_over_Patriot_missile_launcher_in_Slovakia_(7337597).jpg"
+ },
+ "chips": {
+  "src": "img/chips.jpg",
+  "archivo": "Silicon Wafer 20190210.jpg",
+  "alt": "Oblea de silicio con la que se fabrican los chips",
+  "temas": "semiconductores, chips, tecnología, comercio",
+  "autor": "Enrique Jiménez",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
+ },
+ "union-europea": {
+  "src": "img/union-europea.jpg",
+  "archivo": "Berlaymont building 2022.jpg",
+  "alt": "Sede de la Comisión Europea, en Bruselas",
+  "temas": "Unión Europea, política, comercio",
+  "autor": "Euro Pictures",
+  "licencia": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2022.jpg"
+ },
+ "servidores": {
+  "src": "img/servidores.jpg",
+  "archivo": "A view of the server room at The National Archives.jpg",
+  "alt": "Sala de servidores",
+  "temas": "ciberseguridad, ciberataques, internet, datos",
+  "autor": "The National Archives (UK)",
+  "licencia": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg"
+ },
+ "matematicas": {
+  "src": "img/matematicas.jpg",
+  "archivo": "Pure-mathematics-formulæ-blackboard.jpg",
+  "alt": "Fórmulas matemáticas",
+  "temas": "matemáticas, ciencia, investigación, inteligencia artificial",
+  "autor": "Wallpoper",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pure-mathematics-formul%C3%A6-blackboard.jpg"
+ },
+ "pesos-chile": {
+  "src": "img/pesos-chile.jpg",
+  "archivo": "20 Mil Pesos.jpg",
+  "alt": "Billete chileno de veinte mil pesos",
+  "temas": "Chile, economía, inflación, sueldos, recesión",
+  "autor": "Robert Motecinos Holda",
+  "licencia": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:20_Mil_Pesos.jpg"
+ },
+ "banco-central-chile": {
+  "src": "img/banco-central-chile.jpg",
+  "archivo": "Edificio del Banco Central de Chile (2007).jpg",
+  "alt": "Banco Central de Chile, en Santiago",
+  "temas": "Chile, economía, tasa de interés, inflación, IPoM",
+  "autor": "Banco Central de Chile",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Edificio_del_Banco_Central_de_Chile_(2007).jpg"
+ },
+ "boveda": {
+  "src": "img/boveda.jpg",
+  "archivo": "Bóveda del Banco Central de Chile.jpg",
+  "alt": "Bóveda del Banco Central de Chile",
+  "temas": "bancos, finanzas, reservas, ahorro",
+  "autor": "Banco Central de Chile",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:B%C3%B3veda_del_Banco_Central_de_Chile.jpg"
+ },
+ "mapocho": {
+  "src": "img/mapocho.jpg",
+  "archivo": "Canal Río Mapocho A74200420240928.jpg",
+  "alt": "Río Mapocho, en Santiago",
+  "temas": "Santiago, río, contaminación, agua",
+  "autor": "Rjcastillo",
+  "licencia": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Canal_R%C3%ADo_Mapocho_A74200420240928.jpg"
+ },
+ "mapocho-providencia": {
+  "src": "img/mapocho-providencia.jpg",
+  "archivo": "Río Mapocho, Providencia, Santiago 20230311 02.jpg",
+  "alt": "Río Mapocho a la altura de Providencia, Santiago",
+  "temas": "Santiago, río, ciudad, agua",
+  "autor": "Carlos Figueroa Rojas",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Mapocho,_Providencia,_Santiago_20230311_02.jpg"
+ },
+ "elecciones": {
+  "src": "img/elecciones.jpg",
+  "archivo": "2023 Polish parliamentary election and referendum. October 2023. Ballot box in Tomaszów Mazowiecki, Sikorskiego Street 6A.jpg",
+  "alt": "Urna con votos en una elección en Polonia",
+  "temas": "elecciones, votación, democracia, política",
+  "autor": "WrS.tm.pl",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:2023_Polish_parliamentary_election_and_referendum._October_2023._Ballot_box_in_Tomasz%C3%B3w_Mazowiecki,_Sikorskiego_Street_6A.jpg"
+ },
+ "elecciones-francia": {
+  "src": "img/elecciones-francia.jpg",
+  "archivo": "Bureau de vote de Saint-Lô - Premier tour des élections présidentielles 2022.jpg",
+  "alt": "Local de votación en Francia, en 2022",
+  "temas": "Francia, elecciones, política",
+  "autor": "Xfigpower",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bureau_de_vote_de_Saint-L%C3%B4_-_Premier_tour_des_%C3%A9lections_pr%C3%A9sidentielles_2022.jpg"
+ },
+ "ucrania": {
+  "src": "img/ucrania.jpg",
+  "archivo": "War damages in Kyiv, 15 March 2022 (12).jpg",
+  "alt": "Edificio dañado en Kiev, en marzo de 2022",
+  "temas": "Ucrania, Rusia, guerra",
+  "autor": "Kyiv City State Administration",
+  "licencia": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:War_damages_in_Kyiv,_15_March_2022_(12).jpg"
+ },
+ "cuba": {
+  "src": "img/cuba.jpg",
+  "archivo": "Havana - Cuba - 2894.jpg",
+  "alt": "Atardecer en La Habana",
+  "temas": "Cuba, Caribe, América Latina",
+  "autor": "Jorge Royan",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_2894.jpg"
+ },
+ "armada-eeuu": {
+  "src": "img/armada-eeuu.jpg",
+  "archivo": "US Navy 060420-N-9621S-004 The guided-missile cruiser USS Monterey (CG 61) conducts a fueling at sea (FAS) with the Nimitz-class aircraft carrier USS George Washington (CVN 73).jpg",
+  "alt": "Buques de la Armada de Estados Unidos",
+  "temas": "Estados Unidos, armada, ejercicios militares, defensa",
+  "autor": "U.S. Navy photo by Photographer's Mate 3rd Class Christopher Stephens",
+  "licencia": "Dominio público",
+  "licUrl": "",
+  "fuente": "https://commons.wikimedia.org/wiki/File:US_Navy_060420-N-9621S-004_The_guided-missile_cruiser_USS_Monterey_(CG_61)_conducts_a_fueling_at_sea_(FAS)_with_the_Nimitz-class_aircraft_carrier_USS_George_Washington_(CVN_73).jpg"
+ },
+ "laboratorio": {
+  "src": "img/laboratorio.jpg",
+  "archivo": "Close-up of a lab technitian adjusting a microscope glass slide.jpg",
+  "alt": "Microscopio en un laboratorio",
+  "temas": "ciencia, investigación, medicina, laboratorio",
+  "autor": "Shixart1985",
+  "licencia": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_lab_technitian_adjusting_a_microscope_glass_slide.jpg"
+ },
+ "telescopio": {
+  "src": "img/telescopio.jpg",
+  "archivo": "ESO’s Very Large Telescope (VLT) observatory at Paranal.jpg",
+  "alt": "Observatorio Paranal, en el norte de Chile",
+  "temas": "astronomía, telescopios, Chile, espacio",
+  "autor": "ESO/Y. Beletsky",
+  "licencia": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:ESO%E2%80%99s_Very_Large_Telescope_(VLT)_observatory_at_Paranal.jpg"
+ },
+ "casa-rosada": {
+  "src": "img/casa-rosada.jpg",
+  "archivo": "Casa Rosada, Buenos Aires, Argentina.jpg",
+  "alt": "Casa Rosada, en Buenos Aires",
+  "temas": "Argentina, gobierno, economía, deuda",
+  "autor": "Diego Delso",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Casa_Rosada,_Buenos_Aires,_Argentina.jpg"
+ },
+ "santiago": {
+  "src": "img/santiago.jpg",
+  "archivo": "Santiago de Chile, Desde Cerro San Cristóbal (cropped).jpg",
+  "alt": "Santiago desde el cerro San Cristóbal",
+  "temas": "Chile, Santiago, economía, ciudad",
+  "autor": "Omnespsx ( D • ES )",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Santiago_de_Chile,_Desde_Cerro_San_Crist%C3%B3bal_(cropped).jpg"
+ },
+ "puerto": {
+  "src": "img/puerto.jpg",
+  "archivo": "Port of Valparaiso.jpg",
+  "alt": "Puerto de Valparaíso",
+  "temas": "Chile, exportaciones, comercio exterior, puertos",
+  "autor": "Peretz Partensky",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Port_of_Valparaiso.jpg"
+ },
+ "contenedores": {
+  "src": "img/contenedores.jpg",
+  "archivo": "Container ship NYK Themis at the Port of Los Angeles.jpg",
+  "alt": "Barco de contenedores en el puerto de Los Ángeles, Estados Unidos",
+  "temas": "comercio internacional, aranceles, exportaciones, puertos",
+  "autor": "Downtowngal",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Container_ship_NYK_Themis_at_the_Port_of_Los_Angeles.jpg"
+ },
+ "naciones-unidas": {
+  "src": "img/naciones-unidas.jpg",
+  "archivo": "United Nations Flags - cropped.jpg",
+  "alt": "Banderas en la sede de Naciones Unidas en Ginebra",
+  "temas": "ONU, diplomacia, países, relaciones internacionales",
+  "autor": "Tom Page",
+  "licencia": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:United_Nations_Flags_-_cropped.jpg"
+ },
+ "centro-datos": {
+  "src": "img/centro-datos.jpg",
+  "archivo": "Racks Amravati Data Center.jpg",
+  "alt": "Centro de datos",
+  "temas": "inteligencia artificial, internet, nube, tecnología",
+  "autor": "PiDatacenters",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg"
+ },
+ "rio-maule": {
+  "src": "img/rio-maule.jpg",
+  "archivo": "Armerillo; Río Maule.jpg",
+  "alt": "Río Maule en Armerillo, San Clemente",
+  "temas": "Maule, río, agua, región",
+  "autor": "Bcx22",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Armerillo;_R%C3%ADo_Maule.jpg"
+ },
+ "talca": {
+  "src": "img/talca.jpg",
+  "archivo": "Plaza de Armas de Talca en 2024 04.jpg",
+  "alt": "Plaza de Armas de Talca",
+  "temas": "Maule, Talca, ciudad",
+  "autor": "TomasVial",
+  "licencia": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_Talca_en_2024_04.jpg"
+ },
+ "smog": {
+  "src": "img/smog.jpg",
+  "archivo": "Lamentable nube de smog invernal en Santiago. - panoramio.jpg",
+  "alt": "Contaminación del aire en Santiago, en invierno",
+  "temas": "contaminación, smog, aire, medio ambiente",
+  "autor": "Manuel Cañón P.",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lamentable_nube_de_smog_invernal_en_Santiago._-_panoramio.jpg"
+ },
+ "asamblea-francesa": {
+  "src": "img/asamblea-francesa.jpg",
+  "archivo": "Assemblée nationale (visite septembre 2024) 41.jpg",
+  "alt": "Asamblea Nacional de Francia, en París",
+  "temas": "Francia, parlamento, leyes, filosofía política",
+  "autor": "PanierAvide",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_nationale_(visite_septembre_2024)_41.jpg"
+ },
+ "mina-camion": {
+  "src": "img/mina-camion.jpg",
+  "archivo": "Sunrise Dam Gold Mine open pit 08.jpg",
+  "alt": "Camión cargado en una mina a cielo abierto, en Australia",
+  "temas": "minería, camiones, mina, oro, diamantes, África",
+  "autor": "Calistemon",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sunrise_Dam_Gold_Mine_open_pit_08.jpg"
+ },
+ "mina-rajo": {
+  "src": "img/mina-rajo.jpg",
+  "archivo": "Sunrise Dam Gold Mine open pit 10.jpg",
+  "alt": "Mina a cielo abierto con un camión a lo lejos, en Australia",
+  "temas": "minería, mina, rajo abierto",
+  "autor": "Calistemon",
+  "licencia": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sunrise_Dam_Gold_Mine_open_pit_10.jpg"
+ },
+ "bombay": {
+  "src": "img/bombay.jpg",
+  "archivo": "Worli skyline with BSWL (cropped).jpg",
+  "alt": "Bombay, India",
+  "temas": "India, economía, ciudad",
+  "autor": "Woodysworldtv",
+  "licencia": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Worli_skyline_with_BSWL_(cropped).jpg"
+ },
+ "dakar": {
+  "src": "img/dakar.jpg",
+  "archivo": "Pointe des Almadies - Senegal.jpg",
+  "alt": "Punta de las Almadías, en Dakar",
+  "temas": "Senegal, África, costa",
+  "autor": "Jeff Attaway",
+  "licencia": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pointe_des_Almadies_-_Senegal.jpg"
+ }
+}
