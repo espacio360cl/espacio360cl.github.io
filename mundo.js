@@ -173,5 +173,6 @@ async function iniciar() {
 }
 document.querySelector('[data-tab="mundo"]').addEventListener("click", iniciar);
 window.abrirPais = a => { document.querySelector('[data-tab="mundo"]').click(); iniciar().then(() => elegir(a)); };
+{ const a = (new URLSearchParams(location.search).get("pais") || "").toUpperCase(); if (porA[a] != null) window.abrirPais(a); } // enlace directo: ?pais=IN#mapas
 addEventListener("claude:export", e => cargado && e.detail.setRows("#mapaMu", lista.map(a => ({ "País": nombre(a), "Población": (pob(a) || [])[0] ?? "", "PIB por persona": (pibpc(a) || [])[0] ?? "", "Crecimiento 5 años (%)": crec5(a) ?? "" }))));
 }

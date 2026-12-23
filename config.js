@@ -6,7 +6,7 @@
 
 window.SITIO = {
   nombre: "Espacio 360",
-  lema: "Una mirada en 360 grados: noticias desde Maule hacia el mundo",
+  lema: "Una mirada en 360 grados. Noticias desde el Maule hacia el mundo.",
   autor: "José San Martín Bustos",
   autorDescripcion:
     "Administrador público en formación, mención Ciencia Política (Universidad de Concepción). " +
@@ -26,6 +26,12 @@ window.SITIO = {
     aporteExterior: "", // Ko-fi, Buy Me a Coffee u otro, para personas de otros países
     correo: "",         // correo público para auspicios y encargos de estudios
     libros: [],         // con tu enlace de afiliado: { titulo: "", autor: "", url: "" }
+  },
+
+  // PUBLICIDAD. Mientras esté vacío, no se ve ningún aviso.
+  publicidad: {
+    adsense: "",  // código de Google AdSense, ej.: "ca-pub-1234567890123456"
+    bloques: [],  // avisos con tu enlace de afiliado: { marca: "", titulo: "", texto: "", url: "", imagen: "", temas: [] }
   },
 
   // Canal de YouTube del podcast. "canal" es el ID que empieza con UC

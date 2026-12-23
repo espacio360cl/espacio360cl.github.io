@@ -3,11 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Espacio 360</title>
+<title>Espacio 360: noticias y análisis desde el Maule hacia el mundo</title>
 <meta name="claude:search" content="Espacio 360, portal panóptico de noticias, actualidad, música, estudios, indicadores y análisis sobre análisis internacional, geopolítica, diplomacia, ciencia política, filosofía política, historia, arqueología, economía y comercio exterior, tecnología e IA y medio ambiente, con foco en la Región del Maule. Incluye titulares de BBC News Mundo, DW, France 24, El País, RT y Sonar FM, filtrables por tema y enlazados a la nota original; estadísticas del Censo 2024 e indicadores diarios del Maule en barras y tarjetas; un mapa interactivo de las 30 comunas del Maule coloreable por provincia, distrito o densidad, otro de las 16 regiones de Chile con el Censo 2024 y un mapa mundial con la ficha de cada país (población, economía, socios comerciales, recursos, productividad, ciencia y tendencias) y de sus regiones; una sección de podcast en video; una radio con un canal de rock (años 60, 70, 90 y 2000) y otro de música electrónica y un acceso a una app para aprender inglés y chino funcional. Diseño editorial tipo revista digital, con bandas gris pizarra y acentos verde kelly.">
 <meta name="description" content="Noticias, análisis político, geopolítica, economía, ciencia y tecnología. Del Maule a Chile y al mundo, con datos, mapas interactivos y radio.">
-<meta property="og:title" content="Espacio 360">
-<meta property="og:description" content="Una mirada en 360 grados: noticias desde Maule hacia el mundo. Análisis, datos, mapas y radio.">
+<meta property="og:title" content="Espacio 360"><meta property="og:site_name" content="Espacio 360">
+<link rel="canonical" href="https://espacio360cl.github.io/">
+<meta name="robots" content="max-image-preview:large">
+<link rel="alternate" type="application/rss+xml" title="Espacio 360" href="rss.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://espacio360cl.github.io/#sitio","name":"Espacio 360","url":"https://espacio360cl.github.io/","inLanguage":"es-CL","publisher":{"@id":"https://espacio360cl.github.io/#medio"}},{"@type":"NewsMediaOrganization","@id":"https://espacio360cl.github.io/#medio","name":"Espacio 360","url":"https://espacio360cl.github.io/","logo":"https://espacio360cl.github.io/marca/icono-512.png","description":"Una mirada en 360 grados. Noticias desde el Maule hacia el mundo.","founder":{"@type":"Person","name":"José San Martín Bustos"}}]}</script>
+<meta property="og:description" content="Una mirada en 360 grados. Noticias desde el Maule hacia el mundo.">
 <meta property="og:type" content="website"><meta property="og:locale" content="es_CL">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="marca/icono.svg" type="image/svg+xml">
@@ -41,23 +45,27 @@ button,select{font:inherit;color:inherit}
 
 <style>
 header{position:sticky;top:0;z-index:20;background:var(--fondo2);color:#fff;border-bottom:1px solid #ffffff1f}
-header .wrap{display:flex;align-items:center;gap:16px;height:64px}
+header .wrap{display:flex;align-items:center;gap:16px;height:64px;max-width:none;padding:0 clamp(12px,2.2vw,32px);position:relative}
 .marca{display:flex;align-items:center;gap:10px;font-size:21px;text-decoration:none;letter-spacing:-.01em;flex:none}.marca b{font-weight:800}.marca svg{width:46px;height:27px}
 nav{display:flex;gap:4px;flex:1}
 nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px;color:#d3dde1;white-space:nowrap}
 nav a:hover{background:#ffffff14;color:#fff}
-#btnRadio{background:var(--acento);color:var(--tinta-acento);flex:none}
-#btnRadio[aria-expanded=true]{background:#dfdfdf}
-.ondas{display:inline-flex;gap:2px;align-items:flex-end;height:14px}
+#mus{display:flex;align-items:center;flex:none;background:var(--acento);color:var(--tinta-acento);border-radius:999px;height:44px;max-width:min(320px,30vw)}
+#mus button{height:44px;border:0;background:transparent;color:inherit;cursor:pointer;font-weight:700;display:flex;align-items:center;gap:9px;border-radius:999px}
+#mPlay{width:44px;justify-content:center;flex:none}#mPlay svg{width:18px;height:18px}
+#btnRadio{padding:0 16px;min-width:0}#mus.suena #btnRadio{padding-left:2px}
+#mTit{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+#btnRadio .fl{flex:none;width:12px;height:12px;transition:transform .2s}#btnRadio[aria-expanded=true] .fl{transform:rotate(180deg)}
+.ondas{display:inline-flex;gap:2px;align-items:flex-end;height:14px;flex:none}
 .ondas i{width:3px;background:currentColor;border-radius:2px;height:6px}
-#btnRadio[aria-expanded=true] .ondas i{animation:onda .9s ease-in-out infinite}
+#mus.activa .ondas i{animation:onda .9s ease-in-out infinite}
 .ondas i:nth-child(2){height:11px;animation-delay:.15s}.ondas i:nth-child(3){height:8px;animation-delay:.3s}
 @keyframes onda{50%{height:14px}}
-@media(max-width:640px){.marca{font-size:18px;gap:8px}.marca svg{width:38px;height:22px}#btnRadio b{display:none}#btnRadio{padding:0 14px}}
+@media(max-width:640px){.marca{font-size:18px;gap:8px}.marca svg{width:38px;height:22px}#mus{max-width:none}#mTit{display:none}#btnRadio{padding:0 13px}#mus.suena .ondas{display:none}#mus.suena #btnRadio{padding:0 12px 0 2px}}
 </style>
 <header>
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Espacio 360, inicio"><svg viewBox="0 0 238 134" aria-hidden="true"><path fill="#4cbb17" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#4cbb17" cx="120.25" cy="67.08" r="28.83"/><path fill="#fff" stroke="#fff" stroke-width="0.77" stroke-linejoin="round" d="M104.75 45.21L111.48 45.69L113.64 49.05L113.88 52.42L115.81 52.66L117.01 50.74L119.65 50.50L118.93 53.38L121.82 54.10L121.58 57.23L123.26 58.19L127.11 55.54L132.64 56.51L136.48 59.39L138.65 62.52L145.86 65.16L147.06 67.33L144.66 70.69L142.74 75.98L138.89 77.43L135.04 82.23L133.60 84.64L130.95 85.36L130.23 88.49L129.27 92.33L126.63 90.65L126.63 84.16L128.31 73.10L124.94 70.45L122.06 65.16L123.74 59.39L121.58 59.87L118.45 56.99L109.55 52.90L110.04 49.29L107.63 50.98L104.99 47.13ZM119.89 48.57L122.54 48.81L128.79 51.70L127.83 52.90L124.46 51.70Z"/></svg><b>Espacio 360</b></a>
+    <a class="marca" href="#inicio" aria-label="Espacio 360, inicio"><svg viewBox="0 0 238 134" aria-hidden="true"><mask id="lk" maskUnits="userSpaceOnUse" x="90.4" y="37.2" width="59.7" height="59.7"><circle cx="120.25" cy="67.08" r="28.83" fill="#fff"/><path d="M100.45 45.45L101.76 44.06L103.69 44.06L105.64 43.76L106.61 44.73L108.10 42.75L110.39 41.78L116.77 42.84L122.52 46.67L127.04 47.96L128.56 51.67L133.37 53.90L138.40 56.17L140.05 58.67L136.61 62.85L135.26 68.29L129.41 71.61L127.99 74.58L124.36 78.72L121.78 79.76L121.46 82.15L118.54 82.95L117.03 85.53L116.07 88.73L115.85 92.20L117.34 95.22L115.51 96.11L112.39 93.00L111.59 88.65L111.47 82.24L112.13 76.20L112.18 66.31L107.40 62.93L104.20 57.86L102.99 56.19L103.76 51.73L105.48 49.02L105.30 46.40L104.16 45.69L102.54 46.86Z" fill="#000" stroke="#000" stroke-width="0.9" stroke-linejoin="round"/></mask><path fill="#4cbb17" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#4cbb17" cx="120.25" cy="67.08" r="28.83" mask="url(#lk)"/></svg><b>Espacio 360</b></a>
     <nav class="scroll" aria-label="Secciones">
       <a href="#titulares">Titulares</a>
       <a href="#articulos">Artículos</a>
@@ -69,7 +77,25 @@ nav a:hover{background:#ffffff14;color:#fff}
       <a href="#apoyo" id="navApoyo" hidden>Apoya</a>
       <a href="#sobre">Sobre</a>
     </nav>
-    <button id="btnRadio" class="btn" aria-expanded="false" aria-controls="radio"><span class="ondas" aria-hidden="true"><i></i><i></i><i></i></span><b>Radio</b></button>
+    <div id="mus">
+      <button id="mPlay" aria-label="Pausar la música" hidden></button>
+      <button id="btnRadio" aria-expanded="false" aria-controls="radio" aria-label="Música: abrir opciones"><span class="ondas" aria-hidden="true"><i></i><i></i><i></i></span><b id="mTit">Música</b><svg class="fl" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+    </div>
+    <aside id="radio" hidden aria-label="Música">
+      <div class="modos" role="group" aria-label="Cómo escuchar"><button data-son="solo" aria-pressed="true">Solo música</button><button data-son="video" aria-pressed="false">Con video</button></div>
+      <div id="canales" role="group" aria-label="Canales de música"></div>
+      <div id="rVideo" hidden></div>
+      <p id="rTema" hidden></p>
+      <div id="rSC" hidden></div>
+      <p id="rAviso" hidden></p>
+      <div class="rctl" id="rCtl" hidden>
+        <button id="rPrev" aria-label="Anterior"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 3h3v14H3zM17 3v14L7 10z"/></svg></button>
+        <button id="rPlay">Pausar</button>
+        <button id="rNext" aria-label="Siguiente"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M14 3h3v14h-3zM3 3v14l10-7z"/></svg></button>
+        <label>Volumen <input id="rVol" type="range" min="0" max="100" value="70"></label>
+      </div>
+      <p id="rNota"></p>
+    </aside>
   </div>
 </header>
 
@@ -85,7 +111,7 @@ nav a:hover{background:#ffffff14;color:#fff}
 .acciones .b1{background:var(--acento);color:var(--tinta-acento)}.acciones .b2{background:#ffffff1a;color:#fff;border:1px solid #ffffff40}
 .temas{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
 .temas li{font-size:14px;padding:6px 12px;border-radius:999px;background:#ffffff14;color:#e6eef1}
-.portada{display:block;width:100%;padding:0;text-align:left;background:var(--fondo2);color:#fff;border:1px solid #ffffff26;border-radius:18px;overflow:hidden;cursor:pointer}
+.portada{display:block;width:100%;padding:0;text-align:left;background:var(--fondo2);color:#fff!important;border:1px solid #ffffff26;border-radius:18px;overflow:hidden;cursor:pointer}
 .portada:hover{border-color:var(--acento)}
 .portada .foto img{aspect-ratio:16/9}
 .portada .tx{display:block;padding:20px 22px 22px}.portada .cat{display:block;font-size:14px;font-weight:700;color:var(--acento);margin-bottom:8px}
@@ -96,7 +122,7 @@ nav a:hover{background:#ffffff14;color:#fff}
 <section id="inicio">
   <div class="wrap hero">
     <div>
-      <svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila"><path fill="#4cbb17" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#4cbb17" cx="120.25" cy="67.08" r="28.83"/><path fill="#fff" stroke="#fff" stroke-width="0.77" stroke-linejoin="round" d="M104.75 45.21L111.48 45.69L113.64 49.05L113.88 52.42L115.81 52.66L117.01 50.74L119.65 50.50L118.93 53.38L121.82 54.10L121.58 57.23L123.26 58.19L127.11 55.54L132.64 56.51L136.48 59.39L138.65 62.52L145.86 65.16L147.06 67.33L144.66 70.69L142.74 75.98L138.89 77.43L135.04 82.23L133.60 84.64L130.95 85.36L130.23 88.49L129.27 92.33L126.63 90.65L126.63 84.16L128.31 73.10L124.94 70.45L122.06 65.16L123.74 59.39L121.58 59.87L118.45 56.99L109.55 52.90L110.04 49.29L107.63 50.98L104.99 47.13ZM119.89 48.57L122.54 48.81L128.79 51.70L127.83 52.90L124.46 51.70Z"/></svg>
+      <svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Sudamérica en la pupila"><mask id="lh" maskUnits="userSpaceOnUse" x="90.4" y="37.2" width="59.7" height="59.7"><circle cx="120.25" cy="67.08" r="28.83" fill="#fff"/><path d="M100.45 45.45L101.76 44.06L103.69 44.06L105.64 43.76L106.61 44.73L108.10 42.75L110.39 41.78L116.77 42.84L122.52 46.67L127.04 47.96L128.56 51.67L133.37 53.90L138.40 56.17L140.05 58.67L136.61 62.85L135.26 68.29L129.41 71.61L127.99 74.58L124.36 78.72L121.78 79.76L121.46 82.15L118.54 82.95L117.03 85.53L116.07 88.73L115.85 92.20L117.34 95.22L115.51 96.11L112.39 93.00L111.59 88.65L111.47 82.24L112.13 76.20L112.18 66.31L107.40 62.93L104.20 57.86L102.99 56.19L103.76 51.73L105.48 49.02L105.30 46.40L104.16 45.69L102.54 46.86Z" fill="#000" stroke="#000" stroke-width="0.9" stroke-linejoin="round"/></mask><path fill="#4cbb17" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#4cbb17" cx="120.25" cy="67.08" r="28.83" mask="url(#lh)"/></svg>
       <h1>Espacio 360</h1>
       <p id="lema"></p>
       <p class="intro">Un portal para mirar en todas las direcciones: noticias y actualidad, análisis político, geopolítica y análisis internacional, estudios e indicadores, proyectos para el desarrollo, música y un espacio para aprender idiomas con uso funcional. Del Maule a Chile y al mundo, con datos, mapas interactivos y un podcast.</p>
@@ -108,7 +134,7 @@ nav a:hover{background:#ffffff14;color:#fff}
         <li>Noticias y actualidad</li><li>Análisis político</li><li>Geopolítica</li><li>Análisis internacional</li><li>Estudios e indicadores</li><li>Proyectos para el desarrollo</li><li>Música</li><li>Idiomas</li>
       </ul>
     </div>
-    <button class="portada" id="portada" hidden></button>
+    <a class="portada" id="portada" href="articulos/" hidden></a>
   </div>
 </section>
 
@@ -150,6 +176,7 @@ nav a:hover{background:#ffffff14;color:#fff}
     <div id="temasTit" class="scroll" role="group" aria-label="Filtrar titulares por tema" hidden></div>
     <div id="tira" tabindex="0" aria-label="Titulares de otros medios"></div>
     <p id="tAct"></p>
+    <div data-anuncio="" hidden></div>
   </div>
 </section>
 
@@ -159,13 +186,14 @@ nav a:hover{background:#ffffff14;color:#fff}
 #chips button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:15px;font-weight:500}
 #chips button[aria-pressed=true]{background:var(--fondo);border-color:var(--fondo);color:#fff}
 #pubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px;margin-top:18px}
+.art,.portada{text-decoration:none;color:inherit}
 .art{display:flex;flex-direction:column;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;cursor:pointer;gap:10px}
 .art:hover{border-color:var(--fondo)}
 .art .cat{font-size:14px;font-weight:700;color:light-dark(#39542c,#4cbb17)}
 .art h3{font-size:23px;line-height:1.15}
 .art p{font-family:var(--serif);margin:0;color:var(--soft);font-size:16px}
 .art time{font-size:14px;color:var(--soft);margin-top:auto;padding-top:8px}
-.art.destacado{grid-column:1/-1;background:var(--fondo2);color:#fff;border-color:var(--fondo2);padding:clamp(22px,3vw,34px)}
+.art.destacado{grid-column:1/-1;background:var(--fondo2);color:#fff!important;border-color:var(--fondo2);padding:clamp(22px,3vw,34px)}
 .art.destacado h3{font-size:clamp(26px,3.4vw,38px);max-width:24ch}
 .art.destacado p,.art.destacado time{color:#b9c7cd}.art.destacado .cat{color:var(--acento)}
 .art{overflow:hidden}.art .foto{margin:-22px -22px 4px}
@@ -180,6 +208,7 @@ nav a:hover{background:#ffffff14;color:#fff}
     </div>
     <div id="chips" class="scroll" role="group" aria-label="Filtrar por tema"></div>
     <div id="pubs"></div>
+    <div data-anuncio="Economía y comercio exterior" hidden></div>
     <p class="nota">Textos preparados con ayuda de inteligencia artificial (Claude). Las fuentes de cada texto aparecen al final de su lectura cuando corresponde.</p>
   </div>
 </section>
@@ -518,7 +547,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .creditos{padding:18px 0;font-size:14px;color:var(--soft)}.creditos summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}.creditos ul{columns:3 280px;padding-left:18px;margin:6px 0 0}.creditos li{margin:0 0 6px;break-inside:avoid}
 </style>
 <details class="creditos wrap" id="creditos" hidden><summary>Créditos de las imágenes</summary><p>Fotografías de uso libre de Wikimedia Commons, recortadas para esta página. Son imágenes de referencia: no siempre muestran el hecho exacto de la noticia.</p><ul></ul></details>
-<footer><div class="wrap"><span><b data-nombre>Espacio 360</b> · <span id="anio"></span></span><span>Noticias, análisis y datos: del Maule al mundo</span></div></footer>
+<footer><div class="wrap"><span><b data-nombre>Espacio 360</b> · <span id="anio"></span></span><span>Una mirada en 360 grados. Noticias desde el Maule hacia el mundo.</span><a href="articulos/">Todos los artículos</a><a href="acerca.html">Acerca de</a><a href="rss.xml">RSS</a></div></footer>
 
 <style>
 dialog#lector{border:0;border-radius:18px;padding:0;max-width:720px;width:calc(100% - 24px);background:var(--bg);color:var(--ink)}
@@ -530,6 +559,8 @@ dialog#lector::backdrop{background:#0c1418cc}
 .lect .cuerpo p{font-family:var(--serif);font-size:18px;line-height:1.65;margin:0 0 16px}
 .lect figure{margin:20px 0 0}.lect figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}.lect figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 .lect .fuentes{font-size:15px;border-top:1px solid var(--line);padding-top:12px;margin-top:20px}
+.compartir{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:22px;font-size:15px}.compartir a,.compartir button{font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);text-decoration:none;cursor:pointer}
+.anuncio{margin:28px 0 0}.anuncio a{display:flex;gap:16px;align-items:center;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card)}.anuncio img{width:96px;height:96px;object-fit:contain;flex:none}.anuncio small{display:block;font-size:12px;color:var(--soft)}.anuncio b{display:block;font-size:18px;line-height:1.2}.anuncio em{display:block;font-style:normal;color:var(--soft);font-size:15px;margin-top:4px}
 #cerrar{float:right;background:var(--line);min-width:44px;justify-content:center;padding:0 14px}
 </style>
 <dialog id="lector" aria-labelledby="lTit">
@@ -541,51 +572,36 @@ dialog#lector::backdrop{background:#0c1418cc}
     <figure id="lFoto" hidden></figure>
     <div class="cuerpo" id="lCuerpo" style="margin-top:22px"></div>
     <div class="fuentes" id="lFuentes" hidden></div>
+    <div class="compartir" id="lComp"></div>
   </div>
 </dialog>
 
 <style>
-#radio{position:fixed;right:16px;bottom:16px;z-index:30;width:360px;background:var(--fondo2);color:#fff;border:1px solid #ffffff26;border-top:3px solid var(--acento);border-radius:16px;box-shadow:0 14px 40px #0007;overflow:hidden}
-.rcab{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 14px}
-.rcab h3{flex:1;font-size:17px;line-height:1.2}
-.rcab h3 small{display:block;font:500 14px/1.3 var(--sans);color:#b9c7cd}
+#radio{position:absolute;top:calc(100% + 8px);right:clamp(8px,2.2vw,32px);width:348px;max-height:calc(100vh - 84px);overflow:auto;background:var(--fondo2);color:#fff;border:1px solid #ffffff26;border-top:3px solid var(--acento);border-radius:16px;box-shadow:0 14px 40px #0007;padding:12px}
 #radio button{min-height:44px;border-radius:10px;border:1px solid #ffffff2e;background:#ffffff14;color:#fff;cursor:pointer;font-weight:700;font-size:15px;padding:0 12px}
 #radio button:hover{background:#ffffff26}
-#canales{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 12px 12px}
+.modos{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #ffffff2e;border-radius:12px;padding:3px;margin-bottom:10px}
+#radio .modos button{border:0;background:transparent;border-radius:9px;min-height:40px;color:#d3dde1}#radio .modos button[aria-pressed=true]{background:#fff;color:var(--fondo2)}
+#canales{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 #radio #canales button{padding:8px 12px;text-align:left;line-height:1.2}
 #canales small{display:block;font-weight:500;font-size:13px;color:#b9c7cd;margin-top:2px}
 #radio #canales button[aria-pressed=true]{background:var(--acento);border-color:var(--acento);color:var(--tinta-acento)}
 #canales button[aria-pressed=true] small{color:#17300c}
-#rVideo{height:204px;background:#000}
+#rVideo{height:204px;background:#000;margin-top:10px;border-radius:10px;overflow:hidden}
 #rVideo iframe,#rVideo>div{width:100%;height:100%;border:0;display:block}
-#rTema{margin:0;padding:10px 14px 0;font-size:15px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
-#rAviso{margin:0;padding:10px 14px;font-size:14px;color:#d3dde1}
-.rctl{display:flex;gap:8px;align-items:center;padding:10px 12px 12px}
+#rSC{margin-top:8px}#rSC iframe{display:block;width:100%;height:20px;border:0;border-radius:4px}
+#rTema{margin:10px 2px 0;font-size:15px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}#rTema a{color:#a3d65c;font-weight:500}
+#rAviso{margin:10px 2px 0;font-size:14px;color:#d3dde1}#rNota{margin:10px 2px 0;font-size:13px;line-height:1.4;color:#b9c7cd}
+.rctl{display:flex;gap:8px;align-items:center;margin-top:10px}
 #radio .rctl #rPlay{background:var(--acento);border-color:var(--acento);color:var(--tinta-acento);flex:1}
 .rctl label{display:flex;align-items:center;gap:6px;font-size:13px;color:#b9c7cd}
 #rVol{width:72px;accent-color:var(--acento)}
-#radio.min{width:236px}
-#radio.min .rcab{padding-left:10px}#radio.min .rcab button{flex:1}
-#radio.min .rcab h3,#radio.min #canales,#radio.min #rTema,#radio.min .rctl label,#radio.min #rPrev{display:none}
-@media(max-width:640px){#radio{left:8px;right:8px;bottom:8px;width:auto}#radio.min{left:auto}}
+@media(max-width:640px){#radio{left:8px;right:8px;width:auto}}
 </style>
-<aside id="radio" hidden aria-label="Radio">
-  <div class="rcab"><h3>Radio 360<small id="rEstado">Elige un canal</small></h3>
-    <button id="rMin">Achicar</button><button id="rOff">Apagar</button></div>
-  <div id="canales" role="group" aria-label="Canales de la radio"></div>
-  <div id="rVideo" hidden></div>
-  <p id="rTema" aria-live="polite" hidden></p>
-  <p id="rAviso" hidden></p>
-  <div class="rctl" id="rCtl" hidden>
-    <button id="rPrev" aria-label="Tema anterior"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 3h3v14H3zM17 3v14L7 10z"/></svg></button>
-    <button id="rPlay">Pausar</button>
-    <button id="rNext" aria-label="Tema siguiente"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M14 3h3v14h-3zM3 3v14l10-7z"/></svg></button>
-    <label>Volumen <input id="rVol" type="range" min="0" max="100" value="70"></label>
-  </div>
-</aside>
 
 <script src="config.js"></script>
 <script src="radio.js"></script>
+<script src="musica.js"></script>
 <script src="contenido.js"></script>
 <script src="mapa-maule.js"></script>
 <script src="datos-maule.js"></script>
@@ -670,16 +686,16 @@ function chips() {
 function grid() {
   const lista = PUB.filter(p => filtro === "Todas" || p.cat === filtro);
   $("#pubs").innerHTML = lista.length ? lista.map((p, i) => `
-    <button class="art${i === 0 && filtro === "Todas" ? " destacado" : ""}" data-id="${esc(p.id)}">
+    <a class="art${i === 0 && filtro === "Todas" ? " destacado" : ""}" data-id="${esc(p.id)}" href="articulos/${esc(p.id)}.html">
       ${figura(p)}
       <span class="cat">${esc(p.cat)}</span>
       <h3>${esc(p.titulo)}</h3>
       <p>${esc(p.resumen)}</p>
       <time datetime="${esc(p.fecha)}">${esc(fecha(p.fecha))}</time>
-    </button>`).join("") : `<p class="nota">Aún no hay artículos en este tema.</p>`;
+    </a>`).join("") : `<p class="nota">Aún no hay artículos en este tema.</p>`;
   const u = PUB[0], c = $("#portada");
   c.hidden = !u;
-  if (u) { c.dataset.id = u.id; c.innerHTML = `${figura(u)}<span class="tx"><span class="cat">Lo último · ${esc(u.cat)}</span><h2>${esc(u.titulo)}</h2><p>${esc(u.resumen)}</p></span>`; }
+  if (u) { c.dataset.id = u.id; c.href = `articulos/${u.id}.html`; c.innerHTML = `${figura(u)}<span class="tx"><span class="cat">Lo último · ${esc(u.cat)}</span><h2>${esc(u.titulo)}</h2><p>${esc(u.resumen)}</p></span>`; }
 }
 $("#chips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; filtro = b.dataset.c; chips(); grid(); });
 const lector = $("#lector");
@@ -692,11 +708,14 @@ function leer(id) {
   const f = p.fuentes || [];
   $("#lFuentes").hidden = !f.length;
   $("#lFuentes").innerHTML = f.length ? "<b>Fuentes</b><br>" + f.map(x => `<a href="${esc(seguro(x.url))}" target="_blank" rel="noopener">${esc(x.t || x.url)}</a>`).join("<br>") : "";
+  const u = `https://espacio360cl.github.io/articulos/${p.id}.html`, U = encodeURIComponent(u), Q = encodeURIComponent(p.titulo);
+  $("#lComp").innerHTML = `<span>Compartir:</span><a href="https://wa.me/?text=${Q}%20${U}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${U}" target="_blank" rel="noopener">Facebook</a><a href="https://x.com/intent/post?text=${Q}&url=${U}" target="_blank" rel="noopener">X</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=${U}" target="_blank" rel="noopener">LinkedIn</a><button type="button" data-u="${u}">Copiar enlace</button>`;
   try { lector.showModal(); } catch { lector.setAttribute("open", ""); }
   lector.scrollTop = 0;
 }
-$("#pubs").addEventListener("click", e => { const b = e.target.closest(".art"); if (b) leer(b.dataset.id); });
-$("#portada").addEventListener("click", e => leer(e.currentTarget.dataset.id));
+const alLector = b => e => { const x = b ? b : e.target.closest(".art"); if (!x || e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); leer(x.dataset.id); };
+$("#pubs").addEventListener("click", alLector()); $("#portada").addEventListener("click", alLector($("#portada")));
+$("#lComp").addEventListener("click", e => { const b = e.target.closest("button"); if (b) navigator.clipboard.writeText(b.dataset.u).then(() => { b.textContent = "Enlace copiado"; }).catch(() => { b.textContent = b.dataset.u; }); });
 $("#cerrar").addEventListener("click", () => lector.close ? lector.close() : lector.removeAttribute("open"));
 lector.addEventListener("click", e => { if (e.target === lector) lector.close(); });
 chips(); grid();
@@ -923,92 +942,117 @@ else { app.setAttribute("aria-disabled", "true"); app.addEventListener("click", 
   $("#apoyo").hidden = $("#navApoyo").hidden = !T.length;
 }
 
-// ---------- Radio (canales y temas en radio.js; suena con el reproductor oficial de YouTube)
+// ---------- Música en la barra de arriba
+// «Solo música»: musica.js (radio en vivo y SoundCloud). «Con video»: radio.js con el reproductor de YouTube,
+// que por las reglas de YouTube debe verse mientras suena; por eso se pausa al cerrar la ventana.
 const vistaPrevia = !!self.claude || /claude/i.test(location.hostname);
-const radio = $("#radio"), btnR = $("#btnRadio");
-let canal = -1, cola = [], pos = 0, fallos = 0, yt = null, listo = false, vigia = 0;
+const radio = $("#radio"), btnR = $("#btnRadio"), SOLO = window.MUSICA || [];
 const mezclar = l => { const a = [...l]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const PLAY = '<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5 2.5v15L17.5 10z"/></svg>', PAUSA = '<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+let son = "solo", canal = -1, motor = null, sonando = false, turno = 0;
 const aviso = t => { $("#rAviso").textContent = t || ""; $("#rAviso").hidden = !t; };
+const abierta = () => !radio.hidden;
+function abrir(v) { radio.hidden = !v; btnR.setAttribute("aria-expanded", v); if (!v && son === "video" && motor && sonando) motor.pausa(); }
 function canales() {
-  $("#canales").innerHTML = RADIO.map((r, i) => `<button aria-pressed="${i === canal}" data-i="${i}">${esc(r.genero)}<small>${esc(r.nota)}</small></button>`).join("");
+  const L = son === "solo" ? SOLO : RADIO;
+  $("#canales").innerHTML = L.map((r, i) => `<button aria-pressed="${i === canal}" data-i="${i}">${esc(r.genero)}<small>${esc(r.nota)}</small></button>`).join("");
+  $$("[data-son]").forEach(b => b.setAttribute("aria-pressed", b.dataset.son === son));
+  $("#rNota").textContent = son === "solo" ? "Suena sin video mientras recorres la página." : "Nuestra selección de temas en YouTube. El video debe estar a la vista: si cierras esta ventana, la música se pausa.";
 }
-let apiYT = null;
-const cargarAPI = () => apiYT ||= new Promise((ok, mal) => {
-  if (window.YT && window.YT.Player) return ok();
-  window.onYouTubeIframeAPIReady = ok;
-  const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api";
-  s.onerror = () => { apiYT = null; mal(new Error("sin YouTube")); };
-  document.head.append(s);
-});
-function tocar() {
-  clearTimeout(vigia);
-  $("#rTema").textContent = "Cargando…"; $("#rTema").hidden = false;
-  if (yt && listo) yt.loadVideoById(cola[pos]);
+function suena(v) {
+  sonando = v; $("#mus").classList.toggle("activa", v);
+  $("#rPlay").textContent = v ? "Pausar" : "Reproducir";
+  $("#mPlay").innerHTML = v ? PAUSA : PLAY; $("#mPlay").setAttribute("aria-label", v ? "Pausar la música" : "Reproducir la música");
 }
-function paso(d) {
-  if (!cola.length) return;
-  pos += d;
-  if (pos >= cola.length) { cola = mezclar(RADIO[canal].temas); pos = 0; }
-  if (pos < 0) pos = cola.length - 1;
-  tocar();
+function tema(t, de, url) { // t: título; de: artista o radio; url: enlace a la fuente
+  $("#rTema").innerHTML = esc(t) + (de ? ` ${url ? `<a href="${esc(seguro(url))}" target="_blank" rel="noopener">${esc(de)}</a>` : "· " + esc(de)}` : "");
+  $("#rTema").hidden = false; $("#mTit").textContent = canal < 0 ? "Música" : t;
+  if ("mediaSession" in navigator && canal >= 0) try { navigator.mediaSession.metadata = new MediaMetadata({ title: t, artist: de || "Espacio 360" }); } catch {}
 }
-function fallo() {
-  if (++fallos >= 12) { aviso("YouTube no está respondiendo desde esta conexión. Prueba de nuevo en unos minutos o abre el sitio en otro navegador."); $("#rTema").hidden = true; return; }
-  paso(1);
+function callar() {
+  turno++; if (motor) motor.fin(); motor = null; suena(false); aviso("");
+  $("#rVideo").replaceChildren(); $("#rSC").replaceChildren();
+  $("#rVideo").hidden = $("#rSC").hidden = $("#rCtl").hidden = $("#rTema").hidden = true;
 }
-function cambio(e) {
-  const E = window.YT.PlayerState;
-  if (e.data === E.PLAYING) {
-    fallos = 0; clearTimeout(vigia); aviso("");
-    const d = yt.getVideoData ? yt.getVideoData() : {};
-    const quien = String(d.author || "").replace(/ - Topic$|VEVO$/i, "");
-    const limpio = String(d.title || "").replace(/\s*[([][^)\]]*(official|oficial|video|audio|remaster|lyric|visuali)[^)\]]*[)\]]/gi, "").trim();
-    $("#rTema").textContent = limpio + (quien && / - Topic$/.test(d.author || "") ? " · " + quien : "");
-    $("#rTema").hidden = false;
-  }
-  if (e.data === E.ENDED) paso(1);
-  $("#rPlay").textContent = e.data === E.PLAYING || e.data === E.BUFFERING ? "Pausar" : "Reproducir";
+const guion = (u, listo) => { let p = null; return () => p ||= new Promise((ok, mal) => { const s = document.createElement("script"); s.src = u; s.onerror = () => { p = null; mal(new Error("sin conexión")); }; listo(s, ok); document.head.append(s); }); };
+const cargarYT = guion("https://www.youtube.com/iframe_api", (s, ok) => { window.onYouTubeIframeAPIReady = ok; });
+const cargarSC = guion("https://w.soundcloud.com/player/api.js", (s, ok) => { s.onload = ok; });
+
+function motorRadio(r) {
+  const a = new Audio(); a.preload = "none";
+  a.addEventListener("playing", () => { suena(true); aviso(""); }); a.addEventListener("pause", () => suena(false));
+  a.addEventListener("error", () => { if (a.getAttribute("src")) { suena(false); aviso("La radio no responde en este momento. Prueba de nuevo o elige otro canal."); } });
+  const toca = () => { a.src = r.url; a.volume = $("#rVol").value / 100; a.play().catch(() => suena(false)); };
+  tema(r.nombre, r.de, r.web); $("#rPrev").hidden = $("#rNext").hidden = true; toca();
+  return { toca, pausa: () => { a.pause(); a.removeAttribute("src"); a.load(); suena(false); }, paso() {}, vol: v => { a.volume = v / 100; }, fin: () => { a.pause(); a.removeAttribute("src"); a.load(); } };
 }
-async function sintonizar(i) {
-  canal = i; canales(); aviso("");
-  const r = RADIO[i];
-  $("#rEstado").textContent = r.genero;
-  if (vistaPrevia) { aviso("La música suena en el sitio publicado. Esta vista previa de Claude bloquea los reproductores externos."); return; }
-  cola = mezclar(r.temas); pos = 0; fallos = 0;
-  $("#rVideo").hidden = $("#rCtl").hidden = false;
-  try { await cargarAPI(); } catch { aviso("No se pudo conectar con YouTube. Revisa tu conexión o si un bloqueador lo impide."); return; }
-  if (yt) return tocar();
-  const caja = document.createElement("div"); $("#rVideo").replaceChildren(caja);
-  $("#rTema").textContent = "Cargando…"; $("#rTema").hidden = false;
-  yt = new window.YT.Player(caja, {
-    width: "100%", height: "100%", videoId: cola[0],
-    playerVars: { autoplay: 1, playsinline: 1, rel: 0, origin: location.origin },
-    events: {
-      onReady: () => { listo = true; yt.setVolume(+$("#rVol").value); yt.loadVideoById(cola[pos]); vigia = setTimeout(() => aviso("Si no empieza, toca el botón de reproducir."), 7000); },
-      onStateChange: cambio, onError: fallo,
-    },
+function motorSC(r) {
+  const yo = turno, L = mezclar(r.perfiles); let i = 0, w = null, fallos = 0;
+  $("#rPrev").hidden = $("#rNext").hidden = false; $("#rSC").hidden = false; tema("Cargando…");
+  const op = "&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&buying=false&sharing=false&download=false", dir = () => "https://soundcloud.com/" + L[i];
+  const elegir = () => w.getSounds(t => { // salta los temas de los que solo hay un adelanto
+    if (yo !== turno) return;
+    const b = (t || []).map((x, k) => [x, k]).filter(([x]) => x.title && x.policy !== "SNIP" && x.policy !== "BLOCK" && x.duration > 9e4);
+    if (!b.length) return falla();
+    const [, k] = b[Math.floor(Math.random() * Math.min(b.length, 4))];
+    w.skip(k); w.setVolume(+$("#rVol").value); w.play();
   });
+  const falla = () => { if (yo !== turno) return; if (++fallos >= 6) { suena(false); aviso("SoundCloud no está respondiendo desde esta conexión. Prueba de nuevo en unos minutos."); return; } paso(1); };
+  const atar = () => { const E = window.SC.Widget.Events;
+    for (const e of [E.PLAY, E.PAUSE, E.FINISH, E.ERROR]) w.unbind(e);
+    w.bind(E.PLAY, () => { if (yo !== turno) return; fallos = 0; suena(true); aviso(""); w.setVolume(+$("#rVol").value); w.getCurrentSound(x => { if (x && yo === turno) tema(x.title, (x.user || {}).username, x.permalink_url); }); });
+    w.bind(E.PAUSE, () => yo === turno && suena(false)); w.bind(E.FINISH, () => yo === turno && paso(1)); w.bind(E.ERROR, falla);
+  };
+  const paso = d => { i = (i + d + L.length) % L.length; if (!w) return; tema("Cargando…"); w.load(dir() + op.replace("&", "?"), { auto_play: false, hide_related: true, show_comments: false, show_reposts: false, show_teaser: false, callback: () => { atar(); elegir(); } }); };
+  cargarSC().then(() => {
+    if (yo !== turno) return;
+    const f = document.createElement("iframe"); f.allow = "autoplay"; f.title = "Reproductor de SoundCloud";
+    f.src = "https://w.soundcloud.com/player/?url=" + encodeURIComponent(dir()) + "&auto_play=false&color=%234cbb17" + op; $("#rSC").replaceChildren(f);
+    w = window.SC.Widget(f); w.bind(window.SC.Widget.Events.READY, () => { if (yo !== turno) return; w.unbind(window.SC.Widget.Events.READY); atar(); elegir(); });
+    setTimeout(() => { if (yo === turno && !sonando) aviso("Si no empieza, toca Reproducir."); }, 9000);
+  }).catch(() => aviso("No se pudo conectar con SoundCloud. Revisa tu conexión o si un bloqueador lo impide."));
+  return { toca: () => w && w.play(), pausa: () => w && w.pause(), paso, vol: v => w && w.setVolume(v), fin: () => { try { w && w.pause(); } catch {} } };
 }
-function estado(v) { // v: "abierta" | "min" | "cerrada"
-  radio.hidden = v === "cerrada"; radio.classList.toggle("min", v === "min");
-  btnR.setAttribute("aria-expanded", v !== "cerrada");
-  $("#rMin").textContent = v === "min" ? "Agrandar" : "Achicar";
+function motorYT(r) {
+  const yo = turno; let cola = mezclar(r.temas), pos = 0, fallos = 0, yt = null, listo = false;
+  $("#rPrev").hidden = $("#rNext").hidden = false; $("#rVideo").hidden = false; tema("Cargando…");
+  const paso = d => { pos += d; if (pos >= cola.length) { cola = mezclar(r.temas); pos = 0; } if (pos < 0) pos = cola.length - 1; tema("Cargando…"); if (yt && listo) yt.loadVideoById(cola[pos]); };
+  const falla = () => { if (yo !== turno) return; if (++fallos >= 12) { suena(false); aviso("YouTube no está respondiendo desde esta conexión. Prueba de nuevo en unos minutos."); return; } paso(1); };
+  const cambio = e => {
+    if (yo !== turno) return; const E = window.YT.PlayerState;
+    if (e.data === E.PLAYING) {
+      if (!abierta()) { yt.pauseVideo(); return; }
+      fallos = 0; aviso(""); suena(true);
+      const d = yt.getVideoData ? yt.getVideoData() : {}, quien = String(d.author || "").replace(/ - Topic$|VEVO$/i, "");
+      tema(String(d.title || "").replace(/\s*[([][^)\]]*(official|oficial|video|audio|remaster|lyric|visuali)[^)\]]*[)\]]/gi, "").trim(), / - Topic$/.test(d.author || "") ? quien : "");
+    } else if (e.data === E.ENDED) paso(1); else if (e.data === E.PAUSED) suena(false);
+  };
+  cargarYT().then(() => {
+    if (yo !== turno) return; const caja = document.createElement("div"); $("#rVideo").replaceChildren(caja);
+    yt = new window.YT.Player(caja, { width: "100%", height: "100%", videoId: cola[0], playerVars: { autoplay: 1, playsinline: 1, rel: 0, origin: location.origin },
+      events: { onReady: () => { listo = true; yt.setVolume(+$("#rVol").value); yt.loadVideoById(cola[pos]); setTimeout(() => { if (yo === turno && !sonando) aviso("Si no empieza, toca Reproducir."); }, 7000); }, onStateChange: cambio, onError: falla } });
+  }).catch(() => aviso("No se pudo conectar con YouTube. Revisa tu conexión o si un bloqueador lo impide."));
+  return { toca: () => { abrir(true); if (listo) yt.playVideo(); }, pausa: () => listo && yt.pauseVideo(), paso, vol: v => { if (listo) { yt.unMute(); yt.setVolume(v); } }, fin: () => { try { yt && yt.destroy(); } catch {} } };
 }
-btnR.addEventListener("click", () => estado(radio.hidden || radio.classList.contains("min") ? "abierta" : "min"));
-$("#rMin").addEventListener("click", () => estado(radio.classList.contains("min") ? "abierta" : "min"));
-$("#rOff").addEventListener("click", () => {
-  clearTimeout(vigia); if (yt) { try { yt.destroy(); } catch {} } yt = null; listo = false; canal = -1; cola = [];
-  $("#rVideo").replaceChildren(); $("#rVideo").hidden = $("#rCtl").hidden = $("#rTema").hidden = true; aviso("");
-  canales(); $("#rEstado").textContent = "Elige un canal"; estado("cerrada");
-});
+function sintonizar(i) {
+  callar(); canal = i; canales();
+  if (vistaPrevia) { aviso("La música suena en el sitio publicado. Esta vista previa de Claude bloquea los reproductores externos."); return; }
+  const r = (son === "solo" ? SOLO : RADIO)[i]; $("#rCtl").hidden = $("#mPlay").hidden = false; $("#mus").classList.add("suena"); suena(false);
+  motor = son === "video" ? motorYT(r) : r.tipo === "radio" ? motorRadio(r) : motorSC(r);
+}
+const alternar = () => { if (motor) sonando ? motor.pausa() : motor.toca(); };
+btnR.addEventListener("click", () => abrir(!abierta()));
+$("#mPlay").addEventListener("click", alternar); $("#rPlay").addEventListener("click", alternar);
+$("#rPrev").addEventListener("click", () => motor && motor.paso(-1)); $("#rNext").addEventListener("click", () => motor && motor.paso(1));
+$("#rVol").addEventListener("input", e => motor && motor.vol(+e.target.value));
 $("#canales").addEventListener("click", e => { const b = e.target.closest("button"); if (b) sintonizar(+b.dataset.i); });
-$("#rPrev").addEventListener("click", () => paso(-1));
-$("#rNext").addEventListener("click", () => paso(1));
-$("#rPlay").addEventListener("click", () => { if (!yt || !listo) return; yt.getPlayerState() === window.YT.PlayerState.PLAYING ? yt.pauseVideo() : yt.playVideo(); });
-$("#rVol").addEventListener("input", e => { if (yt && listo) { yt.unMute(); yt.setVolume(+e.target.value); } });
+$$("[data-son]").forEach(b => b.addEventListener("click", () => { if (b.dataset.son === son) return; const i = canal; son = b.dataset.son; if (i >= 0) sintonizar(i); else canales(); }));
+addEventListener("keydown", e => { if (e.key === "Escape" && abierta()) { abrir(false); btnR.focus(); } });
+document.addEventListener("click", e => { const c = e.composedPath(); if (abierta() && son === "solo" && !c.includes(radio) && !c.includes($("#mus"))) abrir(false); });
 canales();
 }
 </script>
+<script src="publicidad.js"></script>
 <script src="mundo.js"></script>
 </body>
 </html>

@@ -7,7 +7,8 @@ Portal de José San Martín Bustos: noticias, análisis político e internaciona
 | Archivo | Para qué sirve |
 |---|---|
 | `config.js` | Nombre del sitio, autor, correo, canal del podcast y app de idiomas |
-| `radio.js` | Canciones de los canales Rock y Electrónica |
+| `musica.js` | Modo «Solo música» de la barra: radio en vivo y perfiles de SoundCloud |
+| `radio.js` | Modo «Con video»: canciones de YouTube de los canales Rock y Electrónica |
 | `noticias.json` | Titulares aprobados por el autor: son los que se ven en la página |
 | `noticias-auto.json` | Titulares candidatos que reúne el robot. No se ven en la página. No editar: se reescribe solo |
 | `publicaciones.json` | Artículos nuevos |
@@ -18,6 +19,9 @@ Portal de José San Martín Bustos: noticias, análisis político e internaciona
 | `img/pedidos.json` | Lista de fotos libres de Wikimedia Commons: nombre del archivo, descripción y temas |
 | `img/banco.json`, `img/*.jpg` | Fotos ya descargadas, con autor y licencia. No editar: lo escribe el robot |
 | `imagenes.mjs` | Descarga las fotos nuevas de `img/pedidos.json` y revisa que su licencia sea libre |
+| `paginas.mjs`, `pagina.css` | Crea una página propia por artículo y por país, el mapa del sitio para Google, el RSS y «Acerca de» |
+| `avisar.mjs` | Avisa a los buscadores cuando hay páginas nuevas |
+| `publicidad.js` | Muestra los avisos que se escriban en `config.js`, siempre con la palabra «Publicidad» |
 | `robot.mjs` | Lee los titulares de los medios y los indicadores económicos |
 | `.github/workflows/actualizar.yml` | Hace correr el robot una vez al día y publica el sitio |
 

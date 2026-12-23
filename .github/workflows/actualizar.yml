@@ -52,7 +52,8 @@ jobs:
       - name: Preparar el sitio
         run: |
           mkdir _sitio
-          cp -r *.html *.js *.json datos mundo marca img _sitio/
+          cp -r *.html *.js *.json *.css datos mundo marca img _sitio/
+          node paginas.mjs _sitio
 
       - uses: actions/upload-pages-artifact@v4
         with:
@@ -60,3 +61,7 @@ jobs:
 
       - id: pages
         uses: actions/deploy-pages@v4
+
+      - name: Avisar a los buscadores
+        continue-on-error: true
+        run: node avisar.mjs _sitio

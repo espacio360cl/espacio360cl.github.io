@@ -1,5 +1,6 @@
 {
  "BW": {
+  "titulo": "Botsuana: el diamante se recupera y el cobre abre otro camino",
   "fecha": "2026-12-23",
   "resumen": "Después de dos años de caída, la economía de Botsuana vuelve a crecer en 2026. Sigue muy atada al diamante, pero el cobre gana terreno con rapidez.",
   "sectores": [
@@ -39,6 +40,7 @@
   "imagen": "mina-camion"
  },
  "IN": {
+  "titulo": "India: exportaciones récord y apuesta por la electrónica",
   "fecha": "2026-12-23",
   "resumen": "India es una de las grandes economías que más crece. La electrónica lidera sus ventas al exterior y el gobierno apuesta por los semiconductores.",
   "sectores": [
@@ -74,6 +76,7 @@
   "imagen": "bombay"
  },
  "SN": {
+  "titulo": "Senegal: petróleo y gas nuevos, con una deuda que aprieta",
   "fecha": "2026-12-23",
   "resumen": "El petróleo impulsó un año de fuerte crecimiento, pero en 2026 la economía se frena y el país negocia cómo ordenar sus cuentas.",
   "sectores": [
