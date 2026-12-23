@@ -92,7 +92,7 @@ nav a:hover{background:#ffffff14;color:#fff}
         <button id="rPrev" aria-label="Anterior"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 3h3v14H3zM17 3v14L7 10z"/></svg></button>
         <button id="rPlay">Pausar</button>
         <button id="rNext" aria-label="Siguiente"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M14 3h3v14h-3zM3 3v14l10-7z"/></svg></button>
-        <label>Volumen <input id="rVol" type="range" min="0" max="100" value="70"></label>
+        <label title="Volumen"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 7.5v5h3.2L11 16.6V3.4L6.2 7.5zM13 6.2v7.6a4 4 0 0 0 0-7.6z"/></svg><input id="rVol" aria-label="Volumen" type="range" min="0" max="100" value="70"></label>
       </div>
       <p id="rNota"></p>
     </aside>
@@ -952,7 +952,7 @@ const PLAY = '<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><p
 let son = "solo", canal = -1, motor = null, sonando = false, turno = 0;
 const aviso = t => { $("#rAviso").textContent = t || ""; $("#rAviso").hidden = !t; };
 const abierta = () => !radio.hidden;
-function abrir(v) { radio.hidden = !v; btnR.setAttribute("aria-expanded", v); if (!v && son === "video" && motor && sonando) motor.pausa(); }
+function abrir(v) { radio.hidden = !v; btnR.setAttribute("aria-expanded", v); if (!v && son === "video" && motor) motor.pausa(); }
 function canales() {
   const L = son === "solo" ? SOLO : RADIO;
   $("#canales").innerHTML = L.map((r, i) => `<button aria-pressed="${i === canal}" data-i="${i}">${esc(r.genero)}<small>${esc(r.nota)}</small></button>`).join("");
@@ -1030,7 +1030,7 @@ function motorYT(r) {
   cargarYT().then(() => {
     if (yo !== turno) return; const caja = document.createElement("div"); $("#rVideo").replaceChildren(caja);
     yt = new window.YT.Player(caja, { width: "100%", height: "100%", videoId: cola[0], playerVars: { autoplay: 1, playsinline: 1, rel: 0, origin: location.origin },
-      events: { onReady: () => { listo = true; yt.setVolume(+$("#rVol").value); yt.loadVideoById(cola[pos]); setTimeout(() => { if (yo === turno && !sonando) aviso("Si no empieza, toca Reproducir."); }, 7000); }, onStateChange: cambio, onError: falla } });
+      events: { onReady: () => { listo = true; yt.setVolume(+$("#rVol").value); yt.loadVideoById(cola[pos]); setTimeout(() => { if (yo === turno && !sonando) aviso("YouTube puede partir con un aviso. Si no empieza, toca Reproducir."); }, 7000); }, onStateChange: cambio, onError: falla } });
   }).catch(() => aviso("No se pudo conectar con YouTube. Revisa tu conexión o si un bloqueador lo impide."));
   return { toca: () => { abrir(true); if (listo) yt.playVideo(); }, pausa: () => listo && yt.pauseVideo(), paso, vol: v => { if (listo) { yt.unMute(); yt.setVolume(v); } }, fin: () => { try { yt && yt.destroy(); } catch {} } };
 }
