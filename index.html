@@ -615,8 +615,9 @@ $("#anio").textContent = new Date().getFullYear();
 let IMG = {};
 const POR_TEMA = { "Internacional": "naciones-unidas", "Análisis internacional": "naciones-unidas", "Diplomacia y foros internacionales": "naciones-unidas", "Geopolítica y conflictos": "la-haya", "Política": "elecciones", "Análisis político": "elecciones", "Ciencia política": "libros", "Filosofía política": "asamblea-francesa", "Historia": "libros", "Arqueología": "roma", "Economía": "contenedores", "Economía y comercio exterior": "contenedores", "Ciencia": "laboratorio", "Investigación": "laboratorio", "Tecnología": "codigo", "Tecnología e IA": "centro-datos", "Chile": "santiago", "Maule": "rio-maule", "Medio ambiente": "emisiones" };
 const fotoDe = o => IMG[o.imagen] || IMG[POR_TEMA[o.tema || o.cat]] || null;
-const figura = o => { const f = fotoDe(o); return f ? `<span class="foto"><img src="${esc(f.src)}" alt="${esc(f.alt)}" width="960" height="600" loading="lazy" decoding="async"><small>Foto: ${esc(f.autor)} · ${esc(f.licencia)}</small></span>` : ""; };
-const pieFoto = f => `Imagen de referencia: ${esc(f.alt)}. Foto de <a href="${esc(seguro(f.fuente))}" target="_blank" rel="noopener">${esc(f.autor)}</a>, ${/^https?:/.test(f.licUrl || "") ? `<a href="${esc(f.licUrl)}" target="_blank" rel="noopener">${esc(f.licencia)}</a>` : esc(f.licencia)}, vía Wikimedia Commons.`;
+const autorDe = f => String(f.autor).split(/ [;.] /)[0].replace(/\s*\(.*$/, "").replace(/^Photo by /, "") || f.autor;
+const figura = o => { const f = fotoDe(o); return f ? `<span class="foto"><img src="${esc(f.src)}" alt="${esc(f.alt)}" width="960" height="600" loading="lazy" decoding="async"><small>Foto: ${esc(autorDe(f))} · ${esc(f.licencia)}</small></span>` : ""; };
+const pieFoto = f => `Imagen de referencia: ${esc(f.alt)}. Foto de <a href="${esc(seguro(f.fuente))}" target="_blank" rel="noopener">${esc(autorDe(f))}</a>, ${/^https?:/.test(f.licUrl || "") ? `<a href="${esc(f.licUrl)}" target="_blank" rel="noopener">${esc(f.licencia)}</a>` : esc(f.licencia)}, vía Wikimedia Commons.`;
 window.ESPACIO_FOTO = { de: fotoDe, pie: pieFoto };
 // noticias.json: elegidos por el autor. noticias-auto.json: los reúne el robot desde los RSS de los medios.
 const tira = $("#tira"), TODOS = "Todos los temas";
@@ -711,7 +712,7 @@ traer("img/banco.json").then(b => {
   IMG = b; titulares(); grid(); dispatchEvent(new Event("espacio:fotos"));
   const l = Object.values(b);
   $("#creditos").hidden = !l.length;
-  $("#creditos ul").innerHTML = l.map(f => `<li><a href="${esc(seguro(f.fuente))}" target="_blank" rel="noopener">${esc(f.alt)}</a>: ${esc(f.autor)}, ${esc(f.licencia)}</li>`).join("");
+  $("#creditos ul").innerHTML = l.map(f => `<li><a href="${esc(seguro(f.fuente))}" target="_blank" rel="noopener">${esc(f.alt)}</a>: ${esc(autorDe(f))}, ${esc(f.licencia)}</li>`).join("");
 });
 addEventListener("claude:export", e => e.detail.setRows("#pubs", PUB.map(p => ({ "Título": p.titulo, "Tema": p.cat, "Fecha": p.fecha, "Resumen": p.resumen, "Texto": (p.cuerpo || []).join(" ") }))));
 

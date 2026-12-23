@@ -15,6 +15,9 @@ Portal de José San Martín Bustos: noticias, análisis político e internaciona
 | `mundo.js`, `mapa-mundo.js`, `mundo/` | Mapa mundial: fichas de países y regiones. `mundo/tendencias.json` guarda los análisis propios |
 | `datos-mundo.mjs` | Trae los datos del Banco Mundial y de Wikidata una vez al mes |
 | `marca/` | Logo e íconos |
+| `img/pedidos.json` | Lista de fotos libres de Wikimedia Commons: nombre del archivo, descripción y temas |
+| `img/banco.json`, `img/*.jpg` | Fotos ya descargadas, con autor y licencia. No editar: lo escribe el robot |
+| `imagenes.mjs` | Descarga las fotos nuevas de `img/pedidos.json` y revisa que su licencia sea libre |
 | `robot.mjs` | Lee los titulares de los medios y los indicadores económicos |
 | `.github/workflows/actualizar.yml` | Hace correr el robot una vez al día y publica el sitio |
 
