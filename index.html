@@ -4,13 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Espacio 360</title>
-<meta name="claude:search" content="Espacio 360, portal panóptico de noticias, actualidad, música, estudios, indicadores y análisis sobre análisis internacional, geopolítica, diplomacia, ciencia política, filosofía política, historia, arqueología, economía y comercio exterior, tecnología e IA y medio ambiente, con foco en la Región del Maule. Incluye titulares de BBC News Mundo, DW, France 24, El País, RT y Sonar FM, filtrables por tema y enlazados a la nota original; estadísticas del Censo 2024 e indicadores diarios del Maule en barras y tarjetas; un mapa interactivo de las 30 comunas del Maule coloreable por provincia, distrito o densidad, otro de las 16 regiones de Chile con el Censo 2024 y un mapa mundial con los 10 principales destinos de las exportaciones chilenas de 2025; una sección de podcast en video; una radio con un canal de rock (años 60, 70, 90 y 2000) y otro de música electrónica y un acceso a una app para aprender inglés y chino funcional. Diseño editorial tipo revista digital, con bandas gris pizarra y acentos verde kelly.">
+<meta name="claude:search" content="Espacio 360, portal panóptico de noticias, actualidad, música, estudios, indicadores y análisis sobre análisis internacional, geopolítica, diplomacia, ciencia política, filosofía política, historia, arqueología, economía y comercio exterior, tecnología e IA y medio ambiente, con foco en la Región del Maule. Incluye titulares de BBC News Mundo, DW, France 24, El País, RT y Sonar FM, filtrables por tema y enlazados a la nota original; estadísticas del Censo 2024 e indicadores diarios del Maule en barras y tarjetas; un mapa interactivo de las 30 comunas del Maule coloreable por provincia, distrito o densidad, otro de las 16 regiones de Chile con el Censo 2024 y un mapa mundial con la ficha de cada país (población, economía, socios comerciales, recursos, productividad, ciencia y tendencias) y de sus regiones; una sección de podcast en video; una radio con un canal de rock (años 60, 70, 90 y 2000) y otro de música electrónica y un acceso a una app para aprender inglés y chino funcional. Diseño editorial tipo revista digital, con bandas gris pizarra y acentos verde kelly.">
 <meta name="description" content="Noticias, análisis político, geopolítica, economía, ciencia y tecnología. Del Maule a Chile y al mundo, con datos, mapas interactivos y radio.">
 <meta property="og:title" content="Espacio 360">
 <meta property="og:description" content="Una mirada en 360 grados: del Maule al mundo. Noticias, análisis, datos, mapas y radio.">
 <meta property="og:type" content="website"><meta property="og:locale" content="es_CL">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316252c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%234cbb17' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="icon" href="marca/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="marca/icono-180.png">
+<meta property="og:url" content="https://espacio360cl.github.io/">
+<meta property="og:image" content="https://espacio360cl.github.io/marca/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -38,7 +42,7 @@ button,select{font:inherit;color:inherit}
 <style>
 header{position:sticky;top:0;z-index:20;background:var(--fondo2);color:#fff;border-bottom:1px solid #ffffff1f}
 header .wrap{display:flex;align-items:center;gap:16px;height:64px}
-.marca{font-weight:800;font-size:22px;text-decoration:none;letter-spacing:-.01em;flex:none}
+.marca{display:flex;align-items:center;gap:10px;font-size:21px;text-decoration:none;letter-spacing:-.01em;flex:none}.marca b{font-weight:800}.marca svg{width:46px;height:27px}
 .marca span{color:var(--acento)}
 nav{display:flex;gap:4px;flex:1}
 nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px;color:#d3dde1;white-space:nowrap}
@@ -50,11 +54,11 @@ nav a:hover{background:#ffffff14;color:#fff}
 #btnRadio[aria-expanded=true] .ondas i{animation:onda .9s ease-in-out infinite}
 .ondas i:nth-child(2){height:11px;animation-delay:.15s}.ondas i:nth-child(3){height:8px;animation-delay:.3s}
 @keyframes onda{50%{height:14px}}
-@media(max-width:640px){.marca{font-size:19px}#btnRadio b{display:none}#btnRadio{padding:0 14px}}
+@media(max-width:640px){.marca{font-size:18px;gap:8px}.marca svg{width:38px;height:22px}#btnRadio b{display:none}#btnRadio{padding:0 14px}}
 </style>
 <header>
   <div class="wrap">
-    <a class="marca" href="#inicio" data-nombre>Espacio 360</a>
+    <a class="marca" href="#inicio" aria-label="Espacio 360, inicio"><svg viewBox="0 0 240 140" aria-hidden="true"><defs><clipPath id="kc"><path d="M4 70C50 22 86 6 120 6S190 22 236 70C190 118 154 134 120 134S50 118 4 70Z"/></clipPath><mask id="km" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="140"><rect width="240" height="140" fill="#fff"/><circle cx="120" cy="70" r="51"/><path d="M60 20C48 42 54 62 76 84M180 120C192 98 186 78 164 56" fill="none" stroke="#000" stroke-width="6"/></mask><mask id="kg" maskUnits="userSpaceOnUse" x="80" y="30" width="80" height="80"><circle cx="120" cy="70" r="31" fill="#fff"/></mask></defs><g clip-path="url(#kc)"><g mask="url(#km)"><path fill="#4cbb17" d="M0 0h240v140H0z"/><path fill="#2f9483" d="M0 0L60 20C48 42 54 62 76 84L164 56C186 78 192 98 180 120L240 140H0Z"/></g></g><circle cx="120" cy="70" r="31" fill="#a3d65c" mask="url(#kg)"/></svg><b>Espacio <span>360</span></b></a>
     <nav class="scroll" aria-label="Secciones">
       <a href="#titulares">Titulares</a>
       <a href="#publicaciones">Publicaciones</a>
@@ -63,6 +67,7 @@ nav a:hover{background:#ffffff14;color:#fff}
       <a href="#podcast">Podcast</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#idiomas">Idiomas</a>
+      <a href="#apoyo" id="navApoyo" hidden>Apoya</a>
       <a href="#sobre">Sobre</a>
     </nav>
     <button id="btnRadio" class="btn" aria-expanded="false" aria-controls="radio"><span class="ondas" aria-hidden="true"><i></i><i></i><i></i></span><b>Radio</b></button>
@@ -75,6 +80,7 @@ nav a:hover{background:#ffffff14;color:#fff}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
 .hero h1{font-size:clamp(46px,8vw,92px);letter-spacing:-.03em}
 .hero h1 span{color:var(--acento)}
+.hero .ojo{display:block;width:clamp(190px,24vw,300px);height:auto;margin:0 0 14px}
 #lema{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:14px 0 12px;color:#e6eef1;max-width:30ch}
 .hero p.intro{font-family:var(--serif);font-size:17px;color:#c9d6db;max-width:52ch;margin:0 0 24px}
 .acciones{display:flex;flex-wrap:wrap;gap:10px}
@@ -91,7 +97,8 @@ figure.hmap figcaption{font-size:14px;color:#b9c7cd;margin-top:8px;text-align:ri
 <section id="inicio">
   <div class="wrap hero">
     <div>
-      <h1 data-nombre>Espacio 360</h1>
+      <svg class="ojo" viewBox="0 0 240 140" aria-hidden="true"><defs><clipPath id="ec"><path d="M4 70C50 22 86 6 120 6S190 22 236 70C190 118 154 134 120 134S50 118 4 70Z"/></clipPath><mask id="em" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="140"><rect width="240" height="140" fill="#fff"/><circle cx="120" cy="70" r="51"/><path d="M60 20C48 42 54 62 76 84M180 120C192 98 186 78 164 56" fill="none" stroke="#000" stroke-width="6"/></mask><mask id="eg" maskUnits="userSpaceOnUse" x="80" y="30" width="80" height="80"><circle cx="120" cy="70" r="31" fill="#fff"/><g fill="none" stroke="#000" stroke-width="2.8"><ellipse cx="120" cy="70" rx="13" ry="31"/><path d="M88 70h64M95 54q25 9 50 0M95 86q25-9 50 0"/></g></mask></defs><g clip-path="url(#ec)"><g mask="url(#em)"><path fill="#4cbb17" d="M0 0h240v140H0z"/><path fill="#2f9483" d="M0 0L60 20C48 42 54 62 76 84L164 56C186 78 192 98 180 120L240 140H0Z"/></g></g><circle cx="120" cy="70" r="31" fill="#a3d65c" mask="url(#eg)"/></svg>
+      <h1>Espacio <span>360</span></h1>
       <p id="lema"></p>
       <p class="intro">Un portal para mirar en todas las direcciones: noticias y actualidad, análisis político, geopolítica y análisis internacional, estudios e indicadores, proyectos para el desarrollo, música y un espacio para aprender idiomas con uso funcional. Del Maule a Chile y al mundo, con datos, mapas interactivos y un podcast.</p>
       <div class="acciones">
@@ -278,15 +285,37 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 .leyenda i{height:12px;border-radius:3px}
 .lienzo.cl{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr);gap:16px;align-items:start}
 #mapaCl{width:100%;height:auto;max-height:820px;display:block}
-#mapaCl path,#mapaMu path.p{stroke:light-dark(#fff,#0c1418);cursor:pointer;transition:opacity .15s}
+#mapaCl path{stroke:light-dark(#fff,#0c1418);cursor:pointer;transition:opacity .15s}
 #mapaCl path{stroke-width:.6}
-#mapaCl path:hover,#mapaMu path.p:hover{opacity:.8}
-#mapaCl path.sel,#mapaMu path.sel{stroke:var(--ink);stroke-width:2}
-#mapaMu{width:100%;height:auto;display:block}
-#mapaMu path{stroke:light-dark(#fff,#0c1418);stroke-width:.4}
+#mapaCl path:hover{opacity:.8}
+#mapaCl path.sel{stroke:var(--ink);stroke-width:2}
+#mapaMu{width:100%;height:auto;display:block;background:light-dark(#f4f7f8,#0f1a20);border-radius:12px;margin:12px 0}
+#mapaMu path{stroke:light-dark(#fff,#0c1418);stroke-width:calc(.5px*var(--k,1))}
+#mapaMu path.p,#mapaMu circle{cursor:pointer}
+#mapaMu circle{stroke:light-dark(#16232a,#e8eef0);stroke-width:calc(.6px*var(--k,1))}
+#mapaMu path.p:hover,#mapaMu circle:hover{opacity:.75}
+#mapaMu path.sel,#mapaMu circle.sel{stroke:var(--ink);stroke-width:calc(2px*var(--k,1))}
+.mundo .lead{font-family:var(--serif);font-size:18px;color:var(--soft);max-width:72ch;margin:0 0 18px}
+.mctl{display:grid;gap:6px}.mctl select,#selReg{width:100%;max-width:420px;min-height:44px;font-size:16px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg)}
+.mcab{margin:30px 0 14px}.mcab h3{font-size:clamp(34px,5vw,56px)}.mcab p{margin:6px 0 0;color:var(--soft)}
+.mgrid{columns:3 300px;column-gap:16px}.mgrid>.panel{break-inside:avoid;margin:0 0 16px;display:inline-block;width:100%}
+#fichaMu h4{font-size:20px;margin:0 0 12px;font-weight:800}#fichaMu .panel{margin-bottom:16px}
+.dl{margin:0}.df{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:12px;padding:8px 0;border-top:1px solid var(--line)}.df:first-child{border-top:0}
+.df dt{color:var(--soft);font-size:15px}.df dd{margin:0;font-weight:700;overflow-wrap:anywhere}.df small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.an{font-weight:400;font-size:13px;color:var(--soft);white-space:nowrap}
+.gt{font-size:14px;font-weight:700;color:var(--soft);margin:16px 0 6px}.pie{font-size:13px;color:var(--soft);margin:12px 0 0}.nota2{font-size:15px;margin:0 0 10px}
+.chipsm{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 6px;padding:0}.chipsm li{font-size:14px;padding:4px 10px;border-radius:999px;background:light-dark(#e9f3e2,#1f3322)}
+.gr{width:100%;height:auto;display:block}.gr polyline{fill:none;stroke:light-dark(#3f8f26,#6fbf47);stroke-width:2.5;stroke-linejoin:round}.gr circle{fill:light-dark(#3f8f26,#6fbf47)}.gr rect{fill:light-dark(#3f8f26,#6fbf47)}.gr rect.neg{fill:light-dark(#c2543a,#e07f63)}.gr text{font:500 12px var(--sans);fill:var(--soft)}.gr text.v{font-size:10.5px;fill:var(--ink)}
+.tend ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 24px}.tend li{display:flex;gap:10px}.tend li p{margin:0;font-size:16px}.tend li span{flex:none;font-size:15px;line-height:1.7;color:var(--soft)}.tend .sube span{color:light-dark(#3f8f26,#6fbf47)}.tend .baja span{color:light-dark(#c2543a,#e07f63)}
+.analisis{background:var(--fondo2);color:#e8eef0;border-color:var(--fondo2)}.analisis .lead{color:#e8eef0;margin-bottom:14px}.analisis .pie{color:#b9c7cd}.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-bottom:12px}.agrid b{color:#a3d65c}.agrid p{margin:4px 0 0;font-size:15px}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
+#mapaReg{width:100%;height:auto;max-height:640px;display:block}#mapaReg path{stroke:light-dark(#fff,#0c1418);stroke-width:.8;cursor:pointer}#mapaReg path:hover{opacity:.75}#mapaReg path.sel{stroke:var(--ink);stroke-width:2.4}
+#fichaReg h5{font-size:28px;font-weight:800;margin:18px 0 2px;line-height:1.1}.sub2{margin:0 0 8px;color:var(--soft);font-size:15px}
+.rlist{max-height:320px;overflow-y:auto;padding-right:6px}
+@media(max-width:860px){.rgrid{grid-template-columns:minmax(0,1fr)}}
 .barras-cl{margin-top:12px}
-.barras-cl .fila,#barMu .fila{grid-template-columns:minmax(0,8.5em) minmax(0,1fr);margin:4px 0;font-size:14px}
-.barras-cl .fila .bar,#barMu .fila .bar{height:18px}
+.barras-cl .fila{grid-template-columns:minmax(0,8.5em) minmax(0,1fr);margin:4px 0;font-size:14px}
+.barras-cl .fila .bar{height:18px}
 @media(max-width:520px){.lienzo.cl{grid-template-columns:minmax(80px,110px) minmax(0,1fr)}}
 .pronto{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:clamp(24px,4vw,48px);font-family:var(--serif);font-size:18px;max-width:60ch}
 @media(max-width:860px){.mapa{grid-template-columns:minmax(0,1fr)}}
@@ -337,20 +366,17 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
         <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por región); límites regionales de la Biblioteca del Congreso Nacional. La superficie es aproximada, calculada a partir de esos límites, y considera solo el territorio continental (el mapa no dibuja Rapa Nui ni el archipiélago Juan Fernández).</p>
       </div>
     </div>
-    <div id="tab-mundo" class="mapa mundo" hidden>
+    <div id="tab-mundo" class="mundo" hidden>
+      <p class="lead">Toca un país para ver su población, su economía, con quién comercia, qué recursos tiene, cómo evoluciona su productividad y qué hace en ciencia. Más abajo aparecen todas sus regiones.</p>
       <div class="lienzo">
-        <svg id="mapaMu" role="img" aria-label="Mapa mundial con los principales destinos de las exportaciones de Chile en 2025"></svg>
+        <div class="mctl"><div><label class="sel" for="selPais">Buscar un país</label><select id="selPais"></select></div>
+          <div class="modo" id="modoMu" role="group" aria-label="Colorear el mapa del mundo por"></div>
+          <div class="modo" id="zonaMu" role="group" aria-label="Acercar a un continente"></div></div>
+        <svg id="mapaMu" role="img" aria-label="Mapa interactivo de todos los países del mundo"></svg>
         <div id="leyendaMu" class="leyenda"></div>
       </div>
-      <div>
-        <div id="fichaMu" class="ficha"></div>
-        <div class="panel" style="margin-top:14px">
-          <h3>Los 10 principales destinos</h3>
-          <p class="ayuda">Exportaciones de bienes y servicios de Chile en 2025. Toca un país para verlo en el mapa.</p>
-          <div id="barMu"></div>
-        </div>
-        <p class="fuentes">Fuente: Subsecretaría de Relaciones Económicas Internacionales (SUBREI), <a href="https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/fichas/informe-comercial_enero_diciembre_2025.pdf" target="_blank" rel="noopener">Informe Comercial 2025, enero a diciembre</a>, pp. 37 y 38. Límites de países: Natural Earth.</p>
-      </div>
+      <div id="fichaMu" aria-live="polite"></div>
+      <p class="fuentes"><span id="actMu"></span> Fuentes: <a href="https://data.worldbank.org/" target="_blank" rel="noopener">Banco Mundial, Indicadores del desarrollo mundial</a> (población, economía, productividad y ciencia); CIA World Factbook, vía el archivo público <a href="https://github.com/factbook/factbook.json" target="_blank" rel="noopener">factbook.json</a> (socios comerciales, productos y recursos naturales); <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (población, superficie y capital de las regiones, con la fecha de cada dato); SUBREI, <a href="https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/fichas/informe-comercial_enero_diciembre_2025.pdf" target="_blank" rel="noopener">Informe Comercial 2025</a> (exportaciones de Chile). Límites: Natural Earth; son referenciales y no implican una posición de este sitio sobre territorios en disputa.</p>
     </div>
   </div>
 </section>
@@ -456,6 +482,22 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 </section>
 
 <style>
+#apoyo{background:light-dark(#eef1f2,#101b21)}
+.apg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:26px}
+.apc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.apc h3{font-size:25px}.apc p{font-family:var(--serif);font-size:17px;margin:0;color:var(--soft)}.apc .btn{background:var(--acento);color:var(--tinta-acento);align-self:flex-start;margin-top:auto}
+.apc ul{margin:0;padding-left:20px}.apc .correo{font-weight:700;overflow-wrap:anywhere}
+</style>
+<section id="apoyo" hidden>
+  <div class="wrap">
+    <p class="kicker">Apoya el proyecto</p>
+    <h2>Espacio 360 es independiente y gratuito</h2>
+    <div class="apg" id="apGrid"></div>
+    <p class="nota">Quien aporta o auspicia no decide qué se publica. Los textos auspiciados y los enlaces con comisión se identifican siempre.</p>
+  </div>
+</section>
+
+<style>
 #sobre{border-top:1px solid var(--line)}
 .sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px}
 .sobre p{font-family:var(--serif);font-size:18px;margin:0 0 10px;max-width:60ch}
@@ -526,9 +568,9 @@ dialog#lector::backdrop{background:#0c1418cc}
   <p id="rTema" aria-live="polite" hidden></p>
   <p id="rAviso" hidden></p>
   <div class="rctl" id="rCtl" hidden>
-    <button id="rPrev" aria-label="Tema anterior">&#9198;&#xFE0E;</button>
+    <button id="rPrev" aria-label="Tema anterior"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 3h3v14H3zM17 3v14L7 10z"/></svg></button>
     <button id="rPlay">Pausar</button>
-    <button id="rNext" aria-label="Tema siguiente">&#9197;&#xFE0E;</button>
+    <button id="rNext" aria-label="Tema siguiente"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M14 3h3v14h-3zM3 3v14l10-7z"/></svg></button>
     <label>Volumen <input id="rVol" type="range" min="0" max="100" value="70"></label>
   </div>
 </aside>
@@ -700,8 +742,8 @@ if (M) {
   m.addEventListener("click", e => { const p = e.target.closest("path"); if (p) elegir(p.dataset.i); });
   $("#selComuna").addEventListener("change", e => elegir(e.target.value));
   $("#ficha").addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) elegir(b.dataset.i); });
-  $$(".modo button").forEach(b => b.addEventListener("click", () => {
-    modo = b.dataset.modo; $$(".modo button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  $$("[data-modo]").forEach(b => b.addEventListener("click", () => {
+    modo = b.dataset.modo; $$("[data-modo]").forEach(x => x.setAttribute("aria-pressed", x === b));
     etiquetas.forEach(t => t.style.display = modo === "p" ? "" : "none");
     $("#leyenda").hidden = modo !== "n";
     pintar();
@@ -796,48 +838,6 @@ if (CL) {
   addEventListener("claude:export", e => e.detail.setRows("#barCl", CL.regiones.map(r => ({ "Región": r.n, "Capital": r.cap, "Población 2024": r.pob, "Superficie aprox. (km²)": r.km2, "Habitantes por km²": +(r.pob / r.km2).toFixed(1) }))));
 }
 
-// ---------- Mapa del mundo: destinos de las exportaciones de Chile (SUBREI, 2025)
-const MU = window.MUNDO;
-const DEST = [["CN", 38969, 35.4], ["US", 18371, 16.7], ["JP", 8580, 7.8], ["KR", 5015, 4.6], ["BR", 4894, 4.4], ["IN", 4069, 3.7], ["NL", 2174, 2.0], ["PE", 2174, 2.0], ["ES", 2097, 1.9], ["MX", 1963, 1.8]];
-const EXPO_TOTAL = 110194;
-if (MU) {
-  const nomPais = (() => { let d; try { d = new Intl.DisplayNames(["es"], { type: "region" }); } catch { } return (a, n) => { try { return (a && d && d.of(a)) || n; } catch { return n; } }; })();
-  const m = $("#mapaMu"); m.setAttribute("viewBox", `0 0 ${MU.w} ${MU.h}`);
-  const RAMPA_MU = ["#cfe8bf", "#8fcf6a", "#4cbb17", "#2f7f12", "#1b4d0b"], CORTES_MU = [2, 4, 10, 20];
-  const claseMu = v => CORTES_MU.filter(x => v >= x).length;
-  const dest = Object.fromEntries(DEST.map(([a, mm, pct], k) => [a, { mm, pct, pos: k + 1 }]));
-  let selMu = null;
-  const pathsMu = MU.paises.map((p, i) => {
-    const d = dest[p.a], el = svgEl("path", { d: p.d, "data-i": i, class: "p" });
-    el.style.fill = p.a === "CL" ? "var(--fondo)" : d ? RAMPA_MU[claseMu(d.pct)] : "light-dark(#d4dadd,#2e4046)";
-    const t = svgEl("title", {}); t.textContent = nomPais(p.a, p.n) + (d ? ` · ${num(d.pct, 1)} % de las exportaciones` : ""); el.append(t);
-    m.append(el); return el;
-  });
-  $("#leyendaMu").innerHTML = RAMPA_MU.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "menos de " + CORTES_MU[0] + " %" : i === RAMPA_MU.length - 1 ? "más de " + CORTES_MU[i - 1] + " %" : CORTES_MU[i - 1] + " a " + CORTES_MU[i] + " %"}</span>`).join("") + `<span><i style="background:var(--fondo)"></i>Chile</span><span style="flex-basis:100%">Parte de las exportaciones chilenas de 2025 que fue a cada país (solo los 10 principales destinos tienen color)</span>`;
-  const mx = DEST[0][1];
-  $("#barMu").innerHTML = DEST.map(([a, mm, pct]) => `<div class="fila btn-fila" role="button" tabindex="0" data-a="${a}"><span>${esc(nomPais(a, a))}</span><span class="bar"><i style="width:${(60 * mm / mx).toFixed(1)}%;background:${RAMPA_MU[claseMu(pct)]}"></i><em>${num(pct, 1)} %</em></span></div>`).join("");
-  function fichaMu() {
-    const p = selMu == null ? null : MU.paises[selMu], d = p && dest[p.a];
-    if (!p) {
-      $("#fichaMu").innerHTML = `<h3>Chile vende al mundo</h3><dl><dt>Exportaciones 2025</dt><dd>US$ ${num(EXPO_TOTAL)} millones<small>Bienes y servicios · SUBREI</small></dd><dt>Primer destino</dt><dd>China, con el ${num(DEST[0][2], 1)} %<small>Más del doble que Estados Unidos, el segundo destino</small></dd></dl><p>Toca un país del mapa o de la lista para ver cuánto le vendió Chile.</p>`;
-      return;
-    }
-    const nom = esc(nomPais(p.a, p.n));
-    $("#fichaMu").innerHTML = p.a === "CL" ? `<h3>${nom}</h3><p>Desde aquí salen las exportaciones. En 2025 sumaron US$ ${num(EXPO_TOTAL)} millones en bienes y servicios.</p>`
-      : d ? `<h3>${nom}</h3><span class="etq" style="background:var(--acento)">Destino n.° ${d.pos}</span>
-        <dl><dt>Exportaciones de Chile</dt><dd>US$ ${num(d.mm)} millones<small>Bienes y servicios vendidos a ${nom} en 2025</small></dd>
-        <dt>Participación</dt><dd>${num(d.pct, 1)} %<small>De cada 100 dólares que Chile exportó, ${num(d.pct, 1)} fueron a ${nom}</small></dd></dl>`
-      : `<h3>${nom}</h3><p>No está entre los 10 principales destinos de las exportaciones chilenas de 2025.</p>`;
-  }
-  function elegirMu(i) { selMu = i == null ? null : +i; pathsMu.forEach((p, k) => p.classList.toggle("sel", k === selMu)); if (selMu != null) m.append(pathsMu[selMu]); fichaMu(); }
-  m.addEventListener("click", e => { const p = e.target.closest("path"); if (p) elegirMu(p.dataset.i); });
-  const porA = a => MU.paises.findIndex(p => p.a === a);
-  $("#barMu").addEventListener("click", e => { const f = e.target.closest("[data-a]"); if (f) elegirMu(porA(f.dataset.a)); });
-  $("#barMu").addEventListener("keydown", e => { const f = e.target.closest("[data-a]"); if (f && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); elegirMu(porA(f.dataset.a)); } });
-  elegirMu(null);
-  addEventListener("claude:export", e => e.detail.setRows("#barMu", DEST.map(([a, mm, pct], k) => ({ "Lugar": k + 1, "País": nomPais(a, a), "Exportaciones 2025 (US$ millones)": mm, "Participación (%)": pct }))));
-}
-
 // ---------- Indicadores al día (datos/indicadores.json, actualizado cada día en GitHub)
 function linea(v) {
   if (!Array.isArray(v) || v.length < 2) return "";
@@ -883,6 +883,17 @@ fetch("datos/indicadores.json", { cache: "no-store" }).then(r => r.ok ? r.json()
 const app = $("#btnApp");
 if (S.appIdiomas) { app.href = S.appIdiomas; app.target = "_blank"; app.rel = "noopener"; $("#appNota").textContent = "Se abre en una pestaña nueva."; }
 else { app.setAttribute("aria-disabled", "true"); app.addEventListener("click", e => e.preventDefault()); $("#appNota").textContent = "La app está en construcción. Pronto podrás entrar desde aquí."; }
+
+// ---------- Apoyo: cada tarjeta aparece sola cuando su dato está en config.js
+{
+  const A = S.apoyo || {}, ok = u => /^https:\/\//.test(String(u || "")), T = [];
+  if (ok(A.aporte) || ok(A.aporteExterior)) T.push(`<h3>Haz un aporte</h3><p>Desde el monto que quieras. Sirve para mantener las noticias, los mapas y el podcast.</p>${ok(A.aporte) ? `<a class="btn" href="${esc(A.aporte)}" target="_blank" rel="noopener">Aportar en pesos</a>` : ""}${ok(A.aporteExterior) ? `<a class="btn" href="${esc(A.aporteExterior)}" target="_blank" rel="noopener">Aportar desde otro país</a>` : ""}`);
+  if (A.correo) T.push(`<h3>Auspicia o encarga un estudio</h3><p>Auspicios del podcast y de secciones, y trabajos a pedido:</p><ul><li>Informes territoriales y mapas de datos</li><li>Minutas de coyuntura política y económica</li><li>Perfiles de países y mercados</li></ul><p class="correo">${esc(A.correo)}</p>`);
+  const L = (A.libros || []).filter(l => l && l.titulo && ok(l.url));
+  if (L.length) T.push(`<h3>Libros recomendados</h3><ul>${L.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener sponsored">${esc(l.titulo)}</a>${l.autor ? ", " + esc(l.autor) : ""}</li>`).join("")}</ul><p>Si compras desde aquí, el sitio recibe una comisión y a ti no te cuesta más.</p>`);
+  $("#apGrid").innerHTML = T.map(t => `<div class="apc">${t}</div>`).join("");
+  $("#apoyo").hidden = $("#navApoyo").hidden = !T.length;
+}
 
 // ---------- Radio (canales y temas en radio.js; suena con el reproductor oficial de YouTube)
 const vistaPrevia = !!self.claude || /claude/i.test(location.hostname);
@@ -970,5 +981,6 @@ $("#rVol").addEventListener("input", e => { if (yt && listo) { yt.unMute(); yt.s
 canales();
 }
 </script>
+<script src="mundo.js"></script>
 </body>
 </html>

@@ -20,6 +20,14 @@ window.SITIO = {
   //            false = solo aparecen los que apruebas (noticias.json).
   noticias: { automaticas: false },
 
+  // INGRESOS. Cada tarjeta de «Apoya» aparece sola cuando completas su dato.
+  apoyo: {
+    aporte: "",         // «Tu link» de Mercado Pago Chile
+    aporteExterior: "", // Ko-fi, Buy Me a Coffee u otro, para personas de otros países
+    correo: "",         // correo público para auspicios y encargos de estudios
+    libros: [],         // con tu enlace de afiliado: { titulo: "", autor: "", url: "" }
+  },
+
   // Canal de YouTube del podcast. "canal" es el ID que empieza con UC
   // (YouTube Studio → Configuración → Canal → Configuración avanzada).
   // "enlace" es la dirección pública del canal, ej.: "https://www.youtube.com/@tucanal".

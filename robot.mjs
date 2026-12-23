@@ -18,7 +18,7 @@ const FUENTES = [
   { medio: "El País", url: EP + "section/economia/portada", tema: "Economía" },
   { medio: "El País", url: EP + "section/ciencia/portada", tema: "Ciencia" },
   { medio: "El País", url: EP + "section/tecnologia/portada", tema: "Tecnología" },
-  { medio: "El País", url: EP + "section/chile/portada", tema: "Chile" },
+  { medio: "El País", url: EP + "section/chile/portada" },
   { medio: "Sonar FM", url: "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA", video: true },
 ];
 
@@ -44,7 +44,7 @@ const PESO = { "Chile": 3, "Tecnología": 1.6, "Ciencia": 1.6, "Medio ambiente":
 // Lo que no corresponde a la línea del sitio
 const FUERA = /\b(hor[oó]scopo|receta|f[uú]tbol|champions|laliga|mundial de f\w+|gol(es)?|tenis|nba|f[oó]rmula 1|celebridad\w*|famos[oa]s?|moda|belleza|sorteo|loter[ií]a|reality|miss universo|quiniela|crucigrama)\b/i;
 const FUERA_L = letra(FUERA);
-const RUTA_FUERA = /\/(deportes?|sports?|gente|estilo|smoda|gastronomia|television|loterias?|horoscopo|videojuegos)\//i;
+const RUTA_FUERA = /^https:\/\/english\.|\/(deportes?|sports?|gente|estilo|smoda|gastronomia|television|loterias?|horoscopo|videojuegos)\//i;
 
 const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", laquo: "«", raquo: "»", ldquo: "“", rdquo: "”", lsquo: "‘", rsquo: "’", ndash: "–", mdash: "—", hellip: "…", iexcl: "¡", iquest: "¿", ntilde: "ñ", Ntilde: "Ñ", aacute: "á", eacute: "é", iacute: "í", oacute: "ó", uacute: "ú", Aacute: "Á", Eacute: "É", Iacute: "Í", Oacute: "Ó", Uacute: "Ú", uuml: "ü" };
 const entidades = s => s.replace(/&(#x[\da-f]+|#\d+|\w+);/gi, (m, e) => {
@@ -98,7 +98,7 @@ const clave = t => t.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "").sl
 export function ordenar(lista, ahora = Date.now()) {
   const vistos = new Set(), cuenta = {}, urls = new Set();
   return lista
-    .filter(n => n.tema && !FUERA_L.test(n.titulo) && !RUTA_FUERA.test(n.url))
+    .filter(n => n.tema && !FUERA_L.test(n.titulo) && !/\bVIDEO\b/.test(n.titulo) && !RUTA_FUERA.test(n.url))
     .filter(n => { const e = ahora - Date.parse(n.fecha); return e < DIAS_MAX * 864e5 && e > -36e5; })
     .sort((a, b) => b.fecha.localeCompare(a.fecha))
     .filter(n => { const k = clave(n.titulo); if (vistos.has(k) || urls.has(n.url)) return false; vistos.add(k); urls.add(n.url); return true; })
@@ -119,7 +119,7 @@ const json = async (ruta, def) => { try { return JSON.parse(await readFile(ruta,
 async function noticias() {
   const previas = (await json("noticias-auto.json", {})).noticias || [];
   const estado = [], nuevas = [], caidos = new Set();
-  for (const f of FUENTES) {
+  await Promise.all(FUENTES.map(async f => {
     try {
       const l = leerFeed(await pedir(f.url), f);
       if (!l.length) throw new Error("sin titulares");
@@ -129,7 +129,7 @@ async function noticias() {
       caidos.add(f.medio);
       estado.push({ medio: f.medio, url: f.url, ok: false, error: String(e.message || e).slice(0, 120) });
     }
-  }
+  }));
   const lista = ordenar([...nuevas, ...previas.filter(n => caidos.has(n.medio))]);
   for (const s of estado) console.log(s.ok ? "✓" : "✗", s.medio, s.ok ? `${s.titulares} titulares` : s.error, s.url);
   console.log("Publicados:", lista.length);
@@ -149,9 +149,11 @@ const IND = [
 ];
 async function indicadores() {
   const out = [], previo = (await json("datos/indicadores.json", {})).indicadores || [];
-  for (const [cod, grupo, nombre, unidad, dec, per, fuente] of IND) {
+  const series = await Promise.all(IND.map(([cod]) => pedir("https://mindicador.cl/api/" + cod).then(JSON.parse).catch(e => e)));
+  for (const [n, [cod, grupo, nombre, unidad, dec, per, fuente]] of IND.entries()) {
     try {
-      const s = (JSON.parse(await pedir("https://mindicador.cl/api/" + cod)).serie || []).filter(x => Number.isFinite(x.valor));
+      if (series[n] instanceof Error) throw series[n];
+      const s = (series[n].serie || []).filter(x => Number.isFinite(x.valor));
       if (!s.length) throw new Error("sin datos");
       s.sort((a, b) => a.fecha.localeCompare(b.fecha));
       const u = s.at(-1), d = new Date(u.fecha);

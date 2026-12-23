@@ -30,11 +30,16 @@ jobs:
       - name: Buscar titulares e indicadores
         run: node robot.mjs
 
+      - name: Datos del mundo (se renuevan una vez al mes)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: node datos-mundo.mjs
+
       - name: Guardar lo nuevo
         run: |
           git config user.name "Robot Espacio 360"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add noticias-auto.json datos
+          git add noticias-auto.json datos mundo
           git diff --cached --quiet || git commit -m "Titulares e indicadores al día"
           git pull --rebase origin main
           git push origin HEAD:main
@@ -42,7 +47,7 @@ jobs:
       - name: Preparar el sitio
         run: |
           mkdir _sitio
-          cp -r *.html *.js *.json datos _sitio/
+          cp -r *.html *.js *.json datos mundo marca _sitio/
 
       - uses: actions/upload-pages-artifact@v4
         with:
