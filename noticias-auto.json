@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-23T20:16:37.749Z",
+ "actualizado": "2026-12-23T20:20:11.819Z",
  "noticias": [
+  {
+   "titulo": "Más de 50 muertos deja el alud de tierra y lodo en Perú",
+   "url": "https://actualidad-rt.com/actualidad/644315-muertos-dejar-alud-tierra-lodo-peru",
+   "medio": "RT en Español",
+   "fecha": "2026-12-23T20:18:45.000Z",
+   "tema": "Internacional"
+  },
   {
    "titulo": "Una tormenta invernal deja decenas de vehículos atrapados y obliga a cerrar carreteras en EE.UU. (VIDEOS)",
    "url": "https://actualidad-rt.com/actualidad/644313-tormenta-invernal-decenas-vehiculos-atrapados-eeuu",
@@ -417,14 +424,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-22T17:17:00.000Z",
    "tema": "Chile"
-  },
-  {
-   "titulo": "🔴 La reacción del Gobierno ante la crisis ambiental en el río Mapocho, bajo la mirada de Axel Callí",
-   "url": "https://www.youtube.com/shorts/f36yC-9K_Lw",
-   "medio": "Sonar FM",
-   "fecha": "2026-12-22T16:13:58.000Z",
-   "tema": "Medio ambiente",
-   "video": true
   }
  ]
 }
