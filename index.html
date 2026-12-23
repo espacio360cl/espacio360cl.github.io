@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Espacio 360, portal panóptico de noticias, actualidad, música, estudios, indicadores y análisis sobre análisis internacional, geopolítica, diplomacia, ciencia política, filosofía política, historia, arqueología, economía y comercio exterior, tecnología e IA y medio ambiente, con foco en la Región del Maule. Incluye titulares de BBC News Mundo, DW, France 24, El País, RT y Sonar FM, filtrables por tema y enlazados a la nota original; estadísticas del Censo 2024 e indicadores diarios del Maule en barras y tarjetas; un mapa interactivo de las 30 comunas del Maule coloreable por provincia, distrito o densidad, otro de las 16 regiones de Chile con el Censo 2024 y un mapa mundial con la ficha de cada país (población, economía, socios comerciales, recursos, productividad, ciencia y tendencias) y de sus regiones; una sección de podcast en video; una radio con un canal de rock (años 60, 70, 90 y 2000) y otro de música electrónica y un acceso a una app para aprender inglés y chino funcional. Diseño editorial tipo revista digital, con bandas gris pizarra y acentos verde kelly.">
 <meta name="description" content="Noticias, análisis político, geopolítica, economía, ciencia y tecnología. Del Maule a Chile y al mundo, con datos, mapas interactivos y radio.">
 <meta property="og:title" content="Espacio 360">
-<meta property="og:description" content="Una mirada en 360 grados: del Maule al mundo. Noticias, análisis, datos, mapas y radio.">
+<meta property="og:description" content="Una mirada en 360 grados: noticias desde Maule hacia el mundo. Análisis, datos, mapas y radio.">
 <meta property="og:type" content="website"><meta property="og:locale" content="es_CL">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="marca/icono.svg" type="image/svg+xml">
@@ -43,7 +43,6 @@ button,select{font:inherit;color:inherit}
 header{position:sticky;top:0;z-index:20;background:var(--fondo2);color:#fff;border-bottom:1px solid #ffffff1f}
 header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .marca{display:flex;align-items:center;gap:10px;font-size:21px;text-decoration:none;letter-spacing:-.01em;flex:none}.marca b{font-weight:800}.marca svg{width:46px;height:27px}
-.marca span{color:#67ac5c}
 nav{display:flex;gap:4px;flex:1}
 nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px;color:#d3dde1;white-space:nowrap}
 nav a:hover{background:#ffffff14;color:#fff}
@@ -58,7 +57,7 @@ nav a:hover{background:#ffffff14;color:#fff}
 </style>
 <header>
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Espacio 360, inicio"><svg viewBox="0 0 238 134" aria-hidden="true"><path fill="#67ac5c" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#67ac5c" cx="120.25" cy="67.08" r="28.83"/></svg><b>Espacio <span>360</span></b></a>
+    <a class="marca" href="#inicio" aria-label="Espacio 360, inicio"><svg viewBox="0 0 238 134" aria-hidden="true"><path fill="#4cbb17" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#4cbb17" cx="120.25" cy="67.08" r="28.83"/><path fill="#fff" stroke="#fff" stroke-width="0.77" stroke-linejoin="round" d="M104.75 45.21L111.48 45.69L113.64 49.05L113.88 52.42L115.81 52.66L117.01 50.74L119.65 50.50L118.93 53.38L121.82 54.10L121.58 57.23L123.26 58.19L127.11 55.54L132.64 56.51L136.48 59.39L138.65 62.52L145.86 65.16L147.06 67.33L144.66 70.69L142.74 75.98L138.89 77.43L135.04 82.23L133.60 84.64L130.95 85.36L130.23 88.49L129.27 92.33L126.63 90.65L126.63 84.16L128.31 73.10L124.94 70.45L122.06 65.16L123.74 59.39L121.58 59.87L118.45 56.99L109.55 52.90L110.04 49.29L107.63 50.98L104.99 47.13ZM119.89 48.57L122.54 48.81L128.79 51.70L127.83 52.90L124.46 51.70Z"/></svg><b>Espacio 360</b></a>
     <nav class="scroll" aria-label="Secciones">
       <a href="#titulares">Titulares</a>
       <a href="#articulos">Artículos</a>
@@ -77,9 +76,8 @@ nav a:hover{background:#ffffff14;color:#fff}
 <style>
 #inicio{background:var(--fondo);color:#fff;padding:clamp(36px,6vw,72px) 0;position:relative;overflow:hidden}
 #inicio::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,#00000033);pointer-events:none}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
 .hero h1{font-size:clamp(46px,8vw,92px);letter-spacing:-.03em}
-.hero h1 span{color:#67ac5c}
 .hero .ojo{display:block;width:clamp(230px,30vw,400px);height:auto;margin:0 0 18px}
 #lema{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:14px 0 12px;color:#e6eef1;max-width:30ch}
 .hero p.intro{font-family:var(--serif);font-size:17px;color:#c9d6db;max-width:52ch;margin:0 0 24px}
@@ -87,18 +85,19 @@ nav a:hover{background:#ffffff14;color:#fff}
 .acciones .b1{background:var(--acento);color:var(--tinta-acento)}.acciones .b2{background:#ffffff1a;color:#fff;border:1px solid #ffffff40}
 .temas{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
 .temas li{font-size:14px;padding:6px 12px;border-radius:999px;background:#ffffff14;color:#e6eef1}
-figure.hmap{margin:0;position:relative}
-#heroMap{width:100%;height:auto;display:block;max-height:560px}
-#heroMap path.c{stroke:var(--fondo);stroke-width:1.2}
-#heroMap text{font:800 17px var(--sans);fill:#fff;paint-order:stroke;stroke:var(--fondo2);stroke-width:4px;stroke-linejoin:round}
-figure.hmap figcaption{font-size:14px;color:#b9c7cd;margin-top:8px;text-align:right}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}#heroMap{max-height:420px}}
+.portada{display:block;width:100%;padding:0;text-align:left;background:var(--fondo2);color:#fff;border:1px solid #ffffff26;border-radius:18px;overflow:hidden;cursor:pointer}
+.portada:hover{border-color:var(--acento)}
+.portada .foto img{aspect-ratio:16/9}
+.portada .tx{display:block;padding:20px 22px 22px}.portada .cat{display:block;font-size:14px;font-weight:700;color:var(--acento);margin-bottom:8px}
+.portada h2{font-size:clamp(24px,2.6vw,32px);line-height:1.15}
+.portada p{font-family:var(--serif);font-size:16px;color:#c9d6db;margin:10px 0 0}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="inicio">
   <div class="wrap hero">
     <div>
-      <svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila"><defs><mask id="lh" maskUnits="userSpaceOnUse" x="90.4" y="37.2" width="59.7" height="59.7"><circle cx="120.25" cy="67.08" r="28.83" fill="#fff"/><path transform="translate(102.93 45.77) scale(0.4578)" d="M53,23.1L52.2,23.6L52.6,24.5L52,25.4L52.5,26.3L53.3,25.5L52.9,24.9L52.8,24.1L54.9,23.5L55.9,23.6L57,24.7L58.9,24.5L59.4,25L60.5,25.2L61.7,24.5L63.1,24.4L63.3,25.1L65.3,26.1L65.3,27L66.2,27.1L67.9,28.3L68,28.9L69.6,30L69.6,30.6L69.8,30.1L71,30.4L72.3,30.2L73.2,30.5L73.1,31L72.8,31.4L72.9,32.5L73.3,33.1L73.1,34L72.6,34.5L74.8,34.6L75.6,33.1L76,32.6L76.5,32.6L77.1,35L78,35.6L78,36.2L76.9,37.3L76.4,37.6L75.9,38.3L75.6,39.3L76.8,38.8L77.3,39.9L79,39.8L80,38.6L81.5,38.7L83.9,40.1L84.3,41L85.9,41.1L86.6,41.6L87.7,41.8L89.2,41.9L90.8,43.1L92.2,44.7L93.9,45.2L94.2,45.8L94.5,47.9L94.4,48.8L93.7,50.2L92.4,51.6L91.7,51.9L90,54.2L89.4,54L89,55L88.8,57.7L88.2,59.4L87.4,60.9L87.3,61.7L86.3,63.2L85.8,63.5L85.2,64.9L84.6,65L84.1,65.7L81.4,65.5L80.4,66.1L78.8,66.6L77.7,67.4L76.8,68.3L76.5,69.9L76,71.5L74.9,72.3L74.1,73.4L73.3,73.3L72.9,74L72.3,74.4L72,75.3L71.3,76.3L70.5,77L70,77.7L68.8,78.2L67.6,78.1L66.7,77.4L66,77.4L65.6,76.7L66,75.1L65.5,76.4L65.6,77.6L66.4,78.3L66.3,79.4L66.8,80.2L65.8,81.6L65.1,81.9L63.5,82.3L62.3,82.4L61.4,82.2L60.9,84.5L59.6,84.7L58.4,84.3L58.4,85.6L58.9,86.1L59.7,86.1L58.1,87.4L57.6,89L56.5,89.2L55.9,90.4L56.5,91.2L57.4,91.6L57.3,92.2L56.2,92.9L55.6,93.6L55.5,94.3L54.6,94.9L54.3,95.5L54.9,97L54.3,96.9L53.1,97.5L52.9,98.6L52,98.4L50.6,97.3L51,96.7L50.7,95.9L49.7,95.2L50.3,94.4L50.3,92.9L50,91.9L50.4,91.1L49.1,90.7L50.8,89.4L51,88.8L51.6,88.2L51.1,87.9L51.5,85.8L50.8,85.2L50.4,84.5L51,82.3L50.6,80.6L51,80L51.6,78.2L51.9,77.6L52.5,75.9L52.7,74.8L52.5,72.1L52.9,71.3L52.7,70.5L53,69.9L53.6,67.5L53.8,66.2L53.7,65.5L53.7,63.7L54,63.5L54.3,61.9L54.2,59.9L53.9,58.2L52.9,57.4L52.7,57L51.6,56.3L50.1,55.6L48.7,54.8L47.3,53.3L47.4,52.6L46.2,50.4L45.7,50L44.4,46.9L42.7,44.6L41.9,44.2L41.3,42L42.4,40.8L43.1,39.9L42.3,39.9L41.9,39.3L41.7,38.2L42.6,36.9L42.7,36L44.1,35.4L44.1,35.2L44.4,34.2L45.5,33.5L46.1,32.3L45.8,32.1L46,30.1L45.9,29.3L45.2,28.4L44.6,27.5L45,27.1L43.8,26.4L42.3,27.3L42.7,28L41.8,28.5L41.6,27.9L40.7,27.5L39.6,27.3L39.4,27.6L38.5,26.5L37.3,25.8L36.2,25.5L36.1,24.2L35.3,23.4L34.3,22L33.8,21.6L33,21.8L31.2,21.3L30,21.1L28.8,20.4L26.9,18.7L25.8,18.3L25.2,18.9L24,19.3L22.6,19L21.5,18.3L20.5,18.2L19.2,17.7L18.2,16.9L16.5,16.5L16,15.9L14.9,15.4L14.3,14.1L15,12.8L14.6,12.2L14.5,11.5L13.5,10.1L12.6,9.2L12.3,8.6L11.3,8L11.6,7.3L11.1,6.4L10.6,6.1L10.6,5.5L10.1,5.4L9.3,4.1L8.9,2.1L9,1.6L7.5,0.9L7.1,2.7L8.4,4.8L8.4,5.5L9.3,6.8L9.3,7.9L9.7,9.1L9.8,9.8L10.3,9.8L10.8,10.6L10.1,11.3L9.8,10.5L8.3,9.1L8.5,8.3L8.3,7.4L6.4,6.3L7.2,4.9L6.5,3.7L6,3.3L5.9,2L5.6,1.1L5.5,0L7.7,0L11.1,1.4L14,1.4L14.1,0.9L15.9,0.9L17.1,2.2L17.4,3.4L18.5,4.1L19.7,3L20.6,3.1L21.2,3.9L21.5,4.8L22.2,5.7L22.4,6.9L24.2,7.5L24.4,7.4L23.6,9.2L23.2,11.3L23.3,12.4L23.8,13.5L24.4,14.4L25,15.7L25.7,15.7L26.4,16.3L29.3,15.6L29.5,15.9L30.8,14.8L31.4,12.9L32,12.6L33.9,12.2L35.4,12.4L35.3,13L34.5,13.9L34.6,14.5L34.1,15.8L33.5,15.8L33.4,17.9L32.7,18.7L33.4,18.9L34.1,18.7L35.6,18.8L36.2,18.5L38,18.7L38.5,19.4L39.2,19.6L39.2,20.4L38.7,21.5L38.7,22.6L38.3,23.9L38.6,24.3L38.8,24.8L39.8,25.8L40.2,26.4L41.2,26.7L42.6,26.2L43.3,25.7L45,26.1L45.9,26.8L46.4,26.8L47.9,25.9L47.9,25L48.8,23.9L49.8,23.7L50.6,23.7L51.8,23L52.5,22.4ZM52.4,16L52.1,15.8L50.6,15.8L50,16L49.6,15.3L51.3,15.6L51.4,14L52.4,14.2L53.4,13.9L54.8,14.6L56,15.1L55.7,15.6L54.7,15.6ZM41.1,10.3L42.4,10.4L45.9,11.8L46.9,12.4L47.9,12.6L48,13L48.9,13.1L49.6,13.8L48.6,14L47.4,13.9L45.6,14L46.2,13.1L45.3,13.1L44.6,12.2L43.9,12.1L42.5,11.6L41.1,11.4L41,10.9L40,10.9L39.3,11.4L38.2,11.6L38.6,10.9L39.5,10.6ZM54.6,99.8L53.3,99.7L53,98.7L53.6,98.2L53.9,97.4L54.7,97.4L55.1,98.4L55.6,98.9L57,99.9L56.1,100ZM50.6,87L50.1,86.9L50.3,85.2L50.8,85.3L50.9,86.5ZM78.3,37.8L79.7,38.1L79.1,39.4L77.2,39.6L77,39L77.1,37.8Z"/></mask></defs><path fill="#67ac5c" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#67ac5c" cx="120.25" cy="67.08" r="28.83" mask="url(#lh)"/></svg>
-      <h1>Espacio <span>360</span></h1>
+      <svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila"><path fill="#4cbb17" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#4cbb17" cx="120.25" cy="67.08" r="28.83"/><path fill="#fff" stroke="#fff" stroke-width="0.77" stroke-linejoin="round" d="M104.75 45.21L111.48 45.69L113.64 49.05L113.88 52.42L115.81 52.66L117.01 50.74L119.65 50.50L118.93 53.38L121.82 54.10L121.58 57.23L123.26 58.19L127.11 55.54L132.64 56.51L136.48 59.39L138.65 62.52L145.86 65.16L147.06 67.33L144.66 70.69L142.74 75.98L138.89 77.43L135.04 82.23L133.60 84.64L130.95 85.36L130.23 88.49L129.27 92.33L126.63 90.65L126.63 84.16L128.31 73.10L124.94 70.45L122.06 65.16L123.74 59.39L121.58 59.87L118.45 56.99L109.55 52.90L110.04 49.29L107.63 50.98L104.99 47.13ZM119.89 48.57L122.54 48.81L128.79 51.70L127.83 52.90L124.46 51.70Z"/></svg>
+      <h1>Espacio 360</h1>
       <p id="lema"></p>
       <p class="intro">Un portal para mirar en todas las direcciones: noticias y actualidad, análisis político, geopolítica y análisis internacional, estudios e indicadores, proyectos para el desarrollo, música y un espacio para aprender idiomas con uso funcional. Del Maule a Chile y al mundo, con datos, mapas interactivos y un podcast.</p>
       <div class="acciones">
@@ -109,10 +108,7 @@ figure.hmap figcaption{font-size:14px;color:#b9c7cd;margin-top:8px;text-align:ri
         <li>Noticias y actualidad</li><li>Análisis político</li><li>Geopolítica</li><li>Análisis internacional</li><li>Estudios e indicadores</li><li>Proyectos para el desarrollo</li><li>Música</li><li>Idiomas</li>
       </ul>
     </div>
-    <figure class="hmap">
-      <svg id="heroMap" role="img" aria-label="Mapa de la Región del Maule dividido en sus cuatro provincias"></svg>
-      <figcaption>Región del Maule · 4 provincias, 30 comunas</figcaption>
-    </figure>
+    <button class="portada" id="portada" hidden></button>
   </div>
 </section>
 
@@ -131,6 +127,10 @@ figure.hmap figcaption{font-size:14px;color:#b9c7cd;margin-top:8px;text-align:ri
 .tit .com{font-family:var(--serif);font-size:15px;color:var(--soft);margin:0;border-left:3px solid var(--line);padding-left:10px}
 .tit .pie{margin-top:auto;padding-top:8px;font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
 .tit .pie b{color:var(--ink)}
+.foto{display:block;position:relative;overflow:hidden;background:var(--line)}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.foto small{position:absolute;right:0;bottom:0;max-width:100%;box-sizing:border-box;padding:3px 8px;font:500 12px/1.4 var(--sans);color:#fff;background:#0c1418b8;border-radius:8px 0 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tit .foto{margin:-20px -20px 4px}.tit{overflow:hidden}
 #temasTit{display:flex;gap:8px;padding:18px 2px 0}
 #temasTit button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:15px;font-weight:500}
 #temasTit button[aria-pressed=true]{background:var(--fondo);border-color:var(--fondo);color:#fff}
@@ -168,6 +168,9 @@ figure.hmap figcaption{font-size:14px;color:#b9c7cd;margin-top:8px;text-align:ri
 .art.destacado{grid-column:1/-1;background:var(--fondo2);color:#fff;border-color:var(--fondo2);padding:clamp(22px,3vw,34px)}
 .art.destacado h3{font-size:clamp(26px,3.4vw,38px);max-width:24ch}
 .art.destacado p,.art.destacado time{color:#b9c7cd}.art.destacado .cat{color:var(--acento)}
+.art{overflow:hidden}.art .foto{margin:-22px -22px 4px}
+@media(min-width:760px){.art.destacado:has(.foto){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:32px;align-content:center;padding:0 clamp(22px,3vw,34px) 0 0;grid-template-rows:1fr auto auto auto auto 1fr}.art.destacado .foto{grid-row:1/-1;margin:0}.art.destacado .foto img{height:100%;min-height:340px}.art.destacado .cat{grid-row:2}.art.destacado h3{grid-row:3}.art.destacado p{grid-row:4}.art.destacado time{grid-row:5}}
+@media(max-width:759px){.art.destacado .foto{margin:-22px -22px 4px}}
 .nota{font-size:14px;color:var(--soft);margin-top:14px}
 </style>
 <section id="articulos">
@@ -307,7 +310,7 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 .chipsm{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 6px;padding:0}.chipsm li{font-size:14px;padding:4px 10px;border-radius:999px;background:light-dark(#e9f3e2,#1f3322)}
 .gr{width:100%;height:auto;display:block}.gr polyline{fill:none;stroke:light-dark(#3f8f26,#6fbf47);stroke-width:2.5;stroke-linejoin:round}.gr circle{fill:light-dark(#3f8f26,#6fbf47)}.gr rect{fill:light-dark(#3f8f26,#6fbf47)}.gr rect.neg{fill:light-dark(#c2543a,#e07f63)}.gr text{font:500 12px var(--sans);fill:var(--soft)}.gr text.v{font-size:10.5px;fill:var(--ink)}
 .tend ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 24px}.tend li{display:flex;gap:10px}.tend li p{margin:0;font-size:16px}.tend li span{flex:none;font-size:15px;line-height:1.7;color:var(--soft)}.tend .sube span{color:light-dark(#3f8f26,#6fbf47)}.tend .baja span{color:light-dark(#c2543a,#e07f63)}
-.analisis{background:var(--fondo2);color:#e8eef0;border-color:var(--fondo2)}.analisis .lead{color:#e8eef0;margin-bottom:14px}.analisis .pie{color:#b9c7cd}.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-bottom:12px}.agrid b{color:#a3d65c}.agrid p{margin:4px 0 0;font-size:15px}
+.analisis{background:var(--fondo2);color:#e8eef0;border-color:var(--fondo2)}.analisis .lead{color:#e8eef0;margin-bottom:14px}.analisis .pie{color:#b9c7cd}.fpais{margin:12px 0 14px}.fpais img{display:block;width:100%;height:auto;max-height:380px;aspect-ratio:21/9;object-fit:cover;border-radius:12px}.fpais figcaption{font-size:14px;color:#b9c7cd;margin-top:6px}.analisis a{color:#a3d65c}.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-bottom:12px}.agrid b{color:#a3d65c}.agrid p{margin:4px 0 0;font-size:15px}
 .rgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
 #mapaReg{width:100%;height:auto;max-height:640px;display:block}#mapaReg path{stroke:light-dark(#fff,#0c1418);stroke-width:.8;cursor:pointer}#mapaReg path:hover{opacity:.75}#mapaReg path.sel{stroke:var(--ink);stroke-width:2.4}
 #fichaReg h5{font-size:28px;font-weight:800;margin:18px 0 2px;line-height:1.1}.sub2{margin:0 0 8px;color:var(--soft);font-size:15px}
@@ -511,6 +514,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div><p id="autorDesc"></p><p id="correo"></p></div>
   </div>
 </section>
+<style>
+.creditos{padding:18px 0;font-size:14px;color:var(--soft)}.creditos summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}.creditos ul{columns:3 280px;padding-left:18px;margin:6px 0 0}.creditos li{margin:0 0 6px;break-inside:avoid}
+</style>
+<details class="creditos wrap" id="creditos" hidden><summary>Créditos de las imágenes</summary><p>Fotografías de uso libre de Wikimedia Commons, recortadas para esta página. Son imágenes de referencia: no siempre muestran el hecho exacto de la noticia.</p><ul></ul></details>
 <footer><div class="wrap"><span><b data-nombre>Espacio 360</b> · <span id="anio"></span></span><span>Noticias, análisis y datos: del Maule al mundo</span></div></footer>
 
 <style>
@@ -521,6 +528,7 @@ dialog#lector::backdrop{background:#0c1418cc}
 .lect h2{font-size:clamp(28px,4vw,40px);margin:10px 0 8px}
 .lect time{color:var(--soft);font-size:15px}
 .lect .cuerpo p{font-family:var(--serif);font-size:18px;line-height:1.65;margin:0 0 16px}
+.lect figure{margin:20px 0 0}.lect figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}.lect figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 .lect .fuentes{font-size:15px;border-top:1px solid var(--line);padding-top:12px;margin-top:20px}
 #cerrar{float:right;background:var(--line);min-width:44px;justify-content:center;padding:0 14px}
 </style>
@@ -530,6 +538,7 @@ dialog#lector::backdrop{background:#0c1418cc}
     <div class="cat" id="lCat"></div>
     <h2 id="lTit"></h2>
     <time id="lFecha"></time>
+    <figure id="lFoto" hidden></figure>
     <div class="cuerpo" id="lCuerpo" style="margin-top:22px"></div>
     <div class="fuentes" id="lFuentes" hidden></div>
   </div>
@@ -601,6 +610,14 @@ $("#correo").textContent = S.correo ? "Contacto: " + S.correo : "";
 $("#anio").textContent = new Date().getFullYear();
 
 // ---------- Titulares de otros medios
+// Imágenes: img/banco.json guarda las fotos libres con su autor y licencia. Cada noticia
+// nombra la suya en "imagen"; si no la nombra, se usa una de su tema.
+let IMG = {};
+const POR_TEMA = { "Internacional": "naciones-unidas", "Análisis internacional": "naciones-unidas", "Diplomacia y foros internacionales": "naciones-unidas", "Geopolítica y conflictos": "la-haya", "Política": "elecciones", "Análisis político": "elecciones", "Ciencia política": "libros", "Filosofía política": "asamblea-francesa", "Historia": "libros", "Arqueología": "roma", "Economía": "contenedores", "Economía y comercio exterior": "contenedores", "Ciencia": "laboratorio", "Investigación": "laboratorio", "Tecnología": "codigo", "Tecnología e IA": "centro-datos", "Chile": "santiago", "Maule": "rio-maule", "Medio ambiente": "emisiones" };
+const fotoDe = o => IMG[o.imagen] || IMG[POR_TEMA[o.tema || o.cat]] || null;
+const figura = o => { const f = fotoDe(o); return f ? `<span class="foto"><img src="${esc(f.src)}" alt="${esc(f.alt)}" width="960" height="600" loading="lazy" decoding="async"><small>Foto: ${esc(f.autor)} · ${esc(f.licencia)}</small></span>` : ""; };
+const pieFoto = f => `Imagen de referencia: ${esc(f.alt)}. Foto de <a href="${esc(seguro(f.fuente))}" target="_blank" rel="noopener">${esc(f.autor)}</a>, ${/^https?:/.test(f.licUrl || "") ? `<a href="${esc(f.licUrl)}" target="_blank" rel="noopener">${esc(f.licencia)}</a>` : esc(f.licencia)}, vía Wikimedia Commons.`;
+window.ESPACIO_FOTO = { de: fotoDe, pie: pieFoto };
 // noticias.json: elegidos por el autor. noticias-auto.json: los reúne el robot desde los RSS de los medios.
 const tira = $("#tira"), TODOS = "Todos los temas";
 const seguro = u => /^https:\/\//.test(String(u)) ? u : "#";
@@ -620,6 +637,7 @@ function titulares() {
   $("#tAct").textContent = hay && actT ? `Titulares revisados ${cuando(actT)}. La selección es automática y cada medio responde por sus contenidos.` : "";
   tira.innerHTML = hay ? TIT.filter(n => temaT === TODOS || n.tema === temaT).map(n => `
     <a class="tit${n.autor && AUTO ? " autor" : ""}" href="${esc(seguro(n.url))}" target="_blank" rel="noopener">
+      ${figura(n)}
       <span class="tema">${esc(n.tema)}${n.autor && AUTO ? " · Elegido por el autor" : ""}</span>
       <h3>${esc(n.titulo)}</h3>
       ${n.nota ? `<p class="com">${esc(n.nota)}</p>` : ""}
@@ -652,24 +670,32 @@ function grid() {
   const lista = PUB.filter(p => filtro === "Todas" || p.cat === filtro);
   $("#pubs").innerHTML = lista.length ? lista.map((p, i) => `
     <button class="art${i === 0 && filtro === "Todas" ? " destacado" : ""}" data-id="${esc(p.id)}">
+      ${figura(p)}
       <span class="cat">${esc(p.cat)}</span>
       <h3>${esc(p.titulo)}</h3>
       <p>${esc(p.resumen)}</p>
       <time datetime="${esc(p.fecha)}">${esc(fecha(p.fecha))}</time>
     </button>`).join("") : `<p class="nota">Aún no hay artículos en este tema.</p>`;
+  const u = PUB[0], c = $("#portada");
+  c.hidden = !u;
+  if (u) { c.dataset.id = u.id; c.innerHTML = `${figura(u)}<span class="tx"><span class="cat">Lo último · ${esc(u.cat)}</span><h2>${esc(u.titulo)}</h2><p>${esc(u.resumen)}</p></span>`; }
 }
 $("#chips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; filtro = b.dataset.c; chips(); grid(); });
 const lector = $("#lector");
-$("#pubs").addEventListener("click", e => {
-  const b = e.target.closest(".art"); if (!b) return;
-  const p = PUB.find(x => x.id === b.dataset.id); if (!p) return;
+function leer(id) {
+  const p = PUB.find(x => x.id === id); if (!p) return;
+  const im = fotoDe(p); $("#lFoto").hidden = !im;
+  $("#lFoto").innerHTML = im ? `<img src="${esc(im.src)}" alt="${esc(im.alt)}" width="960" height="540"><figcaption>${pieFoto(im)}</figcaption>` : "";
   $("#lCat").textContent = p.cat; $("#lTit").textContent = p.titulo; $("#lFecha").textContent = fecha(p.fecha);
   $("#lCuerpo").innerHTML = (p.cuerpo || []).map(t => `<p>${esc(t)}</p>`).join("");
   const f = p.fuentes || [];
   $("#lFuentes").hidden = !f.length;
   $("#lFuentes").innerHTML = f.length ? "<b>Fuentes</b><br>" + f.map(x => `<a href="${esc(seguro(x.url))}" target="_blank" rel="noopener">${esc(x.t || x.url)}</a>`).join("<br>") : "";
   try { lector.showModal(); } catch { lector.setAttribute("open", ""); }
-});
+  lector.scrollTop = 0;
+}
+$("#pubs").addEventListener("click", e => { const b = e.target.closest(".art"); if (b) leer(b.dataset.id); });
+$("#portada").addEventListener("click", e => leer(e.currentTarget.dataset.id));
 $("#cerrar").addEventListener("click", () => lector.close ? lector.close() : lector.removeAttribute("open"));
 lector.addEventListener("click", e => { if (e.target === lector) lector.close(); });
 chips(); grid();
@@ -679,6 +705,13 @@ traer("publicaciones.json").then(l => {
   PUB.push(...l.filter(p => p && p.id && p.titulo && !ids.has(p.id)));
   PUB.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
   grid();
+});
+traer("img/banco.json").then(b => {
+  if (!b) return;
+  IMG = b; titulares(); grid(); dispatchEvent(new Event("espacio:fotos"));
+  const l = Object.values(b);
+  $("#creditos").hidden = !l.length;
+  $("#creditos ul").innerHTML = l.map(f => `<li><a href="${esc(seguro(f.fuente))}" target="_blank" rel="noopener">${esc(f.alt)}</a>: ${esc(f.autor)}, ${esc(f.licencia)}</li>`).join("");
 });
 addEventListener("claude:export", e => e.detail.setRows("#pubs", PUB.map(p => ({ "Título": p.titulo, "Tema": p.cat, "Fecha": p.fecha, "Resumen": p.resumen, "Texto": (p.cuerpo || []).join(" ") }))));
 
@@ -695,12 +728,6 @@ const CAPITALES = ["Talca", "Curicó", "Linares", "Cauquenes"];
 function svgEl(tag, attrs) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; }
 
 if (M) {
-  // Mapa decorativo de portada
-  const h = $("#heroMap");
-  h.setAttribute("viewBox", `0 0 ${M.w} ${M.h}`);
-  M.comunas.forEach(c => h.append(svgEl("path", { d: c.d, class: "c", fill: COLP[c.p] })));
-  M.provincias.forEach(p => { const t = svgEl("text", { x: p.x, y: p.y, "text-anchor": "middle" }); t.textContent = p.n; h.append(t); });
-
   // Mapa interactivo
   const m = $("#mapa");
   m.setAttribute("viewBox", `0 0 ${M.w} ${M.h}`);

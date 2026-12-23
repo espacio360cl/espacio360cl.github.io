@@ -102,6 +102,10 @@ function tendencias(a) {
 }
 const FLECHA = { sube: "&#9650;", baja: "&#9660;", igual: "&#9654;" }, DICE = { sube: "Sube", baja: "Baja", igual: "Estable" };
 
+// ---------- foto del análisis
+function fotoPais(an) { const E = window.ESPACIO_FOTO, f = E && an.imagen && E.de({ imagen: an.imagen }); return f ? `<figure class="fpais"><img src="${esc(f.src)}" alt="${esc(f.alt)}" width="960" height="540" loading="lazy"><figcaption>${E.pie(f)}</figcaption></figure>` : ""; }
+addEventListener("espacio:fotos", () => { if (T[sel]) ficha(); });
+
 // ---------- ficha del país
 function ficha() {
   const a = sel, f = F[a] || {}, d = D[a] || {}, p = MU.paises[porA[a]] || {}, n = esc(nombre(a)), P = pob(a), Q = pibpc(a), t = tendencias(a), an = T[a];
@@ -121,7 +125,7 @@ function ficha() {
   if (ci) paneles.push(["Ciencia y tecnología", `<dl class="dl">${ci}</dl>`]);
   $("#fichaMu").innerHTML = `
     <div class="mcab"><h3>${n}</h3><p>${[capital ? "Capital: " + esc(capital) : "", esc(p.c || "")].filter(Boolean).join(" · ")}</p></div>
-    ${an ? `<div class="panel analisis"><h4>Hacia dónde va</h4><p class="lead">${esc(an.resumen)}</p><div class="agrid">${(an.sectores || []).map(s => `<div><b>${esc(s.t)}</b><p>${esc(s.d)}</p></div>`).join("")}</div>${an.ciencia ? `<p><b>Ciencia y tecnología:</b> ${esc(an.ciencia)}</p>` : ""}${an.riesgos ? `<p><b>Riesgos:</b> ${esc(an.riesgos)}</p>` : ""}<p class="pie">Análisis del ${esc(an.fecha)}. Fuentes: ${(an.fuentes || []).map(x => `<a href="${esc(enlace(x.url))}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join("; ")}.</p></div>` : ""}
+    ${an ? `<div class="panel analisis"><h4>Hacia dónde va</h4>${fotoPais(an)}<p class="lead">${esc(an.resumen)}</p><div class="agrid">${(an.sectores || []).map(s => `<div><b>${esc(s.t)}</b><p>${esc(s.d)}</p></div>`).join("")}</div>${an.ciencia ? `<p><b>Ciencia y tecnología:</b> ${esc(an.ciencia)}</p>` : ""}${an.riesgos ? `<p><b>Riesgos:</b> ${esc(an.riesgos)}</p>` : ""}<p class="pie">Análisis del ${esc(an.fecha)}. Fuentes: ${(an.fuentes || []).map(x => `<a href="${esc(enlace(x.url))}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join("; ")}.</p></div>` : ""}
     ${t.length ? `<div class="panel tend"><h4>Tendencias en los datos</h4><ul>${t.map(([s, x]) => `<li class="${s}"><span aria-label="${DICE[s]}" title="${DICE[s]}">${FLECHA[s]}</span><p>${x}</p></li>`).join("")}</ul><p class="pie">Calculadas con las series del Banco Mundial. Sirven para orientarse; no son una recomendación de inversión.</p></div>` : ""}
     <div class="mgrid">${paneles.map(([h, c]) => `<section class="panel"><h4>${h}</h4>${c}</section>`).join("") || `<div class="panel"><p>No hay estadísticas internacionales disponibles para este territorio.</p></div>`}</div>
     <div id="regs" class="panel"></div>`;

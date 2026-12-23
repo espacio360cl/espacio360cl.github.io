@@ -1,17 +1,68 @@
 [
  {
-  "titulo": "Kuwait activa sus defensas aéreas después de que Irán reivindicara un ataque contra una base aérea",
-  "url": "https://es-us.noticias.yahoo.com/noticias-22-diciembre-2026-ma%C3%B1ana-060042557.html",
-  "medio": "Yahoo Noticias",
-  "fecha": "2026-12-22T06:00:42Z",
-  "tema": "Geopolítica y conflictos"
+  "titulo": "Francia adelanta las elecciones presidenciales para evitar que coincidan con el 1 de mayo",
+  "url": "https://www.france24.com/es/europa/20261223-francia-adelanta-las-elecciones-presidenciales-para-evitar-que-coincidan-con-el-1-de-mayo",
+  "medio": "France 24",
+  "fecha": "2026-12-23T19:03:00Z",
+  "tema": "Política",
+  "imagen": "elecciones-francia"
+ },
+ {
+  "titulo": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+  "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
+  "medio": "El País",
+  "fecha": "2026-12-23T18:00:00Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "ucrania"
+ },
+ {
+  "titulo": "Presidenta del Colmed por contaminación del Mapocho: \"Faltan datos\" | Sonar Informativo",
+  "url": "https://www.youtube.com/watch?v=M26dj0igCwg",
+  "medio": "Sonar FM",
+  "fecha": "2026-12-23T12:14:00Z",
+  "tema": "Medio ambiente",
+  "video": true,
+  "imagen": "mapocho-providencia"
+ },
+ {
+  "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
+  "url": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-23T12:07:00Z",
+  "tema": "Chile",
+  "imagen": "mapocho"
+ },
+ {
+  "titulo": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
+  "url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-23T10:47:00Z",
+  "tema": "Ciencia",
+  "imagen": "laboratorio"
+ },
+ {
+  "titulo": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
+  "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-22T23:49:00Z",
+  "tema": "Internacional",
+  "imagen": "cuba"
+ },
+ {
+  "titulo": "La deuda externa de Argentina alcanza un récord de 330.147 millones",
+  "url": "https://www.dw.com/es/la-deuda-externa-de-argentina-alcanza-un-r%C3%A9cord-de-330-147-millones/a-80282382",
+  "medio": "DW Español",
+  "fecha": "2026-12-22T20:39:00Z",
+  "tema": "Economía",
+  "imagen": "casa-rosada"
  },
  {
   "titulo": "Von der Leyen critica las restricciones de chips de EE.UU. a la UE y pide replantearlas",
   "url": "https://es-us.noticias.yahoo.com/euronews-noticias-22-diciembre-2026-170511801.html",
   "medio": "Euronews",
   "fecha": "2026-12-22T17:05:11Z",
-  "tema": "Internacional"
+  "tema": "Internacional",
+  "imagen": "union-europea"
  },
  {
   "titulo": "Francia cierra 2026 con un repunte de ciberataques",
@@ -19,27 +70,39 @@
   "medio": "France 24",
   "fecha": "2026-12-22T14:51:00Z",
   "tema": "Tecnología",
-  "video": true
+  "video": true,
+  "imagen": "servidores"
+ },
+ {
+  "titulo": "Kuwait activa sus defensas aéreas después de que Irán reivindicara un ataque contra una base aérea",
+  "url": "https://es-us.noticias.yahoo.com/noticias-22-diciembre-2026-ma%C3%B1ana-060042557.html",
+  "medio": "Yahoo Noticias",
+  "fecha": "2026-12-22T06:00:42Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "defensa-aerea"
  },
  {
   "titulo": "Revista Science nombra impacto transformador de IA en matemáticas como Avance del Año 2026",
   "url": "https://espanol.cgtn.com/2026/12/18/ARTI1797576024200537",
   "medio": "CGTN Español",
   "fecha": "2026-12-18T06:39:00Z",
-  "tema": "Ciencia"
+  "tema": "Ciencia",
+  "imagen": "codigo"
  },
  {
   "titulo": "Banco Central asume un 2026 en recesión y reduce crecimiento para el próximo año",
   "url": "https://www.eldinamo.cl/economia/2026/12/16/banco-central-asume-un-2026-en-recesion-y-reduce-crecimiento-para-el-proximo-ano/",
   "medio": "El Dínamo",
   "fecha": "2026-12-16",
-  "tema": "Economía"
+  "tema": "Economía",
+  "imagen": "pesos-chile"
  },
  {
   "titulo": "Banco Central publica el Informe de Política Monetaria (IPoM) de diciembre de 2026",
   "url": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026",
   "medio": "Banco Central de Chile",
   "fecha": "2026-12-16",
-  "tema": "Chile"
+  "tema": "Chile",
+  "imagen": "banco-central-chile"
  }
 ]

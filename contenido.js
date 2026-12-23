@@ -24,6 +24,7 @@ window.CATEGORIAS = [
 window.PUBLICACIONES = [
   {
     id: "conflictos-cinco-preguntas",
+    imagen: "naciones-unidas",
     cat: "Geopolítica y conflictos",
     fecha: "2026-12-20",
     titulo: "Cómo leer un conflicto internacional en cinco preguntas",
@@ -37,6 +38,7 @@ window.PUBLICACIONES = [
   },
   {
     id: "balanza-comercial",
+    imagen: "puerto",
     cat: "Economía y comercio exterior",
     fecha: "2026-12-20",
     titulo: "Balanza comercial: qué mide y por qué importa a una región exportadora",
@@ -49,6 +51,7 @@ window.PUBLICACIONES = [
   },
   {
     id: "modelo-de-lenguaje",
+    imagen: "centro-datos",
     cat: "Tecnología e IA",
     fecha: "2026-12-20",
     titulo: "Qué es un modelo de lenguaje, en palabras simples",
@@ -61,6 +64,7 @@ window.PUBLICACIONES = [
   },
   {
     id: "maule-provincias-comunas",
+    imagen: "rio-maule",
     cat: "Maule",
     fecha: "2026-12-20",
     titulo: "La Región del Maule: cuatro provincias y treinta comunas",
@@ -73,6 +77,7 @@ window.PUBLICACIONES = [
   },
   {
     id: "plan-descontaminacion",
+    imagen: "smog",
     cat: "Medio ambiente",
     fecha: "2026-12-20",
     titulo: "Qué es un plan de descontaminación atmosférica",
@@ -85,6 +90,7 @@ window.PUBLICACIONES = [
   },
   {
     id: "izquierda-derecha",
+    imagen: "asamblea-francesa",
     cat: "Filosofía política",
     fecha: "2026-12-20",
     titulo: "Izquierda y derecha: de dónde viene la distinción",

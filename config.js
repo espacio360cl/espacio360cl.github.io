@@ -6,7 +6,7 @@
 
 window.SITIO = {
   nombre: "Espacio 360",
-  lema: "Una mirada en 360 grados: del Maule al mundo",
+  lema: "Una mirada en 360 grados: noticias desde Maule hacia el mundo",
   autor: "José San Martín Bustos",
   autorDescripcion:
     "Administrador público en formación, mención Ciencia Política (Universidad de Concepción). " +

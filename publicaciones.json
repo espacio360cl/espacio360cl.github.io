@@ -20,7 +20,8 @@
     "t": "EFE, vía Unitel (22 dic 2026)",
     "url": "https://unitel.bo/noticias/agencias/martes-22-de-diciembre-de-2026-0800-gmt-IH25664095"
    }
-  ]
+  ],
+  "imagen": "chips"
  },
  {
   "id": "ipom-diciembre-2026",
@@ -52,7 +53,8 @@
     "t": "Radio Agricultura (16 dic 2026)",
     "url": "https://www.radioagricultura.cl/noticias/nacional/banco-central-proyecta-caida-de-la-economia-chilena-en-2026-y-advierte-inflacion-de-hasta-5_20261216/"
    }
-  ]
+  ],
+  "imagen": "santiago"
  },
  {
   "id": "science-ia-matematicas-2026",
@@ -80,6 +82,7 @@
     "t": "Potosí Noticias (19 dic 2026)",
     "url": "https://potosinoticias.com/2026/12/19/inteligencia-artificial-revoluciona-las-matematicas-y-destaca-como-avance-cientifico-de-2026/"
    }
-  ]
+  ],
+  "imagen": "matematicas"
  }
 ]

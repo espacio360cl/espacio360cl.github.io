@@ -1,0 +1,114 @@
+{
+ "BW": {
+  "fecha": "2026-12-23",
+  "resumen": "Después de dos años de caída, la economía de Botsuana vuelve a crecer en 2026. Sigue muy atada al diamante, pero el cobre gana terreno con rapidez.",
+  "sectores": [
+   {
+    "d": "Es la gran novedad. Según African Mining Market, el país pasó de no exportar cobre en 2016 a vender 11.100 millones de pulas en 2025, y la mina Khoemacau se amplía con una inversión de 900 millones de dólares.",
+    "t": "Cobre"
+   },
+   {
+    "d": "Explican el repunte de 2026. FurtherAfrica informa una proyección de crecimiento de 3,8 % para el año; el Banco Mundial es algo más prudente, con 3,4 %.",
+    "t": "Diamantes"
+   },
+   {
+    "d": "La consultora Econsult describe un plan de gobierno con seis áreas prioritarias, entre ellas turismo, agricultura, manufactura y servicios financieros y digitales.",
+    "t": "Diversificación"
+   }
+  ],
+  "ciencia": "La empresa estatal de exploración EICB busca nuevos yacimientos y reduce el riesgo de los primeros estudios geológicos para atraer inversión privada.",
+  "riesgos": "La economía cayó 2,8 % en 2024 y 0,7 % en 2025. El Banco Mundial advierte que el diamante sintético es un cambio de fondo y no solo un mal momento del mercado.",
+  "fuentes": [
+   {
+    "t": "FurtherAfrica (nov 2026)",
+    "url": "https://furtherafrica.com/2026/11/03/botswana-diamond-recovery-lifts-2026-growth-to-3-8/"
+   },
+   {
+    "t": "Banco Mundial, perspectivas de Botsuana (2026)",
+    "url": "https://thedocs.worldbank.org/en/doc/bae48ff2fefc5a869546775b3f010735-0500062021/related/mpo-bwa.pdf"
+   },
+   {
+    "t": "African Mining Market (nov 2026)",
+    "url": "https://africanminingmarket.com/diamond-dependent-botswana-economy-shows-signs-of-recovery/27501/"
+   },
+   {
+    "t": "Farmers Platform, con datos de Econsult (ago 2026)",
+    "url": "https://www.farmersplatform.co.bw/articles/cover-story/gaolathes-blueprint-for-a-new-botswana-economy"
+   }
+  ],
+  "imagen": "mina-camion"
+ },
+ "IN": {
+  "fecha": "2026-12-23",
+  "resumen": "India es una de las grandes economías que más crece. La electrónica lidera sus ventas al exterior y el gobierno apuesta por los semiconductores.",
+  "sectores": [
+   {
+    "d": "Sus exportaciones subieron 44 % entre abril y septiembre de 2026, hasta 31.970 millones de dólares, según la oficina de prensa del gobierno indio (PIB).",
+    "t": "Electrónica"
+   },
+   {
+    "d": "La misma fuente informa ventas totales de bienes y servicios por 479.000 millones de dólares en esos seis meses, un récord.",
+    "t": "Comercio exterior"
+   },
+   {
+    "d": "Deloitte registra un alza de 11,9 % de la inversión fija en el primer trimestre del año fiscal, la mayor en cuatro años, aunque señala que la inversión privada todavía debe tomar más fuerza.",
+    "t": "Inversión"
+   }
+  ],
+  "ciencia": "Dun & Bradstreet destaca los incentivos a semiconductores e hidrógeno verde, y el avance de la manufactura apoyada en inteligencia artificial.",
+  "riesgos": "Las cifras de comercio provienen del propio gobierno. Deloitte proyecta un crecimiento de 7,1 % a 7,3 % para el año fiscal 2026-2027 y algo menor para el siguiente.",
+  "fuentes": [
+   {
+    "t": "Press Information Bureau, gobierno de India (nov 2026)",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160795&ModuleId=3&reg=3&lang=1"
+   },
+   {
+    "t": "Deloitte Insights (dic 2026)",
+    "url": "https://www.deloitte.com/us/en/insights/topics/economy/asia-pacific/india-economic-outlook.html"
+   },
+   {
+    "t": "Dun & Bradstreet, India 2026",
+    "url": "https://www.dnb.co.in/files/reports/India-2026-A-DNB-Perspective-Report.pdf"
+   }
+  ],
+  "imagen": "bombay"
+ },
+ "SN": {
+  "fecha": "2026-12-23",
+  "resumen": "El petróleo impulsó un año de fuerte crecimiento, pero en 2026 la economía se frena y el país negocia cómo ordenar sus cuentas.",
+  "sectores": [
+   {
+    "d": "The Rio Times informa que el campo Sangomar produjo 99.000 barriles diarios en el segundo trimestre de 2026. El gas del proyecto GTA también está en producción, según Pan African Visions.",
+    "t": "Petróleo y gas"
+   },
+   {
+    "d": "BowerGroupAsia ubica entre las prioridades la generación eléctrica con gas propio y las redes, abiertas a inversión privada.",
+    "t": "Energía y electricidad"
+   },
+   {
+    "d": "La misma consultora destaca el procesamiento y almacenamiento de alimentos, y la infraestructura de transporte.",
+    "t": "Agroindustria y logística"
+   }
+  ],
+  "riesgos": "La economía creció 6,7 % en 2025, pero solo 2,2 % si se deja fuera el petróleo y el gas. El FMI proyecta 2,2 % para 2026. El BERD señala que la revisión de las cuentas públicas apunta a una deuda superior al 110 % del PIB.",
+  "fuentes": [
+   {
+    "t": "The Rio Times (nov 2026)",
+    "url": "https://www.riotimesonline.com/senegal-economy-key-players-2026/"
+   },
+   {
+    "t": "BERD, Transition Report 2025-26: Senegal",
+    "url": "https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-2025/country-assessments/Sub-Saharan-Africa/transition-report-2025-26-CA-Senegal.pdf"
+   },
+   {
+    "t": "Pan African Visions (oct 2026)",
+    "url": "https://panafricanvisions.com/2026/10/senegal-is-ready-for-its-next-investment-cycle/"
+   },
+   {
+    "t": "BowerGroupAsia (dic 2025)",
+    "url": "https://bowergroupasia.com/senegal-forecast-reform-continuity-robust-growth-and-ppp-driven-sectoral-investment/"
+   }
+  ],
+  "imagen": "dakar"
+ }
+}
