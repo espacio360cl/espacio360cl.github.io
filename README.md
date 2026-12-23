@@ -1,0 +1,18 @@
+# Espacio 360
+
+Portal de José San Martín Bustos: noticias, análisis político e internacional, economía, ciencia y tecnología, datos y mapas del Maule, Chile y el mundo, y radio.
+
+## Qué hace cada archivo
+
+| Archivo | Para qué sirve |
+|---|---|
+| `config.js` | Nombre del sitio, autor, correo, canal del podcast y app de idiomas |
+| `radio.js` | Canciones de los canales Rock y Electrónica |
+| `noticias.json` | Titulares aprobados por el autor: son los que se ven en la página |
+| `noticias-auto.json` | Titulares candidatos que reúne el robot. No se ven en la página. No editar: se reescribe solo |
+| `publicaciones.json` | Artículos nuevos |
+| `contenido.js` | Temas y artículos de inicio |
+| `robot.mjs` | Lee los titulares de los medios y los indicadores económicos |
+| `.github/workflows/actualizar.yml` | Hace correr el robot cada 6 horas y publica el sitio |
+
+El robot guarda solo título, medio, fecha y enlace: cada tarjeta lleva a la nota original.

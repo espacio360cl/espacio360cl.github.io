@@ -1,0 +1,85 @@
+[
+ {
+  "id": "ley-chips-eeuu-ue",
+  "cat": "Geopolítica y conflictos",
+  "fecha": "2026-12-23",
+  "titulo": "Los chips vuelven a tensar la relación entre Washington y Bruselas",
+  "resumen": "El Congreso de Estados Unidos aprobó nuevos controles a la exportación de semiconductores que alcanzarían también a sus aliados. La Comisión Europea pide replantearlos.",
+  "cuerpo": [
+   "La disputa por los semiconductores ya no enfrenta solo a Estados Unidos y China. Según Euronews, la presidenta de la Comisión Europea, Ursula von der Leyen, criticó una norma recién aprobada por el Congreso estadounidense, conocida como ley Match, que restringe la exportación de chips usados en inteligencia artificial.",
+   "El punto que molesta a Bruselas es el alcance de la ley. Euronews explica que sus controles son extraterritoriales, es decir, que también obligarían a empresas y gobiernos aliados de Washington. El texto salió adelante con amplia mayoría en las dos cámaras. La agencia EFE, en su resumen del 22 de diciembre publicado por Unitel, recoge que la Unión Europea lamentó la aprobación.",
+   "Hasta aquí los hechos. En clave de análisis, el caso muestra una tensión conocida en la política internacional: los controles tecnológicos funcionan mejor cuando los aliados participan, pero pierden apoyo cuando esos aliados los sienten impuestos. Quien defiende la ley puede sostener que, sin reglas comunes, los chips avanzados llegarían a sus rivales por terceros países. Quien la critica responde que una decisión unilateral daña la confianza y castiga a industrias amigas.",
+   "Para países como Chile, que no fabrican chips pero dependen de ellos, conviene seguir dos cosas: si la ley entra en vigor tal como fue aprobada y si Europa negocia excepciones o responde con medidas propias."
+  ],
+  "fuentes": [
+   {
+    "t": "Euronews, vía Yahoo Noticias (22 dic 2026)",
+    "url": "https://es-us.noticias.yahoo.com/euronews-noticias-22-diciembre-2026-170511801.html"
+   },
+   {
+    "t": "EFE, vía Unitel (22 dic 2026)",
+    "url": "https://unitel.bo/noticias/agencias/martes-22-de-diciembre-de-2026-0800-gmt-IH25664095"
+   }
+  ]
+ },
+ {
+  "id": "ipom-diciembre-2026",
+  "cat": "Economía y comercio exterior",
+  "fecha": "2026-12-23",
+  "titulo": "Chile cerraría 2026 con su economía en caída: qué dice el Banco Central",
+  "resumen": "El último informe del año proyecta una baja del PIB de 0,5 %, una inflación cercana al 5 % y una tasa de interés más alta.",
+  "cuerpo": [
+   "El Banco Central publicó el 16 de diciembre su Informe de Política Monetaria, el documento donde explica cómo ve la economía y qué espera hacia adelante. El dato central es que el PIB, la suma de todo lo que el país produce en un año, bajaría 0,5 % en 2026.",
+   "La minería explica buena parte del resultado: el organismo calcula que su actividad caería cerca de 7,5 % en el año. El resto de la economía crecería apenas 0,5 %. Radio Agricultura destaca que solo en el tercer trimestre la producción minera retrocedió 14,7 % frente al mismo período del año anterior.",
+   "Al mismo tiempo, los precios suben más rápido. La inflación anual llegó a 4,8 % en noviembre, sobre todo por los combustibles, y el Banco Central vincula esa presión con la prolongación del conflicto en Medio Oriente. La meta es 3 % y el informe no espera volver a ella antes de mediados de 2028.",
+   "Con ese panorama, el Consejo subió la tasa de interés de 4,5 % a 4,75 %, una decisión que El Dínamo describe como sorpresiva. Una tasa más alta encarece los créditos y enfría el consumo, lo que ayuda a frenar los precios.",
+   "Ahí está el dilema: una economía que cae pediría tasas más bajas, y una inflación que sube pide tasas más altas. Para una región agroexportadora como el Maule, el informe deja una pregunta práctica: un peso más débil mejora lo que se recibe por exportar, pero encarece el combustible, los fertilizantes y la maquinaria importada."
+  ],
+  "fuentes": [
+   {
+    "t": "Banco Central de Chile, nota de prensa del IPoM (16 dic 2026)",
+    "url": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+   },
+   {
+    "t": "Banco Central de Chile, IPoM de diciembre de 2026",
+    "url": "https://www.bcentral.cl/areas/politica-monetaria/informe-de-politica-monetaria"
+   },
+   {
+    "t": "El Dínamo (16 dic 2026)",
+    "url": "https://www.eldinamo.cl/economia/2026/12/16/banco-central-asume-un-2026-en-recesion-y-reduce-crecimiento-para-el-proximo-ano/"
+   },
+   {
+    "t": "Radio Agricultura (16 dic 2026)",
+    "url": "https://www.radioagricultura.cl/noticias/nacional/banco-central-proyecta-caida-de-la-economia-chilena-en-2026-y-advierte-inflacion-de-hasta-5_20261216/"
+   }
+  ]
+ },
+ {
+  "id": "science-ia-matematicas-2026",
+  "cat": "Tecnología e IA",
+  "fecha": "2026-12-23",
+  "titulo": "La revista Science elige a la IA en matemáticas como avance del año",
+  "resumen": "El reconocimiento apunta a demostraciones logradas con ayuda de inteligencia artificial. Los medios no coinciden en cuán cerradas están.",
+  "cuerpo": [
+   "La revista Science eligió como avance científico de 2026 el cambio que la inteligencia artificial está provocando en las matemáticas. El anuncio es del 17 de diciembre, según CGTN Español.",
+   "El caso más llamativo es la hipótesis de Riemann, un problema sobre cómo se reparten los números primos que lleva más de siglo y medio sin demostración aceptada. Aquí conviene leer con cuidado, porque las fuentes no dicen lo mismo. CGTN lo presenta como resuelto el 20 de noviembre. TechnoNoticias habla de una supuesta demostración. Potosí Noticias señala que el matemático Levent Alpöge aseguró haberlo demostrado con el modelo Claude, y menciona también avances que informó OpenAI.",
+   "La diferencia importa. En matemáticas un resultado se acepta cuando otros especialistas revisan cada paso, y ese proceso puede tomar meses o años. Anunciar una demostración y tenerla confirmada son dos momentos distintos.",
+   "Más allá de ese caso, el reconocimiento plantea preguntas que también interesan a la política científica: quién revisa demostraciones que una persona no alcanza a leer completas, quién firma los resultados y qué ocurre con los países y universidades que no tienen acceso a estos sistemas.",
+   "Nota de transparencia: este texto se preparó con ayuda de Claude, el modelo de Anthropic que se menciona en la noticia. CGTN es un medio estatal chino."
+  ],
+  "fuentes": [
+   {
+    "t": "CGTN Español (18 dic 2026)",
+    "url": "https://espanol.cgtn.com/2026/12/18/ARTI1797576024200537"
+   },
+   {
+    "t": "TechnoNoticias (18 dic 2026)",
+    "url": "https://technonoticias.com/2026/12/18/science-nombra-a-la-inteligencia-artificial-como-el-avance-cientifico-de-2026-por-su-impacto-en-las-matematicas/"
+   },
+   {
+    "t": "Potosí Noticias (19 dic 2026)",
+    "url": "https://potosinoticias.com/2026/12/19/inteligencia-artificial-revoluciona-las-matematicas-y-destaca-como-avance-cientifico-de-2026/"
+   }
+  ]
+ }
+]

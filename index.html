@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espacio 360</title>
+<meta name="claude:search" content="Espacio 360, portal panóptico de noticias, actualidad, música, estudios, indicadores y análisis sobre análisis internacional, geopolítica, diplomacia, ciencia política, filosofía política, historia, arqueología, economía y comercio exterior, tecnología e IA y medio ambiente, con foco en la Región del Maule. Incluye titulares de BBC News Mundo, DW, France 24, El País, RT y Sonar FM, filtrables por tema y enlazados a la nota original; estadísticas del Censo 2024 e indicadores diarios del Maule en barras y tarjetas; un mapa interactivo de las 30 comunas del Maule coloreable por provincia, distrito o densidad, otro de las 16 regiones de Chile con el Censo 2024 y un mapa mundial con los 10 principales destinos de las exportaciones chilenas de 2025; una sección de podcast en video; una radio con un canal de rock (años 60, 70, 90 y 2000) y otro de música electrónica y un acceso a una app para aprender inglés y chino funcional. Diseño editorial tipo revista digital, con bandas gris pizarra y acentos verde kelly.">
+<meta name="description" content="Noticias, análisis político, geopolítica, economía, ciencia y tecnología. Del Maule a Chile y al mundo, con datos, mapas interactivos y radio.">
+<meta property="og:title" content="Espacio 360">
+<meta property="og:description" content="Una mirada en 360 grados: del Maule al mundo. Noticias, análisis, datos, mapas y radio.">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_CL">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316252c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%234cbb17' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1418);--ink:light-dark(#16232a,#e8eef0);--soft:light-dark(#56656d,#9fb0b8);--line:light-dark(#dfe5e8,#2e4046);--card:light-dark(#ffffff,#15222a);--fondo:#16252c;--fondo2:#101b22;--verde:#39542c;--acento:#4cbb17;--tinta-acento:#122028;--sans:"Archivo",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--sans);font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html{scroll-padding-top:72px;scroll-behavior:smooth}
+section{padding:clamp(48px,7vw,88px) 0}
+.kicker{font-weight:700;font-size:15px;color:var(--soft);margin:0 0 10px}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:0;font-weight:700;cursor:pointer;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--fondo2);color:#fff;border-bottom:1px solid #ffffff1f}
+header .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.marca{font-weight:800;font-size:22px;text-decoration:none;letter-spacing:-.01em;flex:none}
+.marca span{color:var(--acento)}
+nav{display:flex;gap:4px;flex:1}
+nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px;color:#d3dde1;white-space:nowrap}
+nav a:hover{background:#ffffff14;color:#fff}
+#btnRadio{background:var(--acento);color:var(--tinta-acento);flex:none}
+#btnRadio[aria-expanded=true]{background:#dfdfdf}
+.ondas{display:inline-flex;gap:2px;align-items:flex-end;height:14px}
+.ondas i{width:3px;background:currentColor;border-radius:2px;height:6px}
+#btnRadio[aria-expanded=true] .ondas i{animation:onda .9s ease-in-out infinite}
+.ondas i:nth-child(2){height:11px;animation-delay:.15s}.ondas i:nth-child(3){height:8px;animation-delay:.3s}
+@keyframes onda{50%{height:14px}}
+@media(max-width:640px){.marca{font-size:19px}#btnRadio b{display:none}#btnRadio{padding:0 14px}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="marca" href="#inicio" data-nombre>Espacio 360</a>
+    <nav class="scroll" aria-label="Secciones">
+      <a href="#titulares">Titulares</a>
+      <a href="#publicaciones">Publicaciones</a>
+      <a href="#datos">Datos</a>
+      <a href="#mapas">Mapas</a>
+      <a href="#podcast">Podcast</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#idiomas">Idiomas</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+    <button id="btnRadio" class="btn" aria-expanded="false" aria-controls="radio"><span class="ondas" aria-hidden="true"><i></i><i></i><i></i></span><b>Radio</b></button>
+  </div>
+</header>
+
+<style>
+#inicio{background:var(--fondo);color:#fff;padding:clamp(36px,6vw,72px) 0;position:relative;overflow:hidden}
+#inicio::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,#00000033);pointer-events:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(46px,8vw,92px);letter-spacing:-.03em}
+.hero h1 span{color:var(--acento)}
+#lema{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:14px 0 12px;color:#e6eef1;max-width:30ch}
+.hero p.intro{font-family:var(--serif);font-size:17px;color:#c9d6db;max-width:52ch;margin:0 0 24px}
+.acciones{display:flex;flex-wrap:wrap;gap:10px}
+.acciones .b1{background:var(--acento);color:var(--tinta-acento)}.acciones .b2{background:#ffffff1a;color:#fff;border:1px solid #ffffff40}
+.temas{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
+.temas li{font-size:14px;padding:6px 12px;border-radius:999px;background:#ffffff14;color:#e6eef1}
+figure.hmap{margin:0;position:relative}
+#heroMap{width:100%;height:auto;display:block;max-height:560px}
+#heroMap path.c{stroke:var(--fondo);stroke-width:1.2}
+#heroMap text{font:800 17px var(--sans);fill:#fff;paint-order:stroke;stroke:var(--fondo2);stroke-width:4px;stroke-linejoin:round}
+figure.hmap figcaption{font-size:14px;color:#b9c7cd;margin-top:8px;text-align:right}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}#heroMap{max-height:420px}}
+</style>
+<section id="inicio">
+  <div class="wrap hero">
+    <div>
+      <h1 data-nombre>Espacio 360</h1>
+      <p id="lema"></p>
+      <p class="intro">Un portal para mirar en todas las direcciones: noticias y actualidad, análisis político, geopolítica y análisis internacional, estudios e indicadores, proyectos para el desarrollo, música y un espacio para aprender idiomas con uso funcional. Del Maule a Chile y al mundo, con datos, mapas interactivos y un podcast.</p>
+      <div class="acciones">
+        <a class="btn b1" href="#publicaciones">Leer publicaciones</a>
+        <a class="btn b2" href="#mapas">Explorar el mapa</a>
+      </div>
+      <ul class="temas" aria-label="Temas">
+        <li>Noticias y actualidad</li><li>Análisis político</li><li>Geopolítica</li><li>Análisis internacional</li><li>Estudios e indicadores</li><li>Proyectos para el desarrollo</li><li>Música</li><li>Idiomas</li>
+      </ul>
+    </div>
+    <figure class="hmap">
+      <svg id="heroMap" role="img" aria-label="Mapa de la Región del Maule dividido en sus cuatro provincias"></svg>
+      <figcaption>Región del Maule · 4 provincias, 30 comunas</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+#titulares{padding-bottom:clamp(36px,5vw,64px)}
+.tcab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
+.tcab p.sub{font-family:var(--serif);color:var(--soft);margin:10px 0 0;max-width:60ch}
+.flechas{display:flex;gap:8px}
+.flechas button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:20px;line-height:1}
+#tira{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 2px 10px;scrollbar-width:thin}
+#tira>*{flex:none;width:min(340px,86%);scroll-snap-align:start;min-width:0}
+.tit{display:flex;flex-direction:column;gap:10px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acento);border-radius:14px;padding:20px}
+.tit:hover{border-color:var(--acento)}
+.tit .tema{font-size:14px;font-weight:700;color:light-dark(#39542c,#4cbb17)}
+.tit h3{font-size:20px;line-height:1.2;font-weight:700}
+.tit .com{font-family:var(--serif);font-size:15px;color:var(--soft);margin:0;border-left:3px solid var(--line);padding-left:10px}
+.tit .pie{margin-top:auto;padding-top:8px;font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+.tit .pie b{color:var(--ink)}
+#temasTit{display:flex;gap:8px;padding:18px 2px 0}
+#temasTit button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:15px;font-weight:500}
+#temasTit button[aria-pressed=true]{background:var(--fondo);border-color:var(--fondo);color:#fff}
+.tit.autor{border-top-color:var(--ink)}
+#tAct{font-size:14px;color:var(--soft);margin:4px 0 0}
+.vacio p{font-family:var(--serif);font-size:17px;margin:0}
+.vacio{background:light-dark(#eef1f2,#15222a);border-radius:14px;padding:24px;width:100%!important;max-width:760px}
+.vacio h3{font-size:22px;margin-bottom:10px}
+</style>
+<section id="titulares">
+  <div class="wrap">
+    <div class="tcab">
+      <div><p class="kicker">De otros medios</p><h2>Titulares del día</h2>
+        <p class="sub">Una selección de lo que publican otros medios sobre política, economía, geopolítica, ciencia y tecnología. Cada tarjeta lleva a la nota original en el sitio del medio.</p></div>
+      <div class="flechas"><button id="tPrev" aria-label="Titulares anteriores">&#8592;</button><button id="tNext" aria-label="Más titulares">&#8594;</button></div>
+    </div>
+    <div id="temasTit" class="scroll" role="group" aria-label="Filtrar titulares por tema" hidden></div>
+    <div id="tira" tabindex="0" aria-label="Titulares de otros medios"></div>
+    <p id="tAct"></p>
+  </div>
+</section>
+
+<style>
+.cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px}
+#chips{display:flex;gap:8px;padding-bottom:4px}
+#chips button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:15px;font-weight:500}
+#chips button[aria-pressed=true]{background:var(--fondo);border-color:var(--fondo);color:#fff}
+#pubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px;margin-top:18px}
+.art{display:flex;flex-direction:column;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;cursor:pointer;gap:10px}
+.art:hover{border-color:var(--fondo)}
+.art .cat{font-size:14px;font-weight:700;color:light-dark(#39542c,#4cbb17)}
+.art h3{font-size:23px;line-height:1.15}
+.art p{font-family:var(--serif);margin:0;color:var(--soft);font-size:16px}
+.art time{font-size:14px;color:var(--soft);margin-top:auto;padding-top:8px}
+.art.destacado{grid-column:1/-1;background:var(--fondo2);color:#fff;border-color:var(--fondo2);padding:clamp(22px,3vw,34px)}
+.art.destacado h3{font-size:clamp(26px,3.4vw,38px);max-width:24ch}
+.art.destacado p,.art.destacado time{color:#b9c7cd}.art.destacado .cat{color:var(--acento)}
+.nota{font-size:14px;color:var(--soft);margin-top:14px}
+</style>
+<section id="publicaciones">
+  <div class="wrap">
+    <div class="cab">
+      <div><p class="kicker">Análisis y actualidad</p><h2>Publicaciones</h2></div>
+    </div>
+    <div id="chips" class="scroll" role="group" aria-label="Filtrar por tema"></div>
+    <div id="pubs"></div>
+    <p class="nota">Textos preparados con ayuda de inteligencia artificial (Claude). Las fuentes de cada texto aparecen al final de su lectura cuando corresponde.</p>
+  </div>
+</section>
+
+<style>
+#datos .sub{font-family:var(--serif);color:var(--soft);max-width:62ch;margin:12px 0 0;font-size:17px}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:26px 0}
+.cifra{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.cifra b{display:block;font-size:clamp(30px,3.6vw,40px);font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.cifra span{display:block;font-size:15px;margin-top:6px}
+.cifra small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.panel h3{font-size:21px;margin-bottom:4px}
+.panel .ayuda{font-size:14px;color:var(--soft);margin:0 0 14px}
+.fila{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.fila .bar{height:22px;display:flex;align-items:center}
+.fila .bar i{display:block;height:100%;border-radius:0 4px 4px 0;min-width:2px}
+.fila .bar em{font-style:normal;font-size:14px;margin-left:8px;white-space:nowrap;color:var(--ink)}
+.fila.btn-fila{cursor:pointer;border-radius:6px}.fila.btn-fila:hover{background:light-dark(#eef1f2,#1c2b33)}
+#barCom{max-height:560px;overflow-y:auto;padding-right:6px}
+.orden{display:flex;gap:8px;margin-bottom:10px}
+.orden button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
+.orden button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#indic{margin-top:18px}
+.ind{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}
+.ind h4{grid-column:1/-1;margin:12px 0 0;font-size:15px;color:var(--soft);font-weight:700}
+.icard{border:1px solid var(--line);border-radius:12px;padding:14px}
+.icard .n{font-size:14px;font-weight:700}
+.icard .v{font-size:28px;font-weight:800;margin-top:4px;line-height:1.1}
+.icard .u,.icard .f{font-size:13px;color:var(--soft)}
+.icard svg{width:100%;height:30px;display:block;margin:6px 0}
+.icard svg polyline{fill:none;stroke:light-dark(#39542c,#4cbb17);stroke-width:2}
+.fuentes{font-size:14px;color:var(--soft);margin-top:16px;max-width:90ch}
+@media(max-width:900px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="datos">
+  <div class="wrap">
+    <p class="kicker">Datos del Maule · Censo 2024</p>
+    <h2>Talca reúne a uno de cada cinco habitantes del Maule</h2>
+    <p class="sub">La región tiene 1.123.008 habitantes, repartidos en 30 comunas muy desiguales: Talca, Curicó y Linares concentran el 43,5 % de la población, y ocho comunas tienen menos de 10.000 habitantes.</p>
+    <div class="cifras" id="cifras"></div>
+    <div class="dgrid">
+      <div class="panel">
+        <h3>Población por provincia</h3>
+        <p class="ayuda">Habitantes y porcentaje del total regional</p>
+        <div id="barProv"></div>
+      </div>
+      <div class="panel">
+        <h3>Las 30 comunas</h3>
+        <p class="ayuda">Toca una comuna para verla en el mapa. El color indica su provincia.</p>
+        <div class="orden" role="group" aria-label="Ordenar comunas por">
+          <button aria-pressed="true" data-orden="pob">Población</button>
+          <button aria-pressed="false" data-orden="den">Habitantes por km²</button>
+        </div>
+        <div id="barCom"></div>
+      </div>
+    </div>
+    <div class="panel" id="indic">
+      <h3>Indicadores al día</h3>
+      <p class="ayuda" id="indAyuda"></p>
+      <div class="ind" id="indGrid"></div>
+    </div>
+    <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por comuna); Biblioteca del Congreso Nacional, reportes comunales con datos del Censo 2024 (ruralidad y población nacida fuera de Chile). La superficie es aproximada, calculada a partir de los límites comunales del mapa. Los indicadores al día provienen de la API pública de <a href="https://mindicador.cl/" target="_blank" rel="noopener">mindicador.cl</a>, que replica las cifras del Banco Central, el INE, el SII y Cochilco.</p>
+  </div>
+</section>
+
+<style>
+#mapas{background:light-dark(#eef1f2,#101b21)}
+.tabs{display:flex;gap:6px;margin:22px 0 18px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:700}
+.tabs button[aria-selected=true]{background:var(--fondo);color:#fff;border-color:var(--fondo)}
+.tabs button small{font-weight:500;opacity:.75;margin-left:4px}
+.mapa{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start}
+.lienzo{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+#mapa{width:100%;height:auto;display:block}
+#mapa path{stroke:light-dark(#fff,#0c1418);stroke-width:1;cursor:pointer;transition:opacity .15s}
+#mapa path:hover{opacity:.8}
+#mapa path.sel{stroke:var(--ink);stroke-width:3}
+#mapa text{font:800 15px var(--sans);fill:#fff;paint-order:stroke;stroke:#00000080;stroke-width:3.5px;pointer-events:none}
+.modo{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:15px}
+.modo button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer}
+.modo button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#ficha{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+#ficha h3{font-size:clamp(30px,3.6vw,42px)}
+.etq{display:inline-block;font-size:14px;font-weight:700;padding:4px 10px;border-radius:999px;color:var(--tinta-acento);margin:10px 6px 0 0}
+.etq.osc{color:#fff}
+#ficha dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:20px 0}
+#ficha dt{color:var(--soft);font-size:15px}#ficha dd{margin:0;font-weight:700}
+#ficha dd small{font-weight:400;color:var(--soft);display:block;font-size:13px}
+label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
+#selComuna{width:100%;min-height:44px;font-size:16px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg)}
+.hermanas{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.hermanas button{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
+#leyenda{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px;font-size:13px;color:var(--soft)}
+#leyenda span{display:flex;flex-direction:column;gap:3px;flex:1;min-width:52px}
+#leyenda i{height:12px;border-radius:3px}
+.ficha{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ficha h3{font-size:clamp(26px,3.2vw,38px)}
+.ficha dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:18px 0 0}
+.ficha dt{color:var(--soft);font-size:15px}.ficha dd{margin:0;font-weight:700}
+.ficha dd small{font-weight:400;color:var(--soft);display:block;font-size:13px}
+.ficha p{font-family:var(--serif);margin:12px 0 0;color:var(--soft)}
+.leyenda{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px;font-size:13px;color:var(--soft)}
+.leyenda span{display:flex;flex-direction:column;gap:3px;flex:1;min-width:52px}
+.leyenda i{height:12px;border-radius:3px}
+.lienzo.cl{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr);gap:16px;align-items:start}
+#mapaCl{width:100%;height:auto;max-height:820px;display:block}
+#mapaCl path,#mapaMu path.p{stroke:light-dark(#fff,#0c1418);cursor:pointer;transition:opacity .15s}
+#mapaCl path{stroke-width:.6}
+#mapaCl path:hover,#mapaMu path.p:hover{opacity:.8}
+#mapaCl path.sel,#mapaMu path.sel{stroke:var(--ink);stroke-width:2}
+#mapaMu{width:100%;height:auto;display:block}
+#mapaMu path{stroke:light-dark(#fff,#0c1418);stroke-width:.4}
+.barras-cl{margin-top:12px}
+.barras-cl .fila,#barMu .fila{grid-template-columns:minmax(0,8.5em) minmax(0,1fr);margin:4px 0;font-size:14px}
+.barras-cl .fila .bar,#barMu .fila .bar{height:18px}
+@media(max-width:520px){.lienzo.cl{grid-template-columns:minmax(80px,110px) minmax(0,1fr)}}
+.pronto{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:clamp(24px,4vw,48px);font-family:var(--serif);font-size:18px;max-width:60ch}
+@media(max-width:860px){.mapa{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="mapas">
+  <div class="wrap">
+    <p class="kicker">Mapas interactivos</p>
+    <h2>Del Maule al mundo</h2>
+    <div class="tabs" role="tablist" aria-label="Escala del mapa">
+      <button role="tab" aria-selected="true" data-tab="maule">Maule</button>
+      <button role="tab" aria-selected="false" data-tab="chile">Chile</button>
+      <button role="tab" aria-selected="false" data-tab="mundo">Mundo</button>
+    </div>
+    <div id="tab-maule" class="mapa">
+      <div class="lienzo">
+        <svg id="mapa" role="img" aria-label="Mapa interactivo de las comunas del Maule"></svg>
+        <div class="modo" role="group" aria-label="Colorear el mapa por">
+          <span>Colorear por:</span>
+          <button aria-pressed="true" data-modo="p">Provincia</button>
+          <button aria-pressed="false" data-modo="d">Distrito electoral</button>
+          <button aria-pressed="false" data-modo="n">Habitantes por km²</button>
+        </div>
+        <div id="leyenda" hidden></div>
+      </div>
+      <div>
+        <label class="sel" for="selComuna">Buscar una comuna</label>
+        <select id="selComuna"></select>
+        <div id="ficha" style="margin-top:14px"></div>
+      </div>
+    </div>
+    <div id="tab-chile" class="mapa chile" hidden>
+      <div class="lienzo cl">
+        <svg id="mapaCl" role="img" aria-label="Mapa interactivo de las 16 regiones de Chile"></svg>
+        <div>
+          <div class="modo" role="group" aria-label="Colorear el mapa de Chile por">
+            <span>Colorear por:</span>
+            <button aria-pressed="true" data-cl="pob">Población</button>
+            <button aria-pressed="false" data-cl="den">Habitantes por km²</button>
+          </div>
+          <div id="leyendaCl" class="leyenda"></div>
+          <div id="barCl" class="barras-cl" aria-label="Regiones ordenadas"></div>
+        </div>
+      </div>
+      <div>
+        <label class="sel" for="selRegion">Buscar una región</label>
+        <select id="selRegion"></select>
+        <div id="fichaCl" class="ficha" style="margin-top:14px"></div>
+        <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por región); límites regionales de la Biblioteca del Congreso Nacional. La superficie es aproximada, calculada a partir de esos límites, y considera solo el territorio continental (el mapa no dibuja Rapa Nui ni el archipiélago Juan Fernández).</p>
+      </div>
+    </div>
+    <div id="tab-mundo" class="mapa mundo" hidden>
+      <div class="lienzo">
+        <svg id="mapaMu" role="img" aria-label="Mapa mundial con los principales destinos de las exportaciones de Chile en 2025"></svg>
+        <div id="leyendaMu" class="leyenda"></div>
+      </div>
+      <div>
+        <div id="fichaMu" class="ficha"></div>
+        <div class="panel" style="margin-top:14px">
+          <h3>Los 10 principales destinos</h3>
+          <p class="ayuda">Exportaciones de bienes y servicios de Chile en 2025. Toca un país para verlo en el mapa.</p>
+          <div id="barMu"></div>
+        </div>
+        <p class="fuentes">Fuente: Subsecretaría de Relaciones Económicas Internacionales (SUBREI), <a href="https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/fichas/informe-comercial_enero_diciembre_2025.pdf" target="_blank" rel="noopener">Informe Comercial 2025, enero a diciembre</a>, pp. 37 y 38. Límites de países: Natural Earth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#podcast{background:var(--fondo);color:#fff}
+#podcast .kicker{color:#b9c7cd}
+.pod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,48px);align-items:center}
+.pod p.txt{font-family:var(--serif);font-size:18px;color:#d3dde1;max-width:50ch;margin:16px 0 20px}
+.pod ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 22px}
+.pod li{font-size:14px;padding:6px 12px;border-radius:999px;background:#ffffff14;color:#e6eef1}
+#ytLink{background:var(--acento);color:var(--tinta-acento)}
+#ytCaja{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0c1418;border:1px solid #ffffff22;display:grid;place-items:center;padding:24px}
+#ytCaja iframe{width:100%;height:100%;border:0;display:block}
+#ytCaja svg{width:min(240px,60%);height:auto}
+#ytNota{font-size:15px;color:#b9c7cd;text-align:center;max-width:40ch;margin:12px auto 0}
+@media(max-width:860px){.pod{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="podcast">
+  <div class="wrap pod">
+    <div>
+      <p class="kicker">Podcast en video</p>
+      <h2>Conversaciones sobre Chile y el mundo</h2>
+      <p class="txt">Un programa de análisis en estudio, con varias cámaras y voces, para conversar con calma lo que las noticias cuentan a la rápida.</p>
+      <ul aria-label="Temas del podcast"><li>Política</li><li>Economía</li><li>Elecciones</li><li>Geopolítica</li><li>Conflictos y crisis</li><li>Tendencias globales</li></ul>
+      <a id="ytLink" class="btn" href="#podcast" target="_blank" rel="noopener" hidden>Ver el canal en YouTube</a>
+    </div>
+    <div>
+      <div id="ytCaja">
+        <svg viewBox="0 0 240 150" role="img" aria-label="Ilustración de un estudio con tres micrófonos sobre una mesa">
+          <rect x="10" y="104" width="220" height="10" rx="3" fill="#2e4046"/>
+          <g fill="#6e808c"><rect x="46" y="58" width="14" height="30" rx="7"/><rect x="113" y="50" width="14" height="38" rx="7"/><rect x="180" y="58" width="14" height="30" rx="7"/></g>
+          <g stroke="#6e808c" stroke-width="3" fill="none"><path d="M53 88v16M120 88v16M187 88v16"/><path d="M40 78a13 13 0 0 0 26 0M107 74a13 13 0 0 0 26 0M174 78a13 13 0 0 0 26 0"/></g>
+          <circle cx="120" cy="24" r="8" fill="#4cbb17"/><path d="M134 16a18 18 0 0 1 0 16M106 16a18 18 0 0 0 0 16" stroke="#4cbb17" stroke-width="3" fill="none"/>
+        </svg>
+      </div>
+      <p id="ytNota"></p>
+    </div>
+  </div>
+</section>
+
+<style>
+#proyectos{background:var(--verde);color:#fff}
+#proyectos .kicker{color:#cfe0c4}
+.proys{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-top:28px}
+.proy{background:#ffffff12;border:1px solid #ffffff2e;border-radius:16px;padding:26px}
+.proy .est{display:inline-block;font-size:14px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--acento);color:var(--tinta-acento)}
+.proy h3{font-size:clamp(24px,2.8vw,32px);margin:14px 0 10px}
+.proy p{font-family:var(--serif);margin:0;color:#e3efe5;font-size:17px}
+.proy ul{margin:14px 0 0;padding-left:20px;color:#e3efe5}
+</style>
+<section id="proyectos">
+  <div class="wrap">
+    <p class="kicker">Región del Maule</p>
+    <h2>Proyectos para el desarrollo regional</h2>
+    <div class="proys">
+      <article class="proy">
+        <span class="est">En preparación</span>
+        <h3>Propuesta Maule 2050</h3>
+        <p>Plan maestro de desarrollo para la Región del Maule, pensado para instalarse en el debate público y aplicarse desde 2030.</p>
+        <ul><li>Energía geotérmica</li><li>Clústeres agroexportadores</li><li>Infraestructura para la competitividad regional</li></ul>
+      </article>
+      <article class="proy">
+        <span class="est">Próximamente</span>
+        <h3>Seguimiento de proyectos públicos</h3>
+        <p>Fichas de proyectos financiados con fondos regionales y obras públicas en el Maule: qué son, en qué etapa están y su fuente oficial.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.idi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.idi p.txt{font-family:var(--serif);font-size:18px;color:var(--soft);max-width:52ch;margin:16px 0 24px}
+#btnApp{background:var(--fondo);color:#fff}
+#btnApp[aria-disabled=true]{background:var(--line);color:var(--soft);cursor:default}
+#appNota{font-size:14px;color:var(--soft);margin-top:10px}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.term{border-radius:14px;padding:18px;background:var(--card);border:1px solid var(--line)}
+.term .en{font-weight:800;font-size:19px}
+.term .zh{font-size:24px;margin-top:6px;color:light-dark(#39542c,#4cbb17)}
+.term .py{font-size:15px;color:var(--soft)}
+.term .es{font-family:var(--serif);font-size:15px;margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
+@media(max-width:860px){.idi{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.terms{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="idiomas">
+  <div class="wrap idi">
+    <div>
+      <p class="kicker">App de idiomas</p>
+      <h2>Inglés y chino para el trabajo internacional</h2>
+      <p class="txt">Lecciones cortas con el vocabulario real del comercio exterior, la economía, el análisis internacional y la gestión pública: nada de frases genéricas, solo lo que se usa en una negociación, un informe o una reunión.</p>
+      <a id="btnApp" class="btn" href="#idiomas">Abrir la app</a>
+      <p id="appNota"></p>
+    </div>
+    <div class="terms" aria-label="Ejemplos de vocabulario">
+      <div class="term"><div class="en">Certificate of origin</div><div class="zh" lang="zh-Hans">原产地证书</div><div class="py">yuánchǎndì zhèngshū</div><div class="es">Certificado de origen</div></div>
+      <div class="term"><div class="en">Supply chain</div><div class="zh" lang="zh-Hans">供应链</div><div class="py">gōngyìngliàn</div><div class="es">Cadena de suministro</div></div>
+      <div class="term"><div class="en">Industrial cluster</div><div class="zh" lang="zh-Hans">产业集群</div><div class="py">chǎnyè jíqún</div><div class="es">Clúster productivo</div></div>
+      <div class="term"><div class="en">Tariff</div><div class="zh" lang="zh-Hans">关税</div><div class="py">guānshuì</div><div class="es">Arancel</div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#sobre{border-top:1px solid var(--line)}
+.sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px}
+.sobre p{font-family:var(--serif);font-size:18px;margin:0 0 10px;max-width:60ch}
+footer{background:var(--fondo2);color:#b9c7cd;padding:28px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:760px){.sobre{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="sobre">
+  <div class="wrap sobre">
+    <div><p class="kicker">Sobre el sitio</p><h2 id="autor"></h2></div>
+    <div><p id="autorDesc"></p><p id="correo"></p></div>
+  </div>
+</section>
+<footer><div class="wrap"><span><b data-nombre>Espacio 360</b> · <span id="anio"></span></span><span>Noticias, análisis y datos: del Maule al mundo</span></div></footer>
+
+<style>
+dialog#lector{border:0;border-radius:18px;padding:0;max-width:720px;width:calc(100% - 24px);background:var(--bg);color:var(--ink)}
+dialog#lector::backdrop{background:#0c1418cc}
+.lect{padding:clamp(22px,4vw,44px)}
+.lect .cat{font-weight:700;color:light-dark(#39542c,#4cbb17);font-size:15px}
+.lect h2{font-size:clamp(28px,4vw,40px);margin:10px 0 8px}
+.lect time{color:var(--soft);font-size:15px}
+.lect .cuerpo p{font-family:var(--serif);font-size:18px;line-height:1.65;margin:0 0 16px}
+.lect .fuentes{font-size:15px;border-top:1px solid var(--line);padding-top:12px;margin-top:20px}
+#cerrar{float:right;background:var(--line);min-width:44px;justify-content:center;padding:0 14px}
+</style>
+<dialog id="lector" aria-labelledby="lTit">
+  <div class="lect">
+    <button id="cerrar" class="btn" aria-label="Cerrar">Cerrar</button>
+    <div class="cat" id="lCat"></div>
+    <h2 id="lTit"></h2>
+    <time id="lFecha"></time>
+    <div class="cuerpo" id="lCuerpo" style="margin-top:22px"></div>
+    <div class="fuentes" id="lFuentes" hidden></div>
+  </div>
+</dialog>
+
+<style>
+#radio{position:fixed;right:16px;bottom:16px;z-index:30;width:360px;background:var(--fondo2);color:#fff;border:1px solid #ffffff26;border-top:3px solid var(--acento);border-radius:16px;box-shadow:0 14px 40px #0007;overflow:hidden}
+.rcab{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 14px}
+.rcab h3{flex:1;font-size:17px;line-height:1.2}
+.rcab h3 small{display:block;font:500 14px/1.3 var(--sans);color:#b9c7cd}
+#radio button{min-height:44px;border-radius:10px;border:1px solid #ffffff2e;background:#ffffff14;color:#fff;cursor:pointer;font-weight:700;font-size:15px;padding:0 12px}
+#radio button:hover{background:#ffffff26}
+#canales{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 12px 12px}
+#radio #canales button{padding:8px 12px;text-align:left;line-height:1.2}
+#canales small{display:block;font-weight:500;font-size:13px;color:#b9c7cd;margin-top:2px}
+#radio #canales button[aria-pressed=true]{background:var(--acento);border-color:var(--acento);color:var(--tinta-acento)}
+#canales button[aria-pressed=true] small{color:#17300c}
+#rVideo{height:204px;background:#000}
+#rVideo iframe,#rVideo>div{width:100%;height:100%;border:0;display:block}
+#rTema{margin:0;padding:10px 14px 0;font-size:15px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+#rAviso{margin:0;padding:10px 14px;font-size:14px;color:#d3dde1}
+.rctl{display:flex;gap:8px;align-items:center;padding:10px 12px 12px}
+#radio .rctl #rPlay{background:var(--acento);border-color:var(--acento);color:var(--tinta-acento);flex:1}
+.rctl label{display:flex;align-items:center;gap:6px;font-size:13px;color:#b9c7cd}
+#rVol{width:72px;accent-color:var(--acento)}
+#radio.min{width:236px}
+#radio.min .rcab{padding-left:10px}#radio.min .rcab button{flex:1}
+#radio.min .rcab h3,#radio.min #canales,#radio.min #rTema,#radio.min .rctl label,#radio.min #rPrev{display:none}
+@media(max-width:640px){#radio{left:8px;right:8px;bottom:8px;width:auto}#radio.min{left:auto}}
+</style>
+<aside id="radio" hidden aria-label="Radio">
+  <div class="rcab"><h3>Radio 360<small id="rEstado">Elige un canal</small></h3>
+    <button id="rMin">Achicar</button><button id="rOff">Apagar</button></div>
+  <div id="canales" role="group" aria-label="Canales de la radio"></div>
+  <div id="rVideo" hidden></div>
+  <p id="rTema" aria-live="polite" hidden></p>
+  <p id="rAviso" hidden></p>
+  <div class="rctl" id="rCtl" hidden>
+    <button id="rPrev" aria-label="Tema anterior">&#9198;&#xFE0E;</button>
+    <button id="rPlay">Pausar</button>
+    <button id="rNext" aria-label="Tema siguiente">&#9197;&#xFE0E;</button>
+    <label>Volumen <input id="rVol" type="range" min="0" max="100" value="70"></label>
+  </div>
+</aside>
+
+<script src="config.js"></script>
+<script src="radio.js"></script>
+<script src="contenido.js"></script>
+<script src="mapa-maule.js"></script>
+<script src="datos-maule.js"></script>
+<script src="mapa-chile.js"></script>
+<script src="mapa-mundo.js"></script>
+<script>
+{
+const S = window.SITIO || {}, RADIO = window.RADIO || [], PUB = [...(window.PUBLICACIONES || [])], CATS = window.CATEGORIAS || [], M = window.MAULE;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const NS = "http://www.w3.org/2000/svg";
+const fecha = d => { const [y, m, dd] = String(d).split("-").map(Number); return y ? new Date(y, m - 1, dd || 1).toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" }) : ""; };
+
+// ---------- Datos del sitio
+const nombre = S.nombre || "Espacio 360";
+$$("[data-nombre]").forEach(e => e.textContent = nombre);
+document.title = nombre;
+$("#lema").textContent = S.lema || "";
+$("#autor").textContent = S.autor || nombre;
+$("#autorDesc").textContent = S.autorDescripcion || "";
+$("#correo").textContent = S.correo ? "Contacto: " + S.correo : "";
+$("#anio").textContent = new Date().getFullYear();
+
+// ---------- Titulares de otros medios
+// noticias.json: elegidos por el autor. noticias-auto.json: los reúne el robot desde los RSS de los medios.
+const tira = $("#tira"), TODOS = "Todos los temas";
+const seguro = u => /^https:\/\//.test(String(u)) ? u : "#";
+const AUTO = (S.noticias || {}).automaticas !== false;
+let TIT = [], temaT = TODOS, actT = "";
+const cuando = f => {
+  const t = Date.parse(f); if (isNaN(t) || !/T/.test(String(f))) return fecha(f);
+  const h = (Date.now() - t) / 36e5;
+  return h < 1 ? "hace menos de una hora" : h < 24 ? `hace ${Math.floor(h)} h` : new Date(t).toLocaleDateString("es-CL", { day: "numeric", month: "long" });
+};
+function titulares() {
+  const hay = TIT.length > 0, temas = [TODOS, ...new Set(TIT.map(n => n.tema).filter(Boolean))];
+  if (!temas.includes(temaT)) temaT = TODOS;
+  $("#tPrev").hidden = $("#tNext").hidden = !hay;
+  $("#temasTit").hidden = !hay;
+  $("#temasTit").innerHTML = temas.map(t => `<button aria-pressed="${t === temaT}" data-t="${esc(t)}">${esc(t)}</button>`).join("");
+  $("#tAct").textContent = hay && actT ? `Titulares revisados ${cuando(actT)}. La selección es automática y cada medio responde por sus contenidos.` : "";
+  tira.innerHTML = hay ? TIT.filter(n => temaT === TODOS || n.tema === temaT).map(n => `
+    <a class="tit${n.autor && AUTO ? " autor" : ""}" href="${esc(seguro(n.url))}" target="_blank" rel="noopener">
+      <span class="tema">${esc(n.tema)}${n.autor && AUTO ? " · Elegido por el autor" : ""}</span>
+      <h3>${esc(n.titulo)}</h3>
+      ${n.nota ? `<p class="com">${esc(n.nota)}</p>` : ""}
+      <span class="pie"><span>${esc(n.medio)} · ${esc(cuando(n.fecha))}</span><b>${n.video ? "Ver" : "Leer"} en ${esc(n.medio)} &#8599;</b></span>
+    </a>`).join("") : `
+    <div class="vacio"><h3>Muy pronto, una nueva selección</h3><p>Los titulares se eligen a mano varias veces al día. Mientras tanto, puedes leer las publicaciones de más abajo.</p></div>`;
+}
+const mover = d => tira.scrollBy({ left: d * tira.clientWidth * 0.9, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+$("#tPrev").addEventListener("click", () => mover(-1));
+$("#tNext").addEventListener("click", () => mover(1));
+$("#temasTit").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; temaT = b.dataset.t; titulares(); tira.scrollLeft = 0; });
+tira.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); mover(1); } if (e.key === "ArrowLeft") { e.preventDefault(); mover(-1); } });
+titulares();
+const traer = u => fetch(u, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
+Promise.all([traer("noticias.json"), AUTO ? traer("noticias-auto.json") : null]).then(([mias, auto]) => {
+  const ok = l => Array.isArray(l) ? l.filter(n => n && n.titulo && n.url) : [];
+  const a = ok(mias).map(n => ({ ...n, autor: true })).sort((x, y) => String(y.fecha).localeCompare(String(x.fecha))).slice(0, 40), ya = new Set(a.map(n => n.url));
+  TIT = [...a, ...ok(auto && auto.noticias).filter(n => !ya.has(n.url))];
+  actT = (auto && auto.actualizado) || "";
+  titulares();
+});
+addEventListener("claude:export", e => e.detail.setRows("#tira", TIT.map(n => ({ "Titular": n.titulo, "Medio": n.medio, "Fecha": n.fecha, "Tema": n.tema, "Comentario": n.nota || "", "Enlace": n.url }))));
+
+// ---------- Publicaciones
+let filtro = "Todas";
+function chips() {
+  $("#chips").innerHTML = ["Todas", ...CATS].map(c => `<button aria-pressed="${c === filtro}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+}
+function grid() {
+  const lista = PUB.filter(p => filtro === "Todas" || p.cat === filtro);
+  $("#pubs").innerHTML = lista.length ? lista.map((p, i) => `
+    <button class="art${i === 0 && filtro === "Todas" ? " destacado" : ""}" data-id="${esc(p.id)}">
+      <span class="cat">${esc(p.cat)}</span>
+      <h3>${esc(p.titulo)}</h3>
+      <p>${esc(p.resumen)}</p>
+      <time datetime="${esc(p.fecha)}">${esc(fecha(p.fecha))}</time>
+    </button>`).join("") : `<p class="nota">Aún no hay publicaciones en este tema.</p>`;
+}
+$("#chips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; filtro = b.dataset.c; chips(); grid(); });
+const lector = $("#lector");
+$("#pubs").addEventListener("click", e => {
+  const b = e.target.closest(".art"); if (!b) return;
+  const p = PUB.find(x => x.id === b.dataset.id); if (!p) return;
+  $("#lCat").textContent = p.cat; $("#lTit").textContent = p.titulo; $("#lFecha").textContent = fecha(p.fecha);
+  $("#lCuerpo").innerHTML = (p.cuerpo || []).map(t => `<p>${esc(t)}</p>`).join("");
+  const f = p.fuentes || [];
+  $("#lFuentes").hidden = !f.length;
+  $("#lFuentes").innerHTML = f.length ? "<b>Fuentes</b><br>" + f.map(x => `<a href="${esc(seguro(x.url))}" target="_blank" rel="noopener">${esc(x.t || x.url)}</a>`).join("<br>") : "";
+  try { lector.showModal(); } catch { lector.setAttribute("open", ""); }
+});
+$("#cerrar").addEventListener("click", () => lector.close ? lector.close() : lector.removeAttribute("open"));
+lector.addEventListener("click", e => { if (e.target === lector) lector.close(); });
+chips(); grid();
+traer("publicaciones.json").then(l => {
+  if (!Array.isArray(l) || !l.length) return;
+  const ids = new Set(PUB.map(p => p.id));
+  PUB.push(...l.filter(p => p && p.id && p.titulo && !ids.has(p.id)));
+  PUB.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
+  grid();
+});
+addEventListener("claude:export", e => e.detail.setRows("#pubs", PUB.map(p => ({ "Título": p.titulo, "Tema": p.cat, "Fecha": p.fecha, "Resumen": p.resumen, "Texto": (p.cuerpo || []).join(" ") }))));
+
+// ---------- Mapas
+const COLP = { "Talca": "#4cbb17", "Curicó": "#357a3b", "Linares": "#2262b8", "Cauquenes": "#46a6e6" };
+const TXTP = { "Talca": "#122028", "Curicó": "#ffffff", "Linares": "#ffffff", "Cauquenes": "#122028" };
+const CEN = window.CENSO || { region: {}, comunas: {} };
+const RAMPA = ["#dcefcf", "#a9d98a", "#6fbf47", "#3f8f26", "#22601a"], CORTES = [20, 40, 80, 200];
+const claseDen = d => CORTES.filter(x => d >= x).length;
+const pobDe = n => (CEN.comunas[n] || {}).pob;
+const num = (x, d = 0) => Number(x).toLocaleString("es-CL", { minimumFractionDigits: d, maximumFractionDigits: d });
+const COLD = { 17: "#4cbb17", 18: "#2262b8" };
+const CAPITALES = ["Talca", "Curicó", "Linares", "Cauquenes"];
+function svgEl(tag, attrs) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; }
+
+if (M) {
+  // Mapa decorativo de portada
+  const h = $("#heroMap");
+  h.setAttribute("viewBox", `0 0 ${M.w} ${M.h}`);
+  M.comunas.forEach(c => h.append(svgEl("path", { d: c.d, class: "c", fill: COLP[c.p] })));
+  M.provincias.forEach(p => { const t = svgEl("text", { x: p.x, y: p.y, "text-anchor": "middle" }); t.textContent = p.n; h.append(t); });
+
+  // Mapa interactivo
+  const m = $("#mapa");
+  m.setAttribute("viewBox", `0 0 ${M.w} ${M.h}`);
+  let modo = "p", sel = M.comunas.findIndex(c => c.n === "Talca");
+  const paths = M.comunas.map((c, i) => {
+    const p = svgEl("path", { d: c.d, "data-i": i });
+    const t = svgEl("title", {}); t.textContent = `${c.n} (Provincia de ${c.p})`; p.append(t);
+    m.append(p); return p;
+  });
+  const etiquetas = M.provincias.map(p => { const t = svgEl("text", { x: p.x, y: p.y, "text-anchor": "middle" }); t.textContent = p.n; m.append(t); return t; });
+  const orden = [...M.comunas.keys()].sort((a, b) => M.comunas[a].n.localeCompare(M.comunas[b].n, "es"));
+  $("#selComuna").innerHTML = CAPITALES.map(pv => `<optgroup label="Provincia de ${pv}">` + orden.filter(i => M.comunas[i].p === pv).map(i => `<option value="${i}">${esc(M.comunas[i].n)}</option>`).join("") + "</optgroup>").join("");
+
+  function pintar() {
+    paths.forEach((p, i) => { const c = M.comunas[i]; p.setAttribute("fill", modo === "p" ? COLP[c.p] : modo === "d" ? COLD[c.dist] : (pobDe(c.n) ? RAMPA[claseDen(pobDe(c.n) / c.km2)] : "#ccc")); p.classList.toggle("sel", i === sel); });
+    paths[sel] && m.append(paths[sel]);
+    etiquetas.forEach(t => m.append(t));
+  }
+  function ficha() {
+    const c = M.comunas[sel];
+    const her = M.comunas.map((x, i) => [x, i]).filter(([x]) => x.p === c.p && x.n !== c.n).sort((a, b) => a[0].n.localeCompare(b[0].n, "es"));
+    const nProv = her.length + 1;
+    $("#ficha").innerHTML = `
+      <h3>${esc(c.n)}</h3>
+      <span class="etq" style="background:${COLP[c.p]};color:${TXTP[c.p]}">Provincia de ${esc(c.p)}</span>${CAPITALES.includes(c.n) ? `<span class="etq osc" style="background:var(--fondo)">Capital provincial</span>` : ""}${c.n === "Talca" ? `<span class="etq osc" style="background:#39542c">Capital regional</span>` : ""}
+      <dl>
+        ${pobDe(c.n) ? `<dt>Población 2024</dt><dd>${num(pobDe(c.n))} habitantes<small>${num(CEN.comunas[c.n].m)} mujeres y ${num(CEN.comunas[c.n].h)} hombres · Censo 2024</small></dd>
+        <dt>Densidad</dt><dd>${num(pobDe(c.n) / c.km2, 1)} hab/km²<small>Habitantes divididos por la superficie de la comuna</small></dd>` : ""}
+        <dt>Superficie</dt><dd>${c.km2.toLocaleString("es-CL")} km²<small>Aproximada, calculada a partir del límite comunal</small></dd>
+        <dt>Distrito electoral</dt><dd>N° ${esc(c.dist)}<small>Elige diputadas y diputados</small></dd>
+        <dt>Circunscripción</dt><dd>N° ${esc(c.circ)}<small>Elige senadoras y senadores; abarca toda la región</small></dd>
+        <dt>Código comunal</dt><dd>${esc(c.c)}</dd>
+      </dl>
+      <div style="font-size:15px;color:var(--soft)">Las otras ${nProv - 1} comunas de la Provincia de ${esc(c.p)}:</div>
+      <div class="hermanas">${her.map(([x, i]) => `<button data-i="${i}">${esc(x.n)}</button>`).join("")}</div>`;
+    $("#selComuna").value = sel;
+  }
+  function elegir(i) { sel = +i; pintar(); ficha(); }
+  m.addEventListener("click", e => { const p = e.target.closest("path"); if (p) elegir(p.dataset.i); });
+  $("#selComuna").addEventListener("change", e => elegir(e.target.value));
+  $("#ficha").addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) elegir(b.dataset.i); });
+  $$(".modo button").forEach(b => b.addEventListener("click", () => {
+    modo = b.dataset.modo; $$(".modo button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    etiquetas.forEach(t => t.style.display = modo === "p" ? "" : "none");
+    $("#leyenda").hidden = modo !== "n";
+    pintar();
+  }));
+  $("#leyenda").innerHTML = RAMPA.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "menos de " + CORTES[0] : i === RAMPA.length - 1 ? "más de " + CORTES[i - 1] : CORTES[i - 1] + " a " + CORTES[i]}</span>`).join("") + `<span style="flex-basis:100%">habitantes por km²</span>`;
+  elegir(sel);
+  window.elegirComuna = n => { const i = M.comunas.findIndex(c => c.n === n); if (i >= 0) { elegir(i); document.getElementById("mapas").scrollIntoView(); } };
+
+  // ---------- Datos del Maule: cifras y barras
+  const R = CEN.region || {};
+  const kmTot = M.comunas.reduce((a, c) => a + c.km2, 0);
+  if (R.poblacion) {
+    $("#cifras").innerHTML = [
+      [num(R.poblacion), "habitantes", `${num(R.variacion, 1)} % más que en el Censo 2017`],
+      [num(R.ruralidad, 1) + " %", "vive en zonas rurales", `En Chile es el ${num(R.ruralidadPais, 1)} %`],
+      [num(R.pctExtranjeros, 1) + " %", "nació fuera de Chile", `${num(R.extranjeros)} personas`],
+      [num(R.poblacion / kmTot, 1), "habitantes por km²", "Promedio regional"],
+    ].map(([v, t, d]) => `<div class="cifra"><b>${v}</b><span>${t}</span><small>${d}</small></div>`).join("");
+    const prov = CAPITALES.map(pv => {
+      const cs = M.comunas.filter(c => c.p === pv);
+      return { pv, n: cs.length, pob: cs.reduce((a, c) => a + (pobDe(c.n) || 0), 0) };
+    }).sort((a, b) => b.pob - a.pob);
+    const maxP = prov[0].pob;
+    $("#barProv").innerHTML = prov.map(x => `<div class="fila"><span>${x.pv}<br><small style="color:var(--soft)">${x.n} comunas</small></span>
+      <span class="bar"><i style="width:${(70 * x.pob / maxP).toFixed(1)}%;background:${COLP[x.pv]}"></i><em>${num(x.pob)} · ${num(100 * x.pob / R.poblacion, 1)} %</em></span></div>`).join("");
+    let ord = "pob";
+    const barras = () => {
+      const lista = M.comunas.filter(c => pobDe(c.n)).map(c => ({ n: c.n, p: c.p, pob: pobDe(c.n), den: pobDe(c.n) / c.km2 }))
+        .sort((a, b) => b[ord] - a[ord]);
+      const mx = lista[0][ord];
+      $("#barCom").innerHTML = lista.map(x => `<div class="fila btn-fila" role="button" tabindex="0" data-n="${esc(x.n)}" title="Provincia de ${esc(x.p)}"><span>${esc(x.n)}</span>
+        <span class="bar"><i style="width:${(68 * x[ord] / mx).toFixed(1)}%;background:${COLP[x.p]}"></i><em>${ord === "pob" ? num(x.pob) : num(x.den, 1)}</em></span></div>`).join("");
+    };
+    $$(".orden button").forEach(b => b.addEventListener("click", () => { ord = b.dataset.orden; $$(".orden button").forEach(x => x.setAttribute("aria-pressed", x === b)); barras(); }));
+    $("#barCom").addEventListener("click", e => { const f = e.target.closest("[data-n]"); if (f) window.elegirComuna(f.dataset.n); });
+    $("#barCom").addEventListener("keydown", e => { const f = e.target.closest("[data-n]"); if (f && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); window.elegirComuna(f.dataset.n); } });
+    barras();
+  }
+}
+$$(".tabs button").forEach(b => b.addEventListener("click", () => {
+  $$(".tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
+  ["maule", "chile", "mundo"].forEach(t => $("#tab-" + t).hidden = t !== b.dataset.tab);
+}));
+
+// ---------- Mapa de Chile por regiones (Censo 2024)
+const CL = window.CHILE;
+if (CL) {
+  const m = $("#mapaCl"); m.setAttribute("viewBox", `0 0 ${CL.w} ${CL.h}`);
+  const RAMPA_CL = ["#dcefcf", "#a9d98a", "#6fbf47", "#3f8f26", "#22601a"];
+  const CORTES_CL = { pob: [300000, 600000, 1000000, 2000000], den: [5, 15, 30, 60] };
+  let modoCl = "pob", selCl = CL.regiones.findIndex(r => r.c === "07");
+  const valCl = r => modoCl === "pob" ? r.pob : r.pob / r.km2;
+  const clase = v => CORTES_CL[modoCl].filter(x => v >= x).length;
+  const pathsCl = CL.regiones.map((r, i) => {
+    const p = svgEl("path", { d: r.d, "data-i": i });
+    const t = svgEl("title", {}); t.textContent = r.nl; p.append(t); m.append(p); return p;
+  });
+  $("#selRegion").innerHTML = CL.regiones.map((r, i) => `<option value="${i}">${esc(r.rom)} · ${esc(r.n)}</option>`).join("");
+  const fmtCorte = (x) => modoCl === "pob" ? (x >= 1e6 ? num(x / 1e6, 0) + " millón" + (x >= 2e6 ? "es" : "") : num(x / 1000) + " mil") : num(x);
+  function leyendaCl() {
+    const c = CORTES_CL[modoCl];
+    $("#leyendaCl").innerHTML = RAMPA_CL.map((col, i) => `<span><i style="background:${col}"></i>${i === 0 ? "menos de " + fmtCorte(c[0]) : i === RAMPA_CL.length - 1 ? "más de " + fmtCorte(c[i - 1]) : fmtCorte(c[i - 1]) + " a " + fmtCorte(c[i])}</span>`).join("") + `<span style="flex-basis:100%">${modoCl === "pob" ? "habitantes" : "habitantes por km²"}</span>`;
+  }
+  function barrasCl() {
+    const l = CL.regiones.map((r, i) => ({ r, i, v: valCl(r) })).sort((a, b) => b.v - a.v), mx = l[0].v;
+    $("#barCl").innerHTML = l.map(x => `<div class="fila btn-fila" role="button" tabindex="0" data-i="${x.i}"><span>${esc(x.r.n)}</span><span class="bar"><i style="width:${(62 * x.v / mx).toFixed(1)}%;background:${x.i === selCl ? "var(--ink)" : RAMPA_CL[clase(x.v)]}"></i><em>${modoCl === "pob" ? num(x.v) : num(x.v, 1)}</em></span></div>`).join("");
+  }
+  function pintarCl() {
+    pathsCl.forEach((p, i) => { p.setAttribute("fill", RAMPA_CL[clase(valCl(CL.regiones[i]))]); p.classList.toggle("sel", i === selCl); });
+    m.append(pathsCl[selCl]); leyendaCl(); barrasCl();
+  }
+  function fichaCl() {
+    const r = CL.regiones[selCl], rank = [...CL.regiones].sort((a, b) => b.pob - a.pob).indexOf(r) + 1;
+    $("#fichaCl").innerHTML = `<h3>${esc(r.n)}</h3>
+      <span class="etq osc" style="background:var(--fondo)">Región ${esc(r.rom)}</span>${r.c === "07" ? `<span class="etq" style="background:var(--acento)">La región de este sitio</span>` : ""}
+      <dl>
+        <dt>Nombre oficial</dt><dd>${esc(r.nl)}</dd>
+        <dt>Capital regional</dt><dd>${esc(r.cap)}</dd>
+        <dt>Población 2024</dt><dd>${num(r.pob)} habitantes<small>${num(100 * r.pob / CL.total, 1)} % de Chile · lugar ${rank} de 16 · Censo 2024</small></dd>
+        <dt>Superficie</dt><dd>${num(r.km2)} km²<small>Aproximada, solo territorio continental</small></dd>
+        <dt>Densidad</dt><dd>${num(r.pob / r.km2, 1)} hab/km²<small>Habitantes divididos por la superficie: cuánta gente vive, en promedio, en cada kilómetro cuadrado</small></dd>
+      </dl>${r.c === "07" ? `<p>Para ver sus 30 comunas, vuelve a la pestaña Maule.</p>` : ""}`;
+    $("#selRegion").value = selCl;
+  }
+  const elegirCl = i => { selCl = +i; pintarCl(); fichaCl(); };
+  m.addEventListener("click", e => { const p = e.target.closest("path"); if (p) elegirCl(p.dataset.i); });
+  $("#selRegion").addEventListener("change", e => elegirCl(e.target.value));
+  $("#barCl").addEventListener("click", e => { const f = e.target.closest("[data-i]"); if (f) elegirCl(f.dataset.i); });
+  $("#barCl").addEventListener("keydown", e => { const f = e.target.closest("[data-i]"); if (f && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); elegirCl(f.dataset.i); } });
+  $$("[data-cl]").forEach(b => b.addEventListener("click", () => { modoCl = b.dataset.cl; $$("[data-cl]").forEach(x => x.setAttribute("aria-pressed", x === b)); pintarCl(); }));
+  elegirCl(selCl);
+  addEventListener("claude:export", e => e.detail.setRows("#barCl", CL.regiones.map(r => ({ "Región": r.n, "Capital": r.cap, "Población 2024": r.pob, "Superficie aprox. (km²)": r.km2, "Habitantes por km²": +(r.pob / r.km2).toFixed(1) }))));
+}
+
+// ---------- Mapa del mundo: destinos de las exportaciones de Chile (SUBREI, 2025)
+const MU = window.MUNDO;
+const DEST = [["CN", 38969, 35.4], ["US", 18371, 16.7], ["JP", 8580, 7.8], ["KR", 5015, 4.6], ["BR", 4894, 4.4], ["IN", 4069, 3.7], ["NL", 2174, 2.0], ["PE", 2174, 2.0], ["ES", 2097, 1.9], ["MX", 1963, 1.8]];
+const EXPO_TOTAL = 110194;
+if (MU) {
+  const nomPais = (() => { let d; try { d = new Intl.DisplayNames(["es"], { type: "region" }); } catch { } return (a, n) => { try { return (a && d && d.of(a)) || n; } catch { return n; } }; })();
+  const m = $("#mapaMu"); m.setAttribute("viewBox", `0 0 ${MU.w} ${MU.h}`);
+  const RAMPA_MU = ["#cfe8bf", "#8fcf6a", "#4cbb17", "#2f7f12", "#1b4d0b"], CORTES_MU = [2, 4, 10, 20];
+  const claseMu = v => CORTES_MU.filter(x => v >= x).length;
+  const dest = Object.fromEntries(DEST.map(([a, mm, pct], k) => [a, { mm, pct, pos: k + 1 }]));
+  let selMu = null;
+  const pathsMu = MU.paises.map((p, i) => {
+    const d = dest[p.a], el = svgEl("path", { d: p.d, "data-i": i, class: "p" });
+    el.style.fill = p.a === "CL" ? "var(--fondo)" : d ? RAMPA_MU[claseMu(d.pct)] : "light-dark(#d4dadd,#2e4046)";
+    const t = svgEl("title", {}); t.textContent = nomPais(p.a, p.n) + (d ? ` · ${num(d.pct, 1)} % de las exportaciones` : ""); el.append(t);
+    m.append(el); return el;
+  });
+  $("#leyendaMu").innerHTML = RAMPA_MU.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "menos de " + CORTES_MU[0] + " %" : i === RAMPA_MU.length - 1 ? "más de " + CORTES_MU[i - 1] + " %" : CORTES_MU[i - 1] + " a " + CORTES_MU[i] + " %"}</span>`).join("") + `<span><i style="background:var(--fondo)"></i>Chile</span><span style="flex-basis:100%">Parte de las exportaciones chilenas de 2025 que fue a cada país (solo los 10 principales destinos tienen color)</span>`;
+  const mx = DEST[0][1];
+  $("#barMu").innerHTML = DEST.map(([a, mm, pct]) => `<div class="fila btn-fila" role="button" tabindex="0" data-a="${a}"><span>${esc(nomPais(a, a))}</span><span class="bar"><i style="width:${(60 * mm / mx).toFixed(1)}%;background:${RAMPA_MU[claseMu(pct)]}"></i><em>${num(pct, 1)} %</em></span></div>`).join("");
+  function fichaMu() {
+    const p = selMu == null ? null : MU.paises[selMu], d = p && dest[p.a];
+    if (!p) {
+      $("#fichaMu").innerHTML = `<h3>Chile vende al mundo</h3><dl><dt>Exportaciones 2025</dt><dd>US$ ${num(EXPO_TOTAL)} millones<small>Bienes y servicios · SUBREI</small></dd><dt>Primer destino</dt><dd>China, con el ${num(DEST[0][2], 1)} %<small>Más del doble que Estados Unidos, el segundo destino</small></dd></dl><p>Toca un país del mapa o de la lista para ver cuánto le vendió Chile.</p>`;
+      return;
+    }
+    const nom = esc(nomPais(p.a, p.n));
+    $("#fichaMu").innerHTML = p.a === "CL" ? `<h3>${nom}</h3><p>Desde aquí salen las exportaciones. En 2025 sumaron US$ ${num(EXPO_TOTAL)} millones en bienes y servicios.</p>`
+      : d ? `<h3>${nom}</h3><span class="etq" style="background:var(--acento)">Destino n.° ${d.pos}</span>
+        <dl><dt>Exportaciones de Chile</dt><dd>US$ ${num(d.mm)} millones<small>Bienes y servicios vendidos a ${nom} en 2025</small></dd>
+        <dt>Participación</dt><dd>${num(d.pct, 1)} %<small>De cada 100 dólares que Chile exportó, ${num(d.pct, 1)} fueron a ${nom}</small></dd></dl>`
+      : `<h3>${nom}</h3><p>No está entre los 10 principales destinos de las exportaciones chilenas de 2025.</p>`;
+  }
+  function elegirMu(i) { selMu = i == null ? null : +i; pathsMu.forEach((p, k) => p.classList.toggle("sel", k === selMu)); if (selMu != null) m.append(pathsMu[selMu]); fichaMu(); }
+  m.addEventListener("click", e => { const p = e.target.closest("path"); if (p) elegirMu(p.dataset.i); });
+  const porA = a => MU.paises.findIndex(p => p.a === a);
+  $("#barMu").addEventListener("click", e => { const f = e.target.closest("[data-a]"); if (f) elegirMu(porA(f.dataset.a)); });
+  $("#barMu").addEventListener("keydown", e => { const f = e.target.closest("[data-a]"); if (f && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); elegirMu(porA(f.dataset.a)); } });
+  elegirMu(null);
+  addEventListener("claude:export", e => e.detail.setRows("#barMu", DEST.map(([a, mm, pct], k) => ({ "Lugar": k + 1, "País": nomPais(a, a), "Exportaciones 2025 (US$ millones)": mm, "Participación (%)": pct }))));
+}
+
+// ---------- Indicadores al día (datos/indicadores.json, actualizado cada día en GitHub)
+function linea(v) {
+  if (!Array.isArray(v) || v.length < 2) return "";
+  const mn = Math.min(...v), mx = Math.max(...v), r = mx - mn || 1;
+  const pts = v.map((y, i) => `${(100 * i / (v.length - 1)).toFixed(1)},${(28 - 26 * (y - mn) / r).toFixed(1)}`).join(" ");
+  return `<svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" vector-effect="non-scaling-stroke"/></svg>`;
+}
+function indicadores(d) {
+  const l = (d && Array.isArray(d.indicadores)) ? d.indicadores.filter(x => x && x.nombre) : [];
+  if (!l.length) {
+    $("#indAyuda").textContent = "Dólar, euro, UF, UTM, cobre, IPC, Imacec y desocupación nacional: los valores aparecerán aquí en la próxima actualización.";
+    $("#indGrid").innerHTML = "";
+    return;
+  }
+  const f = String(d.actualizado || "").slice(0, 10);
+  $("#indAyuda").textContent = `Revisado el ${fecha(f)}. Cada indicador muestra el período al que corresponde su último dato.`;
+  let grupo = "";
+  $("#indGrid").innerHTML = l.map(x => {
+    const cab = x.grupo !== grupo ? `<h4>${esc(grupo = x.grupo)}</h4>` : "";
+    const val = x.valor_texto || num(x.ultimo_valor, 1);
+    return cab + `<div class="icard"><div class="n">${esc(x.nombre)}</div><div class="v">${esc(val)}</div><div class="u">${esc(x.unidad || "")}</div>${linea(x.forma)}<div class="f">${esc(x.ultimo_periodo || "")} · ${esc(x.fuente || "")}</div></div>`;
+  }).join("");
+}
+indicadores(null);
+fetch("datos/indicadores.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(indicadores);
+
+// ---------- Podcast (canal de YouTube en config.js)
+{
+  const yt = S.youtube || {}, caja = $("#ytCaja"), canal = String(yt.canal || "");
+  const enVista = !!self.claude || /claude/i.test(location.hostname);
+  if (/^https:\/\//.test(String(yt.enlace || ""))) { const a = $("#ytLink"); a.href = yt.enlace; a.hidden = false; }
+  if (/^UC[\w-]{22}$/.test(canal) && !enVista) {
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/videoseries?list=UU${canal.slice(2)}`;
+    f.title = "Episodios del podcast"; f.allow = "encrypted-media; picture-in-picture"; f.allowFullscreen = true; f.loading = "lazy";
+    caja.textContent = ""; caja.append(f);
+  } else {
+    $("#ytNota").textContent = /^UC/.test(canal) ? "Los episodios se ven en el sitio publicado: esta vista previa bloquea los reproductores externos." : "Primer episodio, próximamente.";
+  }
+}
+
+// ---------- App de idiomas
+const app = $("#btnApp");
+if (S.appIdiomas) { app.href = S.appIdiomas; app.target = "_blank"; app.rel = "noopener"; $("#appNota").textContent = "Se abre en una pestaña nueva."; }
+else { app.setAttribute("aria-disabled", "true"); app.addEventListener("click", e => e.preventDefault()); $("#appNota").textContent = "La app está en construcción. Pronto podrás entrar desde aquí."; }
+
+// ---------- Radio (canales y temas en radio.js; suena con el reproductor oficial de YouTube)
+const vistaPrevia = !!self.claude || /claude/i.test(location.hostname);
+const radio = $("#radio"), btnR = $("#btnRadio");
+let canal = -1, cola = [], pos = 0, fallos = 0, yt = null, listo = false, vigia = 0;
+const mezclar = l => { const a = [...l]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const aviso = t => { $("#rAviso").textContent = t || ""; $("#rAviso").hidden = !t; };
+function canales() {
+  $("#canales").innerHTML = RADIO.map((r, i) => `<button aria-pressed="${i === canal}" data-i="${i}">${esc(r.genero)}<small>${esc(r.nota)}</small></button>`).join("");
+}
+let apiYT = null;
+const cargarAPI = () => apiYT ||= new Promise((ok, mal) => {
+  if (window.YT && window.YT.Player) return ok();
+  window.onYouTubeIframeAPIReady = ok;
+  const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api";
+  s.onerror = () => { apiYT = null; mal(new Error("sin YouTube")); };
+  document.head.append(s);
+});
+function tocar() {
+  clearTimeout(vigia);
+  $("#rTema").textContent = "Cargando…"; $("#rTema").hidden = false;
+  if (yt && listo) yt.loadVideoById(cola[pos]);
+}
+function paso(d) {
+  if (!cola.length) return;
+  pos += d;
+  if (pos >= cola.length) { cola = mezclar(RADIO[canal].temas); pos = 0; }
+  if (pos < 0) pos = cola.length - 1;
+  tocar();
+}
+function fallo() {
+  if (++fallos >= 12) { aviso("YouTube no está respondiendo desde esta conexión. Prueba de nuevo en unos minutos o abre el sitio en otro navegador."); $("#rTema").hidden = true; return; }
+  paso(1);
+}
+function cambio(e) {
+  const E = window.YT.PlayerState;
+  if (e.data === E.PLAYING) {
+    fallos = 0; clearTimeout(vigia); aviso("");
+    const d = yt.getVideoData ? yt.getVideoData() : {};
+    const quien = String(d.author || "").replace(/ - Topic$|VEVO$/i, "");
+    const limpio = String(d.title || "").replace(/\s*[([][^)\]]*(official|oficial|video|audio|remaster|lyric|visuali)[^)\]]*[)\]]/gi, "").trim();
+    $("#rTema").textContent = limpio + (quien && / - Topic$/.test(d.author || "") ? " · " + quien : "");
+    $("#rTema").hidden = false;
+  }
+  if (e.data === E.ENDED) paso(1);
+  $("#rPlay").textContent = e.data === E.PLAYING || e.data === E.BUFFERING ? "Pausar" : "Reproducir";
+}
+async function sintonizar(i) {
+  canal = i; canales(); aviso("");
+  const r = RADIO[i];
+  $("#rEstado").textContent = r.genero;
+  if (vistaPrevia) { aviso("La música suena en el sitio publicado. Esta vista previa de Claude bloquea los reproductores externos."); return; }
+  cola = mezclar(r.temas); pos = 0; fallos = 0;
+  $("#rVideo").hidden = $("#rCtl").hidden = false;
+  try { await cargarAPI(); } catch { aviso("No se pudo conectar con YouTube. Revisa tu conexión o si un bloqueador lo impide."); return; }
+  if (yt) return tocar();
+  const caja = document.createElement("div"); $("#rVideo").replaceChildren(caja);
+  $("#rTema").textContent = "Cargando…"; $("#rTema").hidden = false;
+  yt = new window.YT.Player(caja, {
+    width: "100%", height: "100%", videoId: cola[0],
+    playerVars: { autoplay: 1, playsinline: 1, rel: 0, origin: location.origin },
+    events: {
+      onReady: () => { listo = true; yt.setVolume(+$("#rVol").value); yt.loadVideoById(cola[pos]); vigia = setTimeout(() => aviso("Si no empieza, toca el botón de reproducir."), 7000); },
+      onStateChange: cambio, onError: fallo,
+    },
+  });
+}
+function estado(v) { // v: "abierta" | "min" | "cerrada"
+  radio.hidden = v === "cerrada"; radio.classList.toggle("min", v === "min");
+  btnR.setAttribute("aria-expanded", v !== "cerrada");
+  $("#rMin").textContent = v === "min" ? "Agrandar" : "Achicar";
+}
+btnR.addEventListener("click", () => estado(radio.hidden || radio.classList.contains("min") ? "abierta" : "min"));
+$("#rMin").addEventListener("click", () => estado(radio.classList.contains("min") ? "abierta" : "min"));
+$("#rOff").addEventListener("click", () => {
+  clearTimeout(vigia); if (yt) { try { yt.destroy(); } catch {} } yt = null; listo = false; canal = -1; cola = [];
+  $("#rVideo").replaceChildren(); $("#rVideo").hidden = $("#rCtl").hidden = $("#rTema").hidden = true; aviso("");
+  canales(); $("#rEstado").textContent = "Elige un canal"; estado("cerrada");
+});
+$("#canales").addEventListener("click", e => { const b = e.target.closest("button"); if (b) sintonizar(+b.dataset.i); });
+$("#rPrev").addEventListener("click", () => paso(-1));
+$("#rNext").addEventListener("click", () => paso(1));
+$("#rPlay").addEventListener("click", () => { if (!yt || !listo) return; yt.getPlayerState() === window.YT.PlayerState.PLAYING ? yt.pauseVideo() : yt.playVideo(); });
+$("#rVol").addEventListener("input", e => { if (yt && listo) { yt.unMute(); yt.setVolume(+e.target.value); } });
+canales();
+}
+</script>
+</body>
+</html>
