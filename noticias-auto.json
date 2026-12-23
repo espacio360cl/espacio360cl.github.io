@@ -1,8 +1,36 @@
 {
- "actualizado": "2026-12-23T19:07:24.670Z",
+ "actualizado": "2026-12-23T19:56:32.237Z",
  "noticias": [
   {
-   "titulo": "Francia adelanta las elecciones presidenciales para evitar que coincidan con el 1 de mayo",
+   "titulo": "Una tormenta invernal deja decenas de vehículos atrapados y obliga a cerrar carreteras en EE.UU. (VIDEOS)",
+   "url": "https://actualidad-rt.com/actualidad/644313-tormenta-invernal-decenas-vehiculos-atrapados-eeuu",
+   "medio": "RT en Español",
+   "fecha": "2026-12-23T19:42:04.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Cerca de 10.000 personas evacuadas por las inundaciones en seis provincias de Argentina",
+   "url": "https://elpais.com/argentina/2026-12-23/cerca-de-10000-personas-evacuadas-por-las-inundaciones-en-seis-provincias-de-argentina.html",
+   "medio": "El País",
+   "fecha": "2026-12-23T19:39:17.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Grandes ganadores y perdedores de 2026: el balance de los 'Siete Magníficos' (INFOGRAFÍA)",
+   "url": "https://actualidad-rt.com/actualidad/644296-grandes-ganadores-perdedores-2026-balance-siete-magnificos-infografia",
+   "medio": "RT en Español",
+   "fecha": "2026-12-23T19:07:48.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Tregua de Navidad en Ucrania: un respiro breve con expectativas bajas",
+   "url": "https://www.dw.com/es/tregua-de-navidad-en-ucrania-un-respiro-breve-con-expectativas-bajas/a-80289718",
+   "medio": "DW Español",
+   "fecha": "2026-12-23T19:04:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Francia adelanta las elecciones presidenciales para evitar que coincidan con el 1º de mayo",
    "url": "https://www.france24.com/es/europa/20261223-francia-adelanta-las-elecciones-presidenciales-para-evitar-que-coincidan-con-el-1-de-mayo",
    "medio": "France 24",
    "fecha": "2026-12-23T19:03:52.000Z",
@@ -30,27 +58,6 @@
    "tema": "Tecnología"
   },
   {
-   "titulo": "¡Sin volante ni chofer! Así se entregó solo a su primer comprador el robotaxi de Tesla (VIDEO)",
-   "url": "https://actualidad-rt.com/viral/644304-volante-chofer-entregarse-primer-comprador-robotaxi-tesla",
-   "medio": "RT en Español",
-   "fecha": "2026-12-23T18:46:06.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Audaz vendedor defiende su tienda a 'cartelazos' de supuestos ladrones (VIDEO)",
-   "url": "https://actualidad-rt.com/viral/644305-vendedor-defiende-cartelazos-tienda-supuestos-ladrones-video",
-   "medio": "RT en Español",
-   "fecha": "2026-12-23T18:43:39.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "VIDEO: Policía intenta frenar a un sospechoso y electrocuta a su propia colega",
-   "url": "https://actualidad-rt.com/viral/644308-policia-frenar-sospechoso-electrocutar-colega-brasil",
-   "medio": "RT en Español",
-   "fecha": "2026-12-23T18:41:18.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "¿Un caballo negro para 2028? El 'tiktoker' que podría sacudir la carrera por la Casa Blanca",
    "url": "https://actualidad-rt.com/actualidad/644252-trumpista-tiktoker-mcentee-carrera-casa-blanca",
    "medio": "RT en Español",
@@ -69,20 +76,6 @@
    "url": "https://elpais.com/internacional/2026-12-23/la-lista-estudiantil-de-serbia-elige-a-un-exgobernador-del-banco-central-como-candidato-a-primer-ministro.html",
    "medio": "El País",
    "fecha": "2026-12-23T18:38:02.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "VIDEO: Bombas FAB-500 acaban con un centro de control de drones ucraniano",
-   "url": "https://actualidad-rt.com/actualidad/644306-video-bombas-fab-500-acaban-centro-drones-ucraniano",
-   "medio": "RT en Español",
-   "fecha": "2026-12-23T18:30:09.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "México revela cuántos operativos y detenciones ha realizado con EE.UU.",
-   "url": "https://actualidad-rt.com/actualidad/644243-mexico-revelar-operativos-detenciones-realizar-eeuu",
-   "medio": "RT en Español",
-   "fecha": "2026-12-23T18:25:20.000Z",
    "tema": "Internacional"
   },
   {
@@ -149,32 +142,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "El rapero Shyne recibe un indulto de Nueva York por su condena en el tiroteo de un club nocturno vinculado a Sean ‘Diddy’ Combs",
-   "url": "https://elpais.com/us/2026-12-23/el-rapero-shyne-recibe-un-indulto-de-nueva-york-por-su-condena-en-el-tiroteo-de-un-club-nocturno-vinculado-a-sean-diddy-combs.html",
-   "medio": "El País",
-   "fecha": "2026-12-23T16:51:01.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "Aquí no yace el Bueno: la última lápida en el cementerio burgalés de Sad Hill",
-   "url": "https://elpais.com/cultura/cine/2026-12-23/el-dia-mas-triste-en-el-cementerio-de-el-bueno-el-feo-y-el-malo-ha-muerto-clint-eastwood.html",
-   "medio": "El País",
-   "fecha": "2026-12-23T16:47:39.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "Andrey Kurkov, writer: ‘In Ukraine, literature is therapy, motivation, documentation and counterpropaganda’",
-   "url": "https://english.elpais.com/culture/2026-12-23/andrey-kurkov-writer-in-ukraine-literature-is-therapy-motivation-documentation-and-counterpropaganda.html",
-   "medio": "El País",
-   "fecha": "2026-12-23T16:43:59.000Z",
-   "tema": "Chile"
-  },
-  {
    "titulo": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
    "url": "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html",
    "medio": "El País",
    "fecha": "2026-12-23T16:38:10.000Z",
-   "tema": "Chile"
+   "tema": "Política"
   },
   {
    "titulo": "De la región al supermercado: el consorcio SMU acerca a las pymes al comercio minorista en EtMday",
@@ -184,7 +156,7 @@
    "tema": "Economía"
   },
   {
-   "titulo": "Sheinbaum reitera su rechazo a que Estados Unidos entre en Cuba: “Defendemos la no intervención porque así debe ser”",
+   "titulo": "Sheinbaum arremete contra la amenaza de invasión de Estados Unidos a Cuba y condena el cerco: “No se puede castigar a un pueblo así”",
    "url": "https://elpais.com/mexico/2026-12-23/sheinbaum-reitera-su-rechazo-a-que-estados-unidos-entre-en-cuba-defendemos-la-no-intervencion-porque-asi-debe-ser.html",
    "medio": "El País",
    "fecha": "2026-12-23T16:15:45.000Z",
@@ -238,6 +210,20 @@
    "medio": "El País",
    "fecha": "2026-12-23T15:38:38.000Z",
    "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
+   "url": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
+   "medio": "El País",
+   "fecha": "2026-12-23T15:37:35.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "El ICE despide al agente que mató a tiros a un inmigrante colombiano en Maine",
+   "url": "https://elpais.com/us/migracion/2026-12-23/el-ice-despide-al-agente-que-mato-a-tiros-a-un-inmigrante-colombiano-en-maine.html",
+   "medio": "El País",
+   "fecha": "2026-12-23T15:15:34.000Z",
+   "tema": "Internacional"
   },
   {
    "titulo": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
@@ -424,6 +410,21 @@
    "medio": "DW Español",
    "fecha": "2026-12-22T20:39:00.000Z",
    "tema": "Economía"
+  },
+  {
+   "titulo": "Anglo American: dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile y cuál es su historial de accidentes",
+   "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-22T17:17:00.000Z",
+   "tema": "Chile"
+  },
+  {
+   "titulo": "🔴 La reacción del Gobierno ante la crisis ambiental en el río Mapocho, bajo la mirada de Axel Callí",
+   "url": "https://www.youtube.com/shorts/f36yC-9K_Lw",
+   "medio": "Sonar FM",
+   "fecha": "2026-12-22T16:13:58.000Z",
+   "tema": "Medio ambiente",
+   "video": true
   }
  ]
 }
