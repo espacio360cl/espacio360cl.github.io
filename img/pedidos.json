@@ -1,0 +1,462 @@
+{
+ "petroleo-mar": {
+  "archivo": "Iwafune-oki oil platform in Japan.jpg",
+  "alt": "Plataforma petrolera en el mar de Japón",
+  "temas": "petróleo, energía, gas, mar"
+ },
+ "codigo": {
+  "archivo": "Code on computer monitor (Unsplash).jpg",
+  "alt": "Código de programación en una pantalla",
+  "temas": "tecnología, programación, inteligencia artificial, ciberseguridad"
+ },
+ "dolares": {
+  "archivo": "1 dollar bill.jpg",
+  "alt": "Billetes de un dólar",
+  "temas": "dólar, finanzas, Estados Unidos, inflación, deuda"
+ },
+ "euros": {
+  "archivo": "Euro-Geld auf Scheinen und Banknoten - 1 Euro Fokus mit Stapel.jpg",
+  "alt": "Monedas y billetes de euro",
+  "temas": "euro, Europa, finanzas, inflación, comercio"
+ },
+ "bolsa": {
+  "archivo": "Wall Street - New York Stock Exchange.jpg",
+  "alt": "Bolsa de Nueva York, en Wall Street",
+  "temas": "bolsa, acciones, mercados, inversión, Estados Unidos"
+ },
+ "capitolio": {
+  "archivo": "US Capitol and Grant Memorial.JPG",
+  "alt": "Capitolio de Estados Unidos, en Washington",
+  "temas": "Congreso de Estados Unidos, leyes, política"
+ },
+ "casa-blanca": {
+  "archivo": "The White House from North Lawn - panoramio.jpg",
+  "alt": "La Casa Blanca, en Washington",
+  "temas": "Estados Unidos, presidencia, política, sanciones"
+ },
+ "kremlin": {
+  "archivo": "Moscow - 2025 - General view of the Kremlin embankment1.jpg",
+  "alt": "El Kremlin, en Moscú",
+  "temas": "Rusia, política, geopolítica"
+ },
+ "la-moneda": {
+  "archivo": "Palacio de la Moneda. Santiago de Chile.jpg",
+  "alt": "Palacio de La Moneda, en Santiago",
+  "temas": "Chile, gobierno, política, presidencia"
+ },
+ "congreso-chile": {
+  "archivo": "Edificio del Congreso Nacional, Valparaíso 20230903 01.jpg",
+  "alt": "Congreso Nacional de Chile, en Valparaíso",
+  "temas": "Chile, leyes, Congreso, política"
+ },
+ "bandera-india": {
+  "archivo": "The waving Indian flag.jpg",
+  "alt": "Bandera de India",
+  "temas": "India, política, diplomacia"
+ },
+ "brasilia": {
+  "archivo": "Congresso do Brasil.jpg",
+  "alt": "Congreso Nacional de Brasil, en Brasilia",
+  "temas": "Brasil, política, leyes"
+ },
+ "cobre": {
+  "archivo": "Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 110-112 PAN.JPG",
+  "alt": "Mina de cobre de Chuquicamata, en Chile",
+  "temas": "cobre, minería, Chile, Codelco"
+ },
+ "cobre-camiones": {
+  "archivo": "Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 125.JPG",
+  "alt": "Camiones en la mina de Chuquicamata, en Chile",
+  "temas": "cobre, minería, Chile, camiones"
+ },
+ "litio": {
+  "archivo": "Salar de Olaroz Lithium Mine, Argentina by Planet Labs.jpg",
+  "alt": "Piscinas de litio en el salar de Olaroz, Argentina, vistas desde el espacio",
+  "temas": "litio, minería, baterías, Argentina, salares"
+ },
+ "solar": {
+  "archivo": "Solar Power Plant of Brežice Hydroelectric Power Plant 08.jpg",
+  "alt": "Planta de energía solar",
+  "temas": "energía solar, renovables, clima"
+ },
+ "eolica": {
+  "archivo": "Middelgrunden wind farm 2009-07-01 edit filtered.jpg",
+  "alt": "Parque eólico en el mar de Dinamarca",
+  "temas": "energía eólica, renovables, clima"
+ },
+ "refineria": {
+  "archivo": "Mina-Al-Ahmadi oil refinery night.jpg",
+  "alt": "Refinería de Mina Al-Ahmadi, en Kuwait, de noche",
+  "temas": "petróleo, refinería, Golfo Pérsico, energía"
+ },
+ "gas": {
+  "archivo": "Shahamah LNG carrier.jpg",
+  "alt": "Barco que transporta gas natural licuado",
+  "temas": "gas natural, GNL, energía, comercio marítimo"
+ },
+ "trigo": {
+  "archivo": "Claas combine in Denmark.jpg",
+  "alt": "Cosecha de trigo con maquinaria",
+  "temas": "agricultura, trigo, alimentos, granos"
+ },
+ "vinedos": {
+  "archivo": "Chilean vineyard in Andes foothills.jpg",
+  "alt": "Viñedo chileno al pie de los Andes",
+  "temas": "vino, viñas, agricultura, Chile, Maule, exportaciones"
+ },
+ "frutas": {
+  "archivo": "Bieberbach Kirschgarten-20230709-RM-171332.jpg",
+  "alt": "Huerto de cerezos",
+  "temas": "fruta, cerezas, agricultura, exportaciones"
+ },
+ "sequia": {
+  "archivo": "CSIRO ScienceImage 607 Effects of Drought on the Soil.jpg",
+  "alt": "Suelo agrietado por la sequía",
+  "temas": "sequía, agua, cambio climático"
+ },
+ "incendio": {
+  "archivo": "Sun behind the smoke from the forest fires in Chile.jpg",
+  "alt": "El sol tras el humo de los incendios forestales en Chile",
+  "temas": "incendios forestales, Chile, emergencia"
+ },
+ "inundacion": {
+  "archivo": "FEMA - 32096 - Cars drives though flooded street in an Oklahoma neighborhood.jpg",
+  "alt": "Autos en una calle inundada",
+  "temas": "inundación, lluvias, emergencia, clima"
+ },
+ "glaciar": {
+  "archivo": "Perito Moreno Glacier Patagonia Argentina Luca Galuzzi 2005.JPG",
+  "alt": "Glaciar Perito Moreno, en la Patagonia argentina",
+  "temas": "glaciares, Patagonia, Argentina, cambio climático"
+ },
+ "antartica": {
+  "archivo": "00 0444 Table iceberg, Antarctica.jpg",
+  "alt": "Témpano en la Antártica",
+  "temas": "Antártica, hielo, cambio climático, ciencia"
+ },
+ "cohete": {
+  "archivo": "Third Falcon 9 climb up from Launch Pad 40.jpg",
+  "alt": "Despegue de un cohete Falcon 9",
+  "temas": "espacio, cohetes, NASA, tecnología"
+ },
+ "estacion-espacial": {
+  "archivo": "ISS March 2009.jpg",
+  "alt": "Estación Espacial Internacional sobre la Tierra",
+  "temas": "espacio, astronautas, ciencia"
+ },
+ "genetica": {
+  "archivo": "APHIS-Moore Air Base in Texas-Plant Protection and Quarantine Science and Technology Insect Management and Molecular Diagnostics Laboratory (20230621-CDP-APHIS-0577).jpg",
+  "alt": "Muestras en un laboratorio de biología molecular",
+  "temas": "genética, ADN, biología, medicina, ciencia"
+ },
+ "robot": {
+  "archivo": "Robot arm handles an assay plate.jpg",
+  "alt": "Brazo robótico en un laboratorio",
+  "temas": "robots, automatización, industria, tecnología"
+ },
+ "hospital": {
+  "archivo": "Dülmen, Kapelle des Franz-Hospitals -- 2012 -- 8117.jpg",
+  "alt": "Edificio de un hospital en Alemania",
+  "temas": "salud, hospitales"
+ },
+ "universidad": {
+  "archivo": "Lecture Hall TH325 at Brock University.jpg",
+  "alt": "Auditorio de una universidad",
+  "temas": "universidad, educación superior"
+ },
+ "la-haya": {
+  "archivo": "International Court of Justice HQ 2006.jpg",
+  "alt": "Corte Internacional de Justicia, en La Haya",
+  "temas": "justicia, derecho internacional, tratados, tribunales"
+ },
+ "pekin": {
+  "archivo": "Great Hall of the People (20200825114146).jpg",
+  "alt": "Gran Salón del Pueblo, en Pekín",
+  "temas": "China, política, gobierno"
+ },
+ "tiananmen": {
+  "archivo": "Tiananmen Square, Beijing, China 1988 (1).jpg",
+  "alt": "Plaza de Tiananmén, en Pekín, en 1988",
+  "temas": "China, historia, banderas"
+ },
+ "shanghai": {
+  "archivo": "2008 Shanghai Pudong skyline 03.jpg",
+  "alt": "Distrito financiero de Shanghái",
+  "temas": "China, economía, comercio, finanzas"
+ },
+ "tokio": {
+  "archivo": "Minato City, Tokyo, Japan.jpg",
+  "alt": "Vista de Tokio",
+  "temas": "Japón, economía, Asia"
+ },
+ "seul": {
+  "archivo": "Seoul View 2017.jpg",
+  "alt": "Vista de Seúl",
+  "temas": "Corea del Sur, Asia"
+ },
+ "taipei": {
+  "archivo": "Taipei skyline 2014.jpg",
+  "alt": "Vista de Taipéi",
+  "temas": "Taiwán, chips, Asia"
+ },
+ "teheran": {
+  "archivo": "North of Tehran Skyline view.jpg",
+  "alt": "Vista del norte de Teherán",
+  "temas": "Irán, Medio Oriente"
+ },
+ "jerusalen": {
+  "archivo": "Rooftops of the Old City of Jerusalem 2.jpg",
+  "alt": "Ciudad Vieja de Jerusalén",
+  "temas": "Israel, Palestina, Medio Oriente, religión"
+ },
+ "gaza": {
+  "archivo": "أنقاض المباني المدمرة في شارع الثورة، مدينة غزة خلال حرب 23-25.jpg",
+  "alt": "Edificios destruidos en la ciudad de Gaza",
+  "temas": "Gaza, guerra, Palestina, Medio Oriente"
+ },
+ "nairobi": {
+  "archivo": "Skyline of Nairobi 06.jpg",
+  "alt": "Vista de Nairobi, Kenia",
+  "temas": "África, Kenia, economía"
+ },
+ "sudafrica": {
+  "archivo": "Cape Town City Bowl and Table Mountain at dawn.jpg",
+  "alt": "Ciudad del Cabo, Sudáfrica",
+  "temas": "África, Sudáfrica"
+ },
+ "mexico": {
+  "archivo": "Mexico City Reforma skyline (cropped).jpg",
+  "alt": "Ciudad de México",
+  "temas": "México, América Latina"
+ },
+ "bogota": {
+  "archivo": "Bogotá, Santa Fe, 2023-06 CN-02.jpg",
+  "alt": "Centro de Bogotá",
+  "temas": "Colombia, América Latina"
+ },
+ "lima": {
+  "archivo": "Peru - Lima 104 - evening light over Limas gorgeous coast (7012752445).jpg",
+  "alt": "Costa de Lima",
+  "temas": "Perú, América Latina"
+ },
+ "la-paz": {
+  "archivo": "La Paz a Illimani - panoramio.jpg",
+  "alt": "La Paz y el nevado Illimani",
+  "temas": "Bolivia, América Latina"
+ },
+ "caracas": {
+  "archivo": "Panoramic view of Caracas 3.jpg",
+  "alt": "Vista de Caracas",
+  "temas": "Venezuela, América Latina"
+ },
+ "londres": {
+  "archivo": "At London 2025 566 - Westminster Bridge with Palace of Westminster .jpg",
+  "alt": "Parlamento británico, en Londres",
+  "temas": "Reino Unido, política, leyes"
+ },
+ "berlin": {
+  "archivo": "Reichstagsgebäude von Westen.jpg",
+  "alt": "Parlamento alemán, en Berlín",
+  "temas": "Alemania, política, leyes"
+ },
+ "madrid": {
+  "archivo": "Congreso de los Diputados (España) 01.jpg",
+  "alt": "Congreso de los Diputados, en Madrid",
+  "temas": "España, política, leyes"
+ },
+ "roma": {
+  "archivo": "Colosseum in Rome-April 2007-1- copie 2B.jpg",
+  "alt": "Coliseo de Roma",
+  "temas": "historia, arqueología, Italia, Roma"
+ },
+ "otan": {
+  "archivo": "Finnish Flag-Raising Ceremony at NATO Headquarters (52807658997).jpg",
+  "alt": "Banderas en la sede de la OTAN, en Bruselas",
+  "temas": "OTAN, defensa, alianzas, Europa"
+ },
+ "libros": {
+  "archivo": "Books on library shelves, Davison Building, Royal Holloway University of London, Surrey - September 2026 - 01.jpg",
+  "alt": "Estantes de una biblioteca",
+  "temas": "libros, cultura, ciencia política, investigación, historia"
+ },
+ "escuela": {
+  "archivo": "Today's a work day.jpg",
+  "alt": "Sala de clases vacía",
+  "temas": "educación, escuelas"
+ },
+ "frontera": {
+  "archivo": "U.S - Mexico Border Wall.jpg",
+  "alt": "Muro fronterizo entre Estados Unidos y México",
+  "temas": "migración, fronteras, México, Estados Unidos"
+ },
+ "emisiones": {
+  "archivo": "Power plant of Ptolemaida, Greece (in winter).jpg",
+  "alt": "Central eléctrica con emisión de humo, en Grecia",
+  "temas": "contaminación, emisiones, cambio climático, energía"
+ },
+ "amazonia": {
+  "archivo": "Aerial view of the Amazon Rainforest.jpg",
+  "alt": "Selva amazónica vista desde el aire",
+  "temas": "Amazonía, bosques, medio ambiente, Brasil"
+ },
+ "campo-palmeras": {
+  "archivo": "Agricultural Farmland (15).jpg",
+  "alt": "Campo con palmeras",
+  "temas": "agricultura, palma, campo tropical"
+ },
+ "defensa-aerea": {
+  "archivo": "Sun rises over Patriot missile launcher in Slovakia (7337597).jpg",
+  "alt": "Lanzador de misiles antiaéreos Patriot, en Eslovaquia",
+  "temas": "misiles, guerra, defensa, ataques"
+ },
+ "chips": {
+  "archivo": "Silicon Wafer 20190210.jpg",
+  "alt": "Oblea de silicio con la que se fabrican los chips",
+  "temas": "semiconductores, chips, tecnología, comercio"
+ },
+ "union-europea": {
+  "archivo": "Berlaymont building 2022.jpg",
+  "alt": "Sede de la Comisión Europea, en Bruselas",
+  "temas": "Unión Europea, política, comercio"
+ },
+ "servidores": {
+  "archivo": "A view of the server room at The National Archives.jpg",
+  "alt": "Sala de servidores",
+  "temas": "ciberseguridad, ciberataques, internet, datos"
+ },
+ "matematicas": {
+  "archivo": "Pure-mathematics-formulæ-blackboard.jpg",
+  "alt": "Fórmulas matemáticas",
+  "temas": "matemáticas, ciencia, investigación, inteligencia artificial"
+ },
+ "pesos-chile": {
+  "archivo": "20 Mil Pesos.jpg",
+  "alt": "Billete chileno de veinte mil pesos",
+  "temas": "Chile, economía, inflación, sueldos, recesión"
+ },
+ "banco-central-chile": {
+  "archivo": "Edificio del Banco Central de Chile (2007).jpg",
+  "alt": "Banco Central de Chile, en Santiago",
+  "temas": "Chile, economía, tasa de interés, inflación, IPoM"
+ },
+ "boveda": {
+  "archivo": "Bóveda del Banco Central de Chile.jpg",
+  "alt": "Bóveda del Banco Central de Chile",
+  "temas": "bancos, finanzas, reservas, ahorro"
+ },
+ "mapocho": {
+  "archivo": "Canal Río Mapocho A74200420240928.jpg",
+  "alt": "Río Mapocho, en Santiago",
+  "temas": "Santiago, río, contaminación, agua"
+ },
+ "mapocho-providencia": {
+  "archivo": "Río Mapocho, Providencia, Santiago 20230311 02.jpg",
+  "alt": "Río Mapocho a la altura de Providencia, Santiago",
+  "temas": "Santiago, río, ciudad, agua"
+ },
+ "elecciones": {
+  "archivo": "2023 Polish parliamentary election and referendum. October 2023. Ballot box in Tomaszów Mazowiecki, Sikorskiego Street 6A.jpg",
+  "alt": "Urna con votos en una elección en Polonia",
+  "temas": "elecciones, votación, democracia, política"
+ },
+ "elecciones-francia": {
+  "archivo": "Bureau de vote de Saint-Lô - Premier tour des élections présidentielles 2022.jpg",
+  "alt": "Local de votación en Francia, en 2022",
+  "temas": "Francia, elecciones, política"
+ },
+ "ucrania": {
+  "archivo": "War damages in Kyiv, 15 March 2022 (12).jpg",
+  "alt": "Edificio dañado en Kiev, en marzo de 2022",
+  "temas": "Ucrania, Rusia, guerra"
+ },
+ "cuba": {
+  "archivo": "Havana - Cuba - 2894.jpg",
+  "alt": "Atardecer en La Habana",
+  "temas": "Cuba, Caribe, América Latina"
+ },
+ "armada-eeuu": {
+  "archivo": "US Navy 060420-N-9621S-004 The guided-missile cruiser USS Monterey (CG 61) conducts a fueling at sea (FAS) with the Nimitz-class aircraft carrier USS George Washington (CVN 73).jpg",
+  "alt": "Buques de la Armada de Estados Unidos",
+  "temas": "Estados Unidos, armada, ejercicios militares, defensa"
+ },
+ "laboratorio": {
+  "archivo": "Close-up of a lab technitian adjusting a microscope glass slide.jpg",
+  "alt": "Microscopio en un laboratorio",
+  "temas": "ciencia, investigación, medicina, laboratorio"
+ },
+ "telescopio": {
+  "archivo": "ESO’s Very Large Telescope (VLT) observatory at Paranal.jpg",
+  "alt": "Observatorio Paranal, en el norte de Chile",
+  "temas": "astronomía, telescopios, Chile, espacio"
+ },
+ "casa-rosada": {
+  "archivo": "Casa Rosada, Buenos Aires, Argentina.jpg",
+  "alt": "Casa Rosada, en Buenos Aires",
+  "temas": "Argentina, gobierno, economía, deuda"
+ },
+ "santiago": {
+  "archivo": "Santiago de Chile, Desde Cerro San Cristóbal (cropped).jpg",
+  "alt": "Santiago desde el cerro San Cristóbal",
+  "temas": "Chile, Santiago, economía, ciudad"
+ },
+ "puerto": {
+  "archivo": "Port of Valparaiso.jpg",
+  "alt": "Puerto de Valparaíso",
+  "temas": "Chile, exportaciones, comercio exterior, puertos"
+ },
+ "contenedores": {
+  "archivo": "Container ship NYK Themis at the Port of Los Angeles.jpg",
+  "alt": "Barco de contenedores en el puerto de Los Ángeles, Estados Unidos",
+  "temas": "comercio internacional, aranceles, exportaciones, puertos"
+ },
+ "naciones-unidas": {
+  "archivo": "United Nations Flags - cropped.jpg",
+  "alt": "Banderas en la sede de Naciones Unidas en Ginebra",
+  "temas": "ONU, diplomacia, países, relaciones internacionales"
+ },
+ "centro-datos": {
+  "archivo": "Racks Amravati Data Center.jpg",
+  "alt": "Centro de datos",
+  "temas": "inteligencia artificial, internet, nube, tecnología"
+ },
+ "rio-maule": {
+  "archivo": "Armerillo; Río Maule.jpg",
+  "alt": "Río Maule en Armerillo, San Clemente",
+  "temas": "Maule, río, agua, región"
+ },
+ "talca": {
+  "archivo": "Plaza de Armas de Talca en 2024 04.jpg",
+  "alt": "Plaza de Armas de Talca",
+  "temas": "Maule, Talca, ciudad"
+ },
+ "smog": {
+  "archivo": "Lamentable nube de smog invernal en Santiago. - panoramio.jpg",
+  "alt": "Contaminación del aire en Santiago, en invierno",
+  "temas": "contaminación, smog, aire, medio ambiente"
+ },
+ "asamblea-francesa": {
+  "archivo": "Assemblée nationale (visite septembre 2024) 41.jpg",
+  "alt": "Asamblea Nacional de Francia, en París",
+  "temas": "Francia, parlamento, leyes, filosofía política"
+ },
+ "mina-camion": {
+  "archivo": "Sunrise Dam Gold Mine open pit 08.jpg",
+  "alt": "Camión cargado en una mina a cielo abierto, en Australia",
+  "temas": "minería, camiones, mina, oro, diamantes, África"
+ },
+ "mina-rajo": {
+  "archivo": "Sunrise Dam Gold Mine open pit 10.jpg",
+  "alt": "Mina a cielo abierto con un camión a lo lejos, en Australia",
+  "temas": "minería, mina, rajo abierto"
+ },
+ "bombay": {
+  "archivo": "Worli skyline with BSWL (cropped).jpg",
+  "alt": "Bombay, India",
+  "temas": "India, economía, ciudad"
+ },
+ "dakar": {
+  "archivo": "Pointe des Almadies - Senegal.jpg",
+  "alt": "Punta de las Almadías, en Dakar",
+  "temas": "Senegal, África, costa"
+ }
+}
