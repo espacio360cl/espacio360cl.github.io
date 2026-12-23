@@ -84,5 +84,6 @@ if (Object.keys(R).length > todos.length * .5) {
   await mkdir("mundo/reg", { recursive: true });
   for (const a in reg) { const o = {}; for (const q of reg[a]) if (R[q]) o[q] = R[q]; await writeFile(`mundo/reg/${a}.json`, JSON.stringify(o) + "\n"); }
 }
+for (const a in P) if (!(a in reg) || /^X[^K]$/.test(a)) delete P[a]; // fuera los grupos de países del Banco Mundial
 if (Object.keys(P).length > 150) await writeFile("mundo/datos.json", JSON.stringify({ actualizado: new Date().toISOString(), paises: P }) + "\n");
 console.log("Economías:", Object.keys(P).length, "| indicadores con problemas:", malos.join(", ") || "ninguno");

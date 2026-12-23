@@ -1,5 +1,5 @@
 // =====================================================================
-//  PUBLICACIONES — cada bloque { ... } es un artículo.
+//  ARTÍCULOS — cada bloque { ... } es un artículo.
 //  Para publicar uno nuevo, copia un bloque, cambia el id y los textos,
 //  y ponlo al principio de la lista (los más nuevos van arriba).
 //  "cuerpo" es una lista de párrafos. "fuentes" es opcional.

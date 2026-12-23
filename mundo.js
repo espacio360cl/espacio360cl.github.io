@@ -93,7 +93,7 @@ function tendencias(a) {
   const c = dato(a, "crec"); if (c && c.length >= 10) { const x = media(c.slice(-5)), y = media(c.slice(-10, -5)); pon(sig(x - y, .3), `La economía creció en promedio <b>${num(x, 1)} % al año</b> entre ${c.at(-5)[0]} y ${c.at(-1)[0]}, ${Math.abs(x - y) <= .3 ? "casi lo mismo que" : x > y ? "más rápido que" : "más lento que"} en los cinco años anteriores (${num(y, 1)} %).`); }
   const cambio = (k, n) => { const s = dato(a, k); if (!s || s.length < 6) return null; const f = s.at(-1), i = s.find(x => x[0] >= f[0] - n) || s[0]; return f[0] - i[0] >= 5 ? { f, i, d: f[1] - i[1], p: 100 * (f[1] / i[1] - 1) } : null; };
   const p = cambio("prod", 10); if (p) pon(sig(p.p, 2), `Cada persona que trabaja produce hoy <b>${num(Math.abs(p.p), 0)} % ${p.p >= 0 ? "más" : "menos"}</b> que en ${p.i[0]}. Es la medida más usada de productividad.`);
-  const m = cambio("minr", 10); if (m && Math.max(m.f[1], m.i[1]) >= 1) pon(sig(m.d, .4), `Las ganancias de la minería equivalen al <b>${num(m.f[1], 1)} % del PIB</b>; en ${m.i[0]} eran ${num(m.i[1], 1)} %.`);
+  const m = cambio("minr", 10); if (m && Math.max(m.f[1], m.i[1]) >= 1) pon(sig(m.d, .4), `Las ganancias de la minería metálica y los fosfatos equivalían en ${m.f[0]} al <b>${num(m.f[1], 1)} % del PIB</b>; en ${m.i[0]} eran ${num(m.i[1], 1)} %. No incluye diamantes, litio ni carbón.`);
   const n = cambio("man", 10); if (n) pon(sig(n.d, .7), `La industria manufacturera pesa <b>${num(n.f[1], 1)} % del PIB</b>, frente a ${num(n.i[1], 1)} % en ${n.i[0]}.`);
   const s = cambio("ser", 10); if (s) pon(sig(s.d, 1), `Los servicios representan <b>${num(s.f[1], 1)} % del PIB</b> (${num(s.i[1], 1)} % en ${s.i[0]}).`);
   const i = dato(a, "ied"); if (i && i.length >= 8) { const x = media(i.slice(-3)), y = media(i.slice(-8, -3)); pon(sig(x - y, .4), `La inversión extranjera directa llegó a <b>${num(x, 1)} % del PIB</b> en el promedio de los últimos tres años con dato, contra ${num(y, 1)} % en los cinco previos.`); }
@@ -113,7 +113,7 @@ function ficha() {
   const cr = dato(a, "crec"); if (eco || cr) paneles.push(["Economía", `<dl class="dl">${eco}</dl>${cr && cr.length > 2 ? `<p class="gt">Crecimiento de la economía, % por año</p>${columnas(cr, x => num(x, 1) + " %")}` : ""}`]);
   if (f.x && (f.x.s.length || f.x.p.length)) paneles.push(["A quién le vende", `${de ? `<p class="nota2">Es el <b>destino n.° ${de.pos}</b> de Chile: en 2025 le compró US$ ${num(de.mm)} millones (${num(de.p, 1)} % de lo que Chile exportó).</p>` : ""}${barras(f.x.s, "#3f8f26")}<p class="gt">Principales productos que exporta</p>${chips(f.x.p)}<dl class="dl">${fila("Exportaciones totales", con(a, "expo", usd)) + fila("Peso en su economía", con(a, "expz", pc, " del PIB"))}</dl><p class="pie">Socios y productos: ${f.x.a || "s/f"}</p>`]);
   if (f.m && (f.m.s.length || f.m.p.length)) paneles.push(["A quién le compra", `${barras(f.m.s, "#2262b8")}<p class="gt">Principales productos que importa</p>${chips(f.m.p)}<dl class="dl">${fila("Importaciones totales", con(a, "impo", usd))}</dl><p class="pie">Socios y productos: ${f.m.a || "s/f"}</p>`]);
-  const rent = fila("Ganancias de la minería", con(a, "minr", pc, " del PIB")) + fila("Ganancias del petróleo", con(a, "petr", pc, " del PIB")) + fila("Ganancias forestales", con(a, "bosq", pc, " del PIB"));
+  const rent = fila("Ganancias de la minería metálica", con(a, "minr", pc, " del PIB"), "Con fosfatos; sin diamantes, litio ni carbón") + fila("Ganancias del petróleo", con(a, "petr", pc, " del PIB")) + fila("Ganancias forestales", con(a, "bosq", pc, " del PIB"));
   if (f.r || rent) paneles.push(["Recursos naturales", `${f.r ? chips(f.r) : ""}${rent ? `<dl class="dl">${rent}</dl><p class="pie">«Ganancias» es lo que queda al restar el costo de extraer el recurso a su valor de venta.</p>` : ""}`]);
   const pr = dato(a, "prod"), S = [["Agricultura", "agr", "#6fbf47"], ["Industria y minería", "ind", "#2262b8"], ["Servicios", "ser", "#46a6e6"]].map(([x, k, c]) => [x, (ult(a, k) || [])[0], c]).filter(x => x[1] != null);
   if (pr || S.length) paneles.push(["Productividad y sectores", `${pr && pr.length > 2 ? `<p class="gt">Producción anual por persona ocupada</p>${linea(pr, x => "$" + num(x))}` : ""}${S.length ? `<p class="gt">De qué vive su economía, % del PIB</p>${S.map(([x, v, c]) => `<div class="fila"><span>${x}</span><span class="bar"><i style="width:${(v * .68).toFixed(1)}%;background:${c}"></i><em>${num(v, 1)} %</em></span></div>`).join("")}` : ""}`]);
@@ -140,7 +140,7 @@ async function regiones(a) {
   const cortes = conP.length > 4 ? [.2, .4, .6, .8].map(q => conP[conP.length - 1 - Math.floor(conP.length * q)].p) : [];
   const col = x => !x.p || !cortes.length ? "light-dark(#b9d9a6,#3d6b2c)" : RAMPA[clase(x.p, cortes)];
   let s = R.indexOf(conP[0] || R[0]);
-  caja.innerHTML = `<h4>Las ${R.length} divisiones de ${esc(nombre(a))}</h4><p class="ayuda">Toca una en el mapa o búscala en la lista.${conP.length ? " Más oscuro, más población." : ""}</p>
+  caja.innerHTML = `<h4>Las ${R.length} divisiones de ${esc(nombre(a))}</h4><p class="ayuda">Toca una en el mapa o búscala en la lista.${conP.length ? " Más oscuro, más población. El año de cada dato puede variar entre regiones." : ""}</p>
     <div class="rgrid"><div><svg id="mapaReg" viewBox="0 0 ${g.w} ${g.h}" role="img" aria-label="Mapa de las divisiones de ${esc(nombre(a))}">${R.map((x, i) => x.d ? `<path d="${x.d}" data-r="${i}" style="fill:${col(x)}"><title>${esc(x.n)}</title></path>` : "").join("")}</svg></div>
     <div><label class="sel" for="selReg">Buscar una región</label><select id="selReg">${R.map((x, i) => `<option value="${i}">${esc(x.n)}</option>`).join("")}</select><div id="fichaReg"></div>
     ${conP.length > 1 ? `<p class="gt">Ordenadas por población</p><div class="rlist">${conP.slice(0, 60).map(x => `<div class="fila btn-fila" role="button" tabindex="0" data-r="${R.indexOf(x)}"><span>${esc(x.n)}</span><span class="bar"><i style="width:${(58 * x.p / conP[0].p).toFixed(1)}%;background:${col(x)}"></i><em>${num(x.p)}</em></span></div>`).join("")}</div>` : ""}</div></div>`;
@@ -162,7 +162,8 @@ async function iniciar() {
   if (cargado) return; cargado = true;
   pintar(); $("#fichaMu").innerHTML = `<p class="ayuda">Cargando los datos del mundo…</p>`;
   const [d, f, t] = await Promise.all([traer("mundo/datos.json"), traer("mundo/fichas.json"), traer("mundo/tendencias.json")]);
-  D = (d && d.paises) || {}; F = f || {}; T = t || {};
+  // XC, XS y XJ son grupos de países en el Banco Mundial, no los territorios de este mapa
+  D = (d && d.paises) || {}; ["XC", "XS", "XJ"].forEach(a => delete D[a]); F = f || {}; T = t || {};
   if (d) $("#actMu").textContent = "Datos del Banco Mundial y Wikidata revisados el " + new Date(d.actualizado).toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" }) + ".";
   elegir(sel);
 }
