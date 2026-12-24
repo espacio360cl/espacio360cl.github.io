@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:09:12.344Z",
+ "actualizado": "2026-12-24T12:22:25.109Z",
  "indicadores": [
   {
    "grupo": "Monedas y reajustes",
@@ -41,11 +41,10 @@
    "nombre": "Euro",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 1081.49,
-   "valor_texto": "1.081,49",
-   "ultimo_periodo": "23 de diciembre de 2026",
+   "ultimo_valor": 1085.55,
+   "valor_texto": "1.085,55",
+   "ultimo_periodo": "24 de diciembre de 2026",
    "forma": [
-    1099.6,
     1107.59,
     1116.54,
     1107.84,
@@ -68,7 +67,8 @@
     1084.96,
     1083.48,
     1075.64,
-    1081.49
+    1081.49,
+    1085.55
    ]
   },
   {

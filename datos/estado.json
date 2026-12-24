@@ -1,12 +1,6 @@
 {
- "revisado": "2026-12-23T22:09:09.223Z",
+ "revisado": "2026-12-24T12:22:00.083Z",
  "fuentes": [
-  {
-   "medio": "BBC News Mundo",
-   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "ok": true,
-   "titulares": 34
-  },
   {
    "medio": "France 24",
    "url": "https://www.france24.com/es/rss",
@@ -14,10 +8,16 @@
    "titulares": 24
   },
   {
+   "medio": "BBC News Mundo",
+   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+   "ok": true,
+   "titulares": 34
+  },
+  {
    "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
    "ok": true,
-   "titulares": 23
+   "titulares": 22
   },
   {
    "medio": "El País",
@@ -27,9 +27,21 @@
   },
   {
    "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+   "ok": true,
+   "titulares": 41
+  },
+  {
+   "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
    "ok": true,
    "titulares": 22
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "ok": true,
+   "titulares": 113
   },
   {
    "medio": "Sonar FM",
@@ -44,22 +56,10 @@
    "titulares": 10
   },
   {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
-   "ok": true,
-   "titulares": 40
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
-   "ok": true,
-   "titulares": 123
-  },
-  {
    "medio": "DW Español",
    "url": "https://rss.dw.com/xml/rss-sp-all",
    "ok": true,
-   "titulares": 23
+   "titulares": 19
   }
  ]
 }
