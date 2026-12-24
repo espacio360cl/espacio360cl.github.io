@@ -1,16 +1,15 @@
 {
- "actualizado": "2026-12-24T12:22:25.109Z",
+ "actualizado": "2026-12-24T23:04:34.484Z",
  "indicadores": [
   {
    "grupo": "Monedas y reajustes",
    "nombre": "Dólar observado",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 1010.87,
-   "valor_texto": "1.010,87",
-   "ultimo_periodo": "23 de diciembre de 2026",
+   "ultimo_valor": 1017.05,
+   "valor_texto": "1.017,05",
+   "ultimo_periodo": "24 de diciembre de 2026",
    "forma": [
-    1002.07,
     1008.79,
     1017.17,
     1017.66,
@@ -33,7 +32,8 @@
     1012.7,
     1013.92,
     1005.62,
-    1010.87
+    1010.87,
+    1017.05
    ]
   },
   {
@@ -76,11 +76,10 @@
    "nombre": "UF",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 41614.21,
-   "valor_texto": "41.614,21",
-   "ultimo_periodo": "23 de diciembre de 2026",
+   "ultimo_valor": 41622.24,
+   "valor_texto": "41.622,24",
+   "ultimo_periodo": "24 de diciembre de 2026",
    "forma": [
-    41439.89,
     41446.78,
     41453.67,
     41460.56,
@@ -103,7 +102,8 @@
     41590.13,
     41598.15,
     41606.18,
-    41614.21
+    41614.21,
+    41622.24
    ]
   },
   {
@@ -146,11 +146,10 @@
    "nombre": "Cobre",
    "unidad": "dólares por libra",
    "fuente": "Cochilco",
-   "ultimo_valor": 5.42,
-   "valor_texto": "5,42",
-   "ultimo_periodo": "23 de diciembre de 2026",
+   "ultimo_valor": 5.39,
+   "valor_texto": "5,39",
+   "ultimo_periodo": "24 de diciembre de 2026",
    "forma": [
-    6,
     5.65,
     5.68,
     5.51,
@@ -173,7 +172,8 @@
     5.25,
     5.42,
     5.4,
-    5.42
+    5.42,
+    5.39
    ]
   },
   {

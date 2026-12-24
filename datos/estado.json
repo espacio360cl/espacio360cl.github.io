@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-24T12:22:00.083Z",
+ "revisado": "2026-12-24T23:04:33.197Z",
  "fuentes": [
   {
    "medio": "France 24",
@@ -15,9 +15,9 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
    "ok": true,
-   "titulares": 22
+   "titulares": 41
   },
   {
    "medio": "El País",
@@ -26,10 +26,10 @@
    "titulares": 27
   },
   {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
    "ok": true,
-   "titulares": 41
+   "titulares": 20
   },
   {
    "medio": "El País",
@@ -41,7 +41,7 @@
    "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
    "ok": true,
-   "titulares": 113
+   "titulares": 118
   },
   {
    "medio": "Sonar FM",
@@ -50,16 +50,16 @@
    "titulares": 15
   },
   {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+   "ok": true,
+   "titulares": 23
+  },
+  {
    "medio": "RT en Español",
    "url": "https://actualidad-rt.com/feeds/all.rss",
    "ok": true,
    "titulares": 10
-  },
-  {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
-   "ok": true,
-   "titulares": 19
   }
  ]
 }
