@@ -28,6 +28,10 @@ window.SITIO = {
     libros: [],         // con tu enlace de afiliado: { titulo: "", autor: "", url: "" }
   },
 
+  // CONTADOR DE VISITAS (GoatCounter, gratis). Pega aquí solo el código que eliges
+  // al crear la cuenta en goatcounter.com, ej.: "espacio360". Vacío = no se cuenta nada.
+  contador: "",
+
   // PUBLICIDAD. Mientras esté vacío, no se ve ningún aviso.
   publicidad: {
     adsense: "",  // código de Google AdSense, ej.: "ca-pub-1234567890123456"
