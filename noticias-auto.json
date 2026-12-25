@@ -1,6 +1,34 @@
 {
- "actualizado": "2026-12-25T12:16:03.384Z",
+ "actualizado": "2026-12-25T12:49:50.817Z",
  "noticias": [
+  {
+   "titulo": "Japón se prepara para una guerra prolongada, pero ¿contra quién?",
+   "url": "https://actualidad-rt.com/actualidad/644295-japon-prepara-guerra-prolongada-contra-quien",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T12:44:50.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Cocinar una ensalada en el espacio: cosmonautas rusos preparan plato típico de Año Nuevo en gravedad cero",
+   "url": "https://actualidad-rt.com/viral/644587-video-cosmonautas-rusos-preparar-plato-a%C3%B1o-nuevo-eei",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T12:42:42.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Protestas antigubernamentales y caos callejero sacuden Israel durante las fiestas navideñas (VIDEOS)",
+   "url": "https://actualidad-rt.com/actualidad/644560-video-protestas-antigubernamentales-caos-callejero-sacuden-israel-fiestas-navidenas",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T12:38:33.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
+   "url": "https://www.bbc.com/mundo/articles/c39wzq97grnjo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-25T12:31:34.000Z",
+   "tema": "Ciencia"
+  },
   {
    "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
    "url": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo",
@@ -23,20 +51,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Irak anuncia el despliegue del Ejército en todo el país: ¿qué pasa?",
-   "url": "https://actualidad-rt.com/actualidad/644566-irak-anuncia-despliegue-ejercito-pais",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T11:15:38.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Irán declara a la Armada australiana organización terrorista en una medida recíproca",
-   "url": "https://actualidad-rt.com/actualidad/644579-iran-declara-armada-australiana-organizacion",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T11:11:41.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
    "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
    "medio": "El País",
@@ -55,13 +69,6 @@
    "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
    "medio": "El País",
    "fecha": "2026-12-25T10:54:44.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Escándalo en Israel: policías posan para un selfi junto a una anciana palestina inconsciente",
-   "url": "https://actualidad-rt.com/actualidad/644569-israel-policias-selfie-anciana-palestina-inconsciente",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T10:48:35.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -410,13 +417,6 @@
    "fecha": "2026-12-23T12:14:42.000Z",
    "tema": "Medio ambiente",
    "video": true
-  },
-  {
-   "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
-   "url": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-23T12:07:31.000Z",
-   "tema": "Chile"
   },
   {
    "titulo": "El expresidente alemán Joachim Gauck cuestiona el liderazgo de Merz",
