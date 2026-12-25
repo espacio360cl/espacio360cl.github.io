@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-25T04:44:51.727Z",
+ "revisado": "2026-12-25T12:16:03.388Z",
  "fuentes": [
   {
    "medio": "France 24",
@@ -8,34 +8,22 @@
    "titulares": 24
   },
   {
-   "medio": "Sonar FM",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
-   "ok": false,
-   "error": "HTTP 503"
-  },
-  {
    "medio": "DW Español",
    "url": "https://rss.dw.com/xml/rss-sp-all",
    "ok": true,
    "titulares": 13
   },
   {
-   "medio": "BBC News Mundo",
-   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+   "medio": "Sonar FM",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
    "ok": true,
-   "titulares": 34
+   "titulares": 15
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
    "ok": true,
    "titulares": 22
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
-   "ok": true,
-   "titulares": 27
   },
   {
    "medio": "El País",
@@ -45,15 +33,27 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
    "ok": true,
-   "titulares": 23
+   "titulares": 27
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+   "ok": true,
+   "titulares": 22
   },
   {
    "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
    "ok": true,
-   "titulares": 103
+   "titulares": 107
+  },
+  {
+   "medio": "BBC News Mundo",
+   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+   "ok": true,
+   "titulares": 34
   },
   {
    "medio": "RT en Español",

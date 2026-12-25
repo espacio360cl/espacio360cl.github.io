@@ -1,103 +1,166 @@
 {
- "actualizado": "2026-12-25T04:44:51.727Z",
+ "actualizado": "2026-12-25T12:16:03.384Z",
  "noticias": [
   {
-   "titulo": "EE UU quiere saber quién se sienta a su mesa y a ti te urge prepararte",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-25/ee-uu-quiere-saber-quien-se-sienta-a-su-mesa-y-a-ti-te-urge-prepararte.html",
+   "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
+   "url": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-25T12:03:36.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+   "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
    "medio": "El País",
-   "fecha": "2026-12-25T04:40:00.000Z",
+   "fecha": "2026-12-25T11:52:04.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El Pentágono autoriza incrementar los vuelos militares para deportar migrantes en 2027",
+   "url": "https://actualidad-rt.com/actualidad/644585-pentagono-autoriza-incrementar-vuelos-deportar-migrantes",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T11:46:43.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Irak anuncia el despliegue del Ejército en todo el país: ¿qué pasa?",
+   "url": "https://actualidad-rt.com/actualidad/644566-irak-anuncia-despliegue-ejercito-pais",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T11:15:38.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Irán declara a la Armada australiana organización terrorista en una medida recíproca",
+   "url": "https://actualidad-rt.com/actualidad/644579-iran-declara-armada-australiana-organizacion",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T11:11:41.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+   "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T11:05:43.000Z",
    "tema": "Economía"
   },
   {
-   "titulo": "Carl Icahn, las horas bajas de un tiburón entre tiburones",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-25/carl-icahn-las-horas-bajas-de-un-tiburon-entre-tiburones.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T04:40:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
-   "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T04:30:01.000Z",
-   "tema": "Tecnología"
+   "titulo": "Japón: Gobierno aprueba presupuesto récord para el año fiscal 2027",
+   "url": "https://www.dw.com/es/jap%C3%B3n-gobierno-aprueba-presupuesto-r%C3%A9cord-para-el-a%C3%B1o-fiscal-2027/a-80295452",
+   "medio": "DW Español",
+   "fecha": "2026-12-25T11:05:00.000Z",
+   "tema": "Política"
   },
   {
    "titulo": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
    "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
    "medio": "El País",
-   "fecha": "2026-12-25T04:30:01.000Z",
+   "fecha": "2026-12-25T10:54:44.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Maia Sandu, presidenta de Moldavia: “Rusia continuará siendo una fuente de inestabilidad durante muchos años”",
-   "url": "https://elpais.com/internacional/2026-12-25/maia-sandu-presidenta-de-moldavia-rusia-continuara-siendo-una-fuente-de-inestabilidad-durante-muchos-anos.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T04:30:01.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
-   "url": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T04:30:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
-   "url": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T04:15:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Detienen a un exatleta olímpico como parte de una presunta trama narco en Argentina",
-   "url": "https://actualidad-rt.com/actualidad/644498-detener-exatleta-olimpico-parte-presunta-trama",
+   "titulo": "Escándalo en Israel: policías posan para un selfi junto a una anciana palestina inconsciente",
+   "url": "https://actualidad-rt.com/actualidad/644569-israel-policias-selfie-anciana-palestina-inconsciente",
    "medio": "RT en Español",
-   "fecha": "2026-12-25T03:53:46.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Crece la preocupación por los miles de agentes de IA de Anthropic que los humanos ya no pueden supervisar",
-   "url": "https://actualidad-rt.com/actualidad/644514-crece-preocupacion-miles-agentes-ia-anthropic",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T03:45:03.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "Irán, dispuesto a negociar con Europa para resolver sus diferencias",
-   "url": "https://actualidad-rt.com/actualidad/644528-iran-dispuesto-negociar-europa-resolver-diferencias",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T03:31:02.000Z",
+   "fecha": "2026-12-25T10:48:35.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Trump anuncia que los cazas de última generación F-47 \"llegarán pronto\"",
-   "url": "https://actualidad-rt.com/actualidad/644515-trump-anuncia-cazas-ultima-generacion",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T03:29:56.000Z",
+   "titulo": "Rusia reabre el puente de Crimea bajo un “esquema temporal”",
+   "url": "https://www.dw.com/es/rusia-reabre-el-puente-de-crimea-bajo-un-esquema-temporal/a-80295015",
+   "medio": "DW Español",
+   "fecha": "2026-12-25T10:25:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
+   "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T10:17:37.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+   "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:32:20.000Z",
    "tema": "Internacional"
   },
   {
-   "titulo": "Trump asegura que EE.UU. está en camino de una \"tremenda victoria\" sobre Irán",
-   "url": "https://actualidad-rt.com/actualidad/644524-trump-asegura-eeuu-camino-tremenda-victoria-iran",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T03:29:12.000Z",
+   "titulo": "Javier Milei busca suavizar su discurso tras su año más complicado y con la mirada puesta en la campaña de 2027",
+   "url": "https://elpais.com/argentina/2026-12-25/javier-milei-busca-suavizar-su-discurso-tras-su-ano-mas-complicado-y-con-la-mirada-puesta-en-la-campana-de-2027.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
    "tema": "Internacional"
   },
   {
-   "titulo": "\"Parece que el mundo se va a acabar\": una gigantesca nube ahuyenta a bañistas en Brasil",
-   "url": "https://actualidad-rt.com/viral/644512-parece-mundo-va-acabar-gigantesca",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T03:28:04.000Z",
+   "titulo": "Gildo Insfrán, el caudillo que lleva tres décadas gobernando un rincón de Argentina",
+   "url": "https://elpais.com/argentina/2026-12-25/gildo-insfran-el-caudillo-que-lleva-tres-decadas-gobernando-un-rincon-de-argentina.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
    "tema": "Internacional"
   },
   {
-   "titulo": "Trump: \"Ahora controlamos un lugar llamado Groenlandia\"",
-   "url": "https://actualidad-rt.com/actualidad/644520-trump-ahora-controlamos-lugar-llamado-groenlandia",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T03:23:06.000Z",
+   "titulo": "“¿Santa me puede devolver a mi papá?”: la desolación de las familias que pasan esta Navidad separadas por el ICE",
+   "url": "https://elpais.com/us/migracion/2026-12-25/santa-me-puede-devolver-a-mi-papa-la-desolacion-de-las-familias-que-pasan-esta-navidad-separadas-por-el-ice.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
    "tema": "Internacional"
+  },
+  {
+   "titulo": "El río Mapocho, un mes bajo contaminación tóxica: la crisis ambiental que golpea a Santiago",
+   "url": "https://elpais.com/chile/2026-12-25/el-rio-mapocho-un-mes-bajo-contaminacion-toxica-la-crisis-ambiental-que-golpea-a-santiago.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
+   "tema": "Medio ambiente"
+  },
+  {
+   "titulo": "Las Navidades en la cárcel de dos alcaldesas del Estado de México acusadas de corrupción",
+   "url": "https://elpais.com/mexico/2026-12-25/las-navidades-en-la-carcel-de-dos-alcaldesas-del-estado-de-mexico-acusadas-de-corrupcion.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Una jueza ordena al Gobierno de Trump dejar de esconder la ubicación de algunos migrantes detenidos",
+   "url": "https://elpais.com/us/migracion/2026-12-25/una-jueza-ordena-al-gobierno-de-trump-dejar-de-esconder-la-ubicacion-de-algunos-migrantes-detenidos.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Inflación, embalses bajos y riesgo de dengue: se agudizan los efectos de ‘El Niño’ en Colombia",
+   "url": "https://elpais.com/america-colombia/2026-12-25/inflacion-embalses-bajos-y-riesgo-de-dengue-se-agudizan-los-efectos-de-el-nino-en-colombia.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Una escuela vacía en el corazón de Vaca Muerta por altas emisiones de metano",
+   "url": "https://elpais.com/america-futura/2026-12-25/una-escuela-vacia-en-el-corazon-de-vaca-muerta-por-altas-emisiones-de-metano.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
+   "tema": "Medio ambiente"
+  },
+  {
+   "titulo": "Senderismo, playas poco concurridas y cenotes: los destinos en tendencia de México",
+   "url": "https://elpais.com/mexico/2026-12-25/senderismo-playas-poco-concurridas-y-cenotes-los-destinos-en-tendencia-de-mexico.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "China llama a Estados Unidos a dejar de amenazar a Cuba",
+   "url": "https://www.dw.com/es/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/a-80294491",
+   "medio": "DW Español",
+   "fecha": "2026-12-25T08:56:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+   "url": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-25T04:58:43.000Z",
+   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Trump descarta vetar proyecto que restringe las exportaciones de chips",
@@ -170,13 +233,6 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "México detiene a un sacerdote extraditado por España y acusado de abusar de un menor",
-   "url": "https://elpais.com/mexico/2026-12-24/mexico-detiene-a-un-sacerdote-extraditado-por-espana-y-acusado-de-abusar-de-un-menor.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T21:45:42.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
    "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o",
    "medio": "BBC News Mundo",
@@ -219,39 +275,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
-   "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T20:10:19.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
    "titulo": "Belén celebra la navidad marcada por los recientes ataques de colonos israelíes",
    "url": "https://www.france24.com/es/video/20261224-bel%C3%A9n-celebra-la-navidad-marcada-por-los-recientes-ataques-de-colonos-israel%C3%ADes",
    "medio": "France 24",
    "fecha": "2026-12-24T20:00:04.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Trump asegura que firmará la ley que restringe el comercio de chips para inteligencia artificial con China",
-   "url": "https://elpais.com/us/2026-12-24/trump-asegura-que-firmara-la-ley-que-restringe-el-comercio-de-chips-para-inteligencia-artificial-con-china.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T19:20:27.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
-   "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T19:00:00.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "El Gobierno de Trump se apoya en la ONU para la repatriación de inmigrantes desde terceros países",
-   "url": "https://elpais.com/us/migracion/2026-12-24/el-gobierno-de-trump-se-apoya-en-la-onu-para-la-repatriacion-de-inmigrantes-desde-terceros-paises-segun-reporte.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T18:46:22.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Trump rebaja las expectativas sobre una intervención en Cuba",
@@ -289,31 +317,10 @@
    "tema": "Ciencia"
   },
   {
-   "titulo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-   "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T15:02:58.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán",
-   "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T14:50:42.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Steinmeier: democracia alemana, \"más fuerte de lo que algunos piensan\"",
    "url": "https://www.dw.com/es/steinmeier-democracia-alemana-m%C3%A1s-fuerte-de-lo-que-algunos-piensan/a-80292818",
    "medio": "DW Español",
    "fecha": "2026-12-24T14:38:00.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "El rey de Bélgica considera \"fracaso colectivo\" la caída del Gobierno",
-   "url": "https://www.dw.com/es/el-rey-de-b%C3%A9lgica-considera-fracaso-colectivo-la-ca%C3%ADda-del-gobierno/a-80292786",
-   "medio": "DW Español",
-   "fecha": "2026-12-24T14:18:00.000Z",
    "tema": "Política"
   },
   {
@@ -322,13 +329,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-24T13:06:52.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Ucrania y Rusia se acusan mutuamente de violar la tregua",
-   "url": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340",
-   "medio": "DW Español",
-   "fecha": "2026-12-24T12:48:00.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
@@ -344,13 +344,6 @@
    "fecha": "2026-12-24T11:45:20.000Z",
    "tema": "Medio ambiente",
    "video": true
-  },
-  {
-   "titulo": "Zelenski propone extender hasta el 7 de enero la tregua de 48 horas",
-   "url": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065",
-   "medio": "DW Español",
-   "fecha": "2026-12-24T11:45:00.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
@@ -389,13 +382,6 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias",
-   "url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-23T16:00:43.000Z",
-   "tema": "Economía"
-  },
-  {
    "titulo": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
    "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go",
    "medio": "BBC News Mundo",
@@ -408,6 +394,22 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-23T14:05:24.000Z",
    "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "\"El Gobierno está en una bancarrota ideológica\": Debate por el Mapocho | Sonar Informativo",
+   "url": "https://www.youtube.com/watch?v=rfqnEL3DHGo",
+   "medio": "Sonar FM",
+   "fecha": "2026-12-23T12:56:55.000Z",
+   "tema": "Política",
+   "video": true
+  },
+  {
+   "titulo": "Presidenta del Colmed por contaminación del Mapocho: \"Faltan datos\" | Sonar Informativo",
+   "url": "https://www.youtube.com/watch?v=M26dj0igCwg",
+   "medio": "Sonar FM",
+   "fecha": "2026-12-23T12:14:42.000Z",
+   "tema": "Medio ambiente",
+   "video": true
   },
   {
    "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
