@@ -1,33 +1,166 @@
 {
- "actualizado": "2026-12-24T23:04:33.196Z",
+ "actualizado": "2026-12-25T04:44:51.727Z",
  "noticias": [
   {
-   "titulo": "Un avión con 200 personas se sale de la pista en medio de intensas nevadas en EE.UU. (VIDEOS)",
-   "url": "https://actualidad-rt.com/actualidad/644488-avion-sale-pista-rodaje-aeropuerto",
-   "medio": "RT en Español",
-   "fecha": "2026-12-24T22:44:42.000Z",
+   "titulo": "EE UU quiere saber quién se sienta a su mesa y a ti te urge prepararte",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-25/ee-uu-quiere-saber-quien-se-sienta-a-su-mesa-y-a-ti-te-urge-prepararte.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T04:40:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Carl Icahn, las horas bajas de un tiburón entre tiburones",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-25/carl-icahn-las-horas-bajas-de-un-tiburon-entre-tiburones.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T04:40:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+   "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T04:30:01.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+   "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T04:30:01.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Maia Sandu, presidenta de Moldavia: “Rusia continuará siendo una fuente de inestabilidad durante muchos años”",
+   "url": "https://elpais.com/internacional/2026-12-25/maia-sandu-presidenta-de-moldavia-rusia-continuara-siendo-una-fuente-de-inestabilidad-durante-muchos-anos.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T04:30:01.000Z",
    "tema": "Internacional"
   },
   {
-   "titulo": "FOTO: Así quedó un dron estadounidense MQM-170 tras ser interceptado por Irán",
-   "url": "https://actualidad-rt.com/actualidad/644499-foto-asi-quedo-dron-estadounidense",
+   "titulo": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
+   "url": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T04:30:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
+   "url": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T04:15:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Detienen a un exatleta olímpico como parte de una presunta trama narco en Argentina",
+   "url": "https://actualidad-rt.com/actualidad/644498-detener-exatleta-olimpico-parte-presunta-trama",
    "medio": "RT en Español",
-   "fecha": "2026-12-24T22:43:04.000Z",
+   "fecha": "2026-12-25T03:53:46.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Crece la preocupación por los miles de agentes de IA de Anthropic que los humanos ya no pueden supervisar",
+   "url": "https://actualidad-rt.com/actualidad/644514-crece-preocupacion-miles-agentes-ia-anthropic",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T03:45:03.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Irán, dispuesto a negociar con Europa para resolver sus diferencias",
+   "url": "https://actualidad-rt.com/actualidad/644528-iran-dispuesto-negociar-europa-resolver-diferencias",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T03:31:02.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "El Apolo 8 habría tomado por error la única foto pública de una bomba nuclear vista desde el espacio",
-   "url": "https://actualidad-rt.com/actualidad/644472-apolo-8-tomar-error-foto-bomba-nuclear-espacio",
+   "titulo": "Trump anuncia que los cazas de última generación F-47 \"llegarán pronto\"",
+   "url": "https://actualidad-rt.com/actualidad/644515-trump-anuncia-cazas-ultima-generacion",
    "medio": "RT en Español",
-   "fecha": "2026-12-24T22:41:03.000Z",
-   "tema": "Ciencia"
+   "fecha": "2026-12-25T03:29:56.000Z",
+   "tema": "Internacional"
   },
   {
-   "titulo": "Trump: \"Nosotros lo controlamos todo en Irán\"",
-   "url": "https://actualidad-rt.com/actualidad/644500-trump-controlamos-todo-iran",
+   "titulo": "Trump asegura que EE.UU. está en camino de una \"tremenda victoria\" sobre Irán",
+   "url": "https://actualidad-rt.com/actualidad/644524-trump-asegura-eeuu-camino-tremenda-victoria-iran",
    "medio": "RT en Español",
-   "fecha": "2026-12-24T22:34:33.000Z",
+   "fecha": "2026-12-25T03:29:12.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "\"Parece que el mundo se va a acabar\": una gigantesca nube ahuyenta a bañistas en Brasil",
+   "url": "https://actualidad-rt.com/viral/644512-parece-mundo-va-acabar-gigantesca",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T03:28:04.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Trump: \"Ahora controlamos un lugar llamado Groenlandia\"",
+   "url": "https://actualidad-rt.com/actualidad/644520-trump-ahora-controlamos-lugar-llamado-groenlandia",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T03:23:06.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Trump descarta vetar proyecto que restringe las exportaciones de chips",
+   "url": "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708",
+   "medio": "DW Español",
+   "fecha": "2026-12-25T01:31:00.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte",
+   "url": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte",
+   "medio": "France 24",
+   "fecha": "2026-12-25T01:23:55.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Rusia y Ucrania mantienen en gran medida la tregua de Navidad, pese a denuncias cruzadas",
+   "url": "https://www.france24.com/es/video/20261225-rusia-y-ucrania-mantienen-en-gran-medida-la-tregua-de-navidad-pese-a-denuncias-cruzadas",
+   "medio": "France 24",
+   "fecha": "2026-12-25T01:23:05.000Z",
    "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "¿Quién cuidará de una población cada vez más longeva en México?",
+   "url": "https://www.france24.com/es/video/20261225-qui%C3%A9n-cuidar%C3%A1-de-una-poblaci%C3%B3n-cada-vez-m%C3%A1s-longeva-en-m%C3%A9xico",
+   "medio": "France 24",
+   "fecha": "2026-12-25T01:22:37.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Rusia y Ucrania se acusan de ataques, pero mantienen la tregua por la Navidad católica",
+   "url": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica",
+   "medio": "France 24",
+   "fecha": "2026-12-25T01:12:21.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Un año sin Maduro y sin elecciones en Venezuela: ¿irá a las urnas el país en 2027?",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-un-a%C3%B1o-sin-maduro-y-sin-elecciones-en-venezuela-ir%C3%A1-a-las-urnas-el-pa%C3%ADs-en-2027",
+   "medio": "France 24",
+   "fecha": "2026-12-25T01:00:20.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
+   "url": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navide%C3%B1a-se-mantiene-pese-a-incidentes/a-80293706",
+   "medio": "DW Español",
+   "fecha": "2026-12-25T00:35:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+   "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-24T23:59:07.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Ante la presión de Trump, el presidente de Cuba dice que permanecen \"activados\" para evitar una \"sorpresa\"",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-ante-la-presi%C3%B3n-de-trump-el-presidente-de-cuba-dice-que-permanecen-activados-para-evitar-una-sorpresa",
+   "medio": "France 24",
+   "fecha": "2026-12-24T23:38:03.000Z",
+   "tema": "Internacional"
   },
   {
    "titulo": "Asciende a 64 el número de muertos por una avalancha de lodo en Perú; 60 personas siguen desaparecidas",
@@ -35,34 +168,6 @@
    "medio": "France 24",
    "fecha": "2026-12-24T21:59:12.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Estadounidense arrolla un motociclista en Colombia, huye y recibe su merecido",
-   "url": "https://actualidad-rt.com/actualidad/644490-estadounidense-arrolla-motociclista-colombia-huye",
-   "medio": "RT en Español",
-   "fecha": "2026-12-24T21:57:47.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Díaz-Canel: \"Si alguien se equivoca con Cuba, va a entrar en un verdadero infierno\"",
-   "url": "https://actualidad-rt.com/actualidad/644491-diaz-canel-equivoca-cuba-entrar-infierno",
-   "medio": "RT en Español",
-   "fecha": "2026-12-24T21:56:23.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "España extradita a México a un sacerdote acusado de abuso sexual contra un niño de 9 años",
-   "url": "https://actualidad-rt.com/actualidad/644489-espana-extraditar-mexico-sacerdote-abuso-menor",
-   "medio": "RT en Español",
-   "fecha": "2026-12-24T21:55:32.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "¿Un segundo Sol?: la superluna más grande en casi 9 años deslumbró el cielo antes de Navidad (VIDEOS)",
-   "url": "https://actualidad-rt.com/viral/644492-segundo-sol-superluna-grande-cielo-antes-navidad",
-   "medio": "RT en Español",
-   "fecha": "2026-12-24T21:49:50.000Z",
-   "tema": "Ciencia"
   },
   {
    "titulo": "México detiene a un sacerdote extraditado por España y acusado de abusar de un menor",
@@ -84,20 +189,6 @@
    "medio": "France 24",
    "fecha": "2026-12-24T21:28:13.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Descubren monumental reliquia de 2.800 años de antigüedad en el lugar menos esperado",
-   "url": "https://actualidad-rt.com/actualidad/644451-descubren-monumental-reliquia-2800-anos",
-   "medio": "RT en Español",
-   "fecha": "2026-12-24T21:11:17.000Z",
-   "tema": "Ciencia"
-  },
-  {
-   "titulo": "Irán presume del derribo de un MQ-9 Reaper de EE.UU. en un operativo de 90 minutos",
-   "url": "https://actualidad-rt.com/actualidad/644486-iran-presume-derribo-mq9-eeuu",
-   "medio": "RT en Español",
-   "fecha": "2026-12-24T21:08:50.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027",
@@ -191,53 +282,11 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Trump rebaja las expectativas de una intervención militar en Cuba y destaca que la isla no tiene petróleo",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo",
-   "medio": "France 24",
-   "fecha": "2026-12-24T16:36:31.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Filipinas, territorio sin reglas para la gestación subrogada",
-   "url": "https://www.france24.com/es/programas/en-foco/20261224-filipinas-territorio-sin-reglas-para-la-gestaci%C3%B3n-subrogada",
-   "medio": "France 24",
-   "fecha": "2026-12-24T16:29:33.000Z",
-   "tema": "Tecnología"
-  },
-  {
    "titulo": "Mukbang: ¿por qué nos gusta ver comer a desconocidos?",
    "url": "https://www.dw.com/es/mukbang-%C2%BFpor-qu%C3%A9-nos-gusta-ver-comer-a-desconocidos/a-80282392",
    "medio": "DW Español",
    "fecha": "2026-12-24T16:10:00.000Z",
    "tema": "Ciencia"
-  },
-  {
-   "titulo": "Así es la situación en La Guaira seis meses después del doblete sísmico en Venezuela",
-   "url": "https://www.france24.com/es/video/20261224-as%C3%AD-es-la-situaci%C3%B3n-en-la-guaira-seis-meses-despu%C3%A9s-del-doblete-s%C3%ADsmico-en-venezuela",
-   "medio": "France 24",
-   "fecha": "2026-12-24T16:08:58.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Empieza tregua Rusia-Ucrania con pocas expectativas de que se cumpla",
-   "url": "https://www.france24.com/es/video/20261224-empieza-tregua-rusia-ucrania-con-pocas-expectativas-de-que-se-cumpla",
-   "medio": "France 24",
-   "fecha": "2026-12-24T16:05:48.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "América Latina gira a la derecha, pero no suelta a China",
-   "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261224-am%C3%A9rica-latina-gira-a-la-derecha-pero-no-suelta-a-china",
-   "medio": "France 24",
-   "fecha": "2026-12-24T16:03:20.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Belén celebra una Navidad marcada por ataques israelíes en Gaza y colonos en Cisjordania",
-   "url": "https://www.france24.com/es/video/20261224-bel%C3%A9n-celebra-una-navidad-marcada-por-ataques-israel%C3%ADes-en-gaza-y-colonos-en-cisjordania",
-   "medio": "France 24",
-   "fecha": "2026-12-24T15:36:00.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
@@ -261,39 +310,11 @@
    "tema": "Política"
   },
   {
-   "titulo": "La Navidad alrededor del mundo, en imágenes",
-   "url": "https://elpais.com/internacional/2026-12-24/la-navidad-alrededor-del-mundo-en-imagenes.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T14:26:38.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Rescatados con vida 26 mineros que quedaron atrapados bajo tierra por una riada en Bolivia",
-   "url": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T14:20:09.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "El rey de Bélgica considera \"fracaso colectivo\" la caída del Gobierno",
    "url": "https://www.dw.com/es/el-rey-de-b%C3%A9lgica-considera-fracaso-colectivo-la-ca%C3%ADda-del-gobierno/a-80292786",
    "medio": "DW Español",
    "fecha": "2026-12-24T14:18:00.000Z",
    "tema": "Política"
-  },
-  {
-   "titulo": "El mayor desastre ambiental de Chile en el río que atraviesa Santiago desata la alarma por el consumo de agua y hortalizas",
-   "url": "https://elpais.com/chile/2026-12-24/el-mayor-desastre-ambiental-de-chile-en-el-rio-que-atraviesa-santiago-desata-la-alarma-por-el-consumo-de-agua-y-hortalizas.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T13:57:49.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "La tregua avanza en Ucrania pese a las violaciones denunciadas por Kiev y Moscú",
-   "url": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T13:46:59.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
@@ -303,25 +324,11 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
-   "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T13:06:22.000Z",
-   "tema": "Tecnología"
-  },
-  {
    "titulo": "Ucrania y Rusia se acusan mutuamente de violar la tregua",
    "url": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340",
    "medio": "DW Español",
    "fecha": "2026-12-24T12:48:00.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "La alemana AfD coloca en un alto cargo a un condenado por atropellar a un manifestante de izquierdas",
-   "url": "https://elpais.com/internacional/2026-12-24/la-alemana-afd-coloca-en-un-alto-cargo-a-un-condenado-por-atropellar-a-un-manifestante-de-izquierdas.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T12:44:51.000Z",
-   "tema": "Política"
   },
   {
    "titulo": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
@@ -344,34 +351,6 @@
    "medio": "DW Español",
    "fecha": "2026-12-24T11:45:00.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "La cifra oficial de muertos por las inundaciones de agosto en Nepal asciende a 4.568, tras declarar fallecidos a cientos de desaparecidos",
-   "url": "https://elpais.com/internacional/2026-12-24/la-cifra-oficial-de-muertos-por-las-inundaciones-de-agosto-en-nepal-supera-los-4500-tras-declarar-fallecidos-a-cientos-de-desaparecidos.html",
-   "medio": "El País",
-   "fecha": "2026-12-24T11:03:48.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El paramédico alemán que dejó todo para salvar niños en Ucrania",
-   "url": "https://www.dw.com/es/el-param%C3%A9dico-alem%C3%A1n-que-dej%C3%B3-todo-para-salvar-ni%C3%B1os-en-ucrania/a-80289920",
-   "medio": "DW Español",
-   "fecha": "2026-12-24T10:06:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Ataque suicida en funeral deja al menos 27 muertos en Pakistán",
-   "url": "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-27-muertos-en-pakist%C3%A1n/a-80291564",
-   "medio": "DW Español",
-   "fecha": "2026-12-24T09:15:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Estados Unidos revoca o deniega visas a 20 políticos en Guatemala",
-   "url": "https://www.dw.com/es/estados-unidos-revoca-o-deniega-visas-a-20-pol%C3%ADticos-en-guatemala/a-80290443",
-   "medio": "DW Español",
-   "fecha": "2026-12-24T05:17:00.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
@@ -422,6 +401,27 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-23T15:08:05.000Z",
    "tema": "Internacional"
+  },
+  {
+   "titulo": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
+   "url": "https://www.bbc.com/mundo/articles/c6n449nkvln7o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-23T14:05:24.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
+   "url": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-23T12:07:31.000Z",
+   "tema": "Chile"
+  },
+  {
+   "titulo": "El expresidente alemán Joachim Gauck cuestiona el liderazgo de Merz",
+   "url": "https://www.dw.com/es/el-expresidente-alem%C3%A1n-joachim-gauck-cuestiona-el-liderazgo-de-merz/a-80286629",
+   "medio": "DW Español",
+   "fecha": "2026-12-23T12:02:00.000Z",
+   "tema": "Política"
   }
  ]
 }

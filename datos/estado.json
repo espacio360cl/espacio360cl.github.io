@@ -1,11 +1,23 @@
 {
- "revisado": "2026-12-24T23:04:33.197Z",
+ "revisado": "2026-12-25T04:44:51.727Z",
  "fuentes": [
   {
    "medio": "France 24",
    "url": "https://www.france24.com/es/rss",
    "ok": true,
    "titulares": 24
+  },
+  {
+   "medio": "Sonar FM",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "ok": true,
+   "titulares": 13
   },
   {
    "medio": "BBC News Mundo",
@@ -15,9 +27,9 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
    "ok": true,
-   "titulares": 41
+   "titulares": 22
   },
   {
    "medio": "El País",
@@ -26,34 +38,22 @@
    "titulares": 27
   },
   {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
-   "ok": true,
-   "titulares": 20
-  },
-  {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
    "ok": true,
-   "titulares": 22
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
-   "ok": true,
-   "titulares": 118
-  },
-  {
-   "medio": "Sonar FM",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
-   "ok": true,
-   "titulares": 15
+   "titulares": 40
   },
   {
    "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
    "ok": true,
    "titulares": 23
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "ok": true,
+   "titulares": 103
   },
   {
    "medio": "RT en Español",
