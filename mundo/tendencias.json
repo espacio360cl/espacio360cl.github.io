@@ -153,5 +153,45 @@
    }
   ],
   "imagen": "lima"
+ },
+ "PL": {
+  "titulo": "Polonia: crece con fuerza, pero gasta más de lo que recauda",
+  "fecha": "2026-12-25",
+  "imagen": "centro-datos",
+  "resumen": "La Comisión Europea espera que Polonia crezca 3,5 % en 2026, gracias al consumo de las familias y a los fondos europeos. La otra cara es un déficit fiscal alto y una deuda que sube.",
+  "sectores": [
+   {
+    "d": "Las ventas al exterior de productos ligados a la inteligencia artificial sumaron 31.300 millones de euros en 2025, el 8,5 % de las exportaciones, según el banco BNP Paribas. El mismo informe pide leer la cifra con cautela, porque no todos esos productos se usan solo para eso.",
+    "t": "Tecnología"
+   },
+   {
+    "d": "El gasto militar se acerca al 5 % del PIB, según BNP Paribas, y una parte va a equipos importados. La aseguradora Coface destaca la inversión en infraestructura que se paga con fondos europeos.",
+    "t": "Defensa e infraestructura"
+   },
+   {
+    "d": "Las exportaciones de alimentos crecieron 8 % en los primeros once meses de 2025, según BNP Paribas. Fue más que el alza de los productos químicos, de 2 %.",
+    "t": "Alimentos"
+   }
+  ],
+  "ciencia": "En mayo de 2026 se presentó en Cracovia Gaia AI Factory, un centro de inteligencia artificial que tendrá más de mil procesadores. Cuesta unos 70 millones de euros, que pagan Polonia y la Unión Europea, según Cyfronet, la institución que lo dirige. Servirá a científicos, empresas nuevas, industria y Estado. Todavía hay camino por andar: solo 5,9 % de las empresas usaba inteligencia artificial en 2025, según BNP Paribas.",
+  "riesgos": "La Comisión Europea proyecta un déficit fiscal de 7,1 % del PIB en 2026 y en 2027. La deuda pasaría de 59,6 % del PIB en 2025 a 70,1 % en 2027, y el crecimiento bajaría a 2,7 %. Coface informa que las quiebras en la construcción polaca subieron 12,6 % en el primer semestre de 2026. También advierte que las importaciones desde China presionan a las fábricas de toda Europa Central y del Este.",
+  "fuentes": [
+   {
+    "t": "Comisión Europea, previsiones de otoño (17 nov 2026)",
+    "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/poland/economic-forecast-poland_en"
+   },
+   {
+    "t": "BNP Paribas, estudios económicos (6 mar 2026)",
+    "url": "https://economic-research.bnpparibas.com/en/Articles/poland-the-region-s-powerhouse--06-03-2026-44723"
+   },
+   {
+    "t": "CEO Magazine Poland, con datos de Coface (8 oct 2026)",
+    "url": "https://ceo.com.pl/en/poland-coface-sector-risks-growth-2026/"
+   },
+   {
+    "t": "Cyfronet, Gaia AI Factory (12 may 2026)",
+    "url": "https://www.cyfronet.pl/en/news/2026/inauguracja-gaia-ai-factory"
+   }
+  ]
  }
 }

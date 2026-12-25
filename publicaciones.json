@@ -1,5 +1,67 @@
 [
  {
+  "id": "contaminacion-rio-mapocho-que-se-sabe",
+  "imagen": "mapocho-providencia",
+  "cat": "Medio ambiente",
+  "fecha": "2026-12-25",
+  "titulo": "Contaminación del río Mapocho: qué se sabe, qué es falso y qué falta por aclarar",
+  "resumen": "Un mes después del primer derrame desde la mina Los Bronces, esto es lo confirmado sobre el agua potable, el riego y las sanciones.",
+  "cuerpo": [
+   "El río Mapocho, que cruza Santiago, recibió desde fines de noviembre descargas contaminadas que venían de la mina Los Bronces, de la empresa Anglo American. El Desconcierto relata que todo partió la madrugada del 25 de noviembre, cuando una falla eléctrica afectó las bombas de una planta. Un líquido ácido con metales pesados, según T13, llegó al estero San Francisco. Después hubo más episodios, el último conocido el 19 de diciembre. El medio Ciper, citado por El Desconcierto, contó al menos nueve descargas. The Clinic informó que el día 20 la empresa comunicó que las había detenido por completo.",
+   "La empresa apunta al clima. Según El Desconcierto, habla de un aumento extraordinario del agua por el deshielo, y de condiciones no vistas en 46 años de operación. T13 revisó esa idea y la calificó de imprecisa: el deshielo y El Niño influyeron, pero no fueron lo único. La Superintendencia del Medio Ambiente presentó tres cargos. El más grave es por entregar información incompleta y fuera de plazo; otro es por no cumplir medidas de prevención y por daño ambiental. Las multas podrían llegar a unos 13,8 millones de dólares, y un tribunal ambiental autorizó parar la mina por 10 días. Son cargos, no una condena: la empresa todavía puede presentar su defensa. La Fiscalía también investiga.",
+   "¿Es segura el agua de la llave en Santiago? La empresa sanitaria Aguas Andinas dice que sí, y que cumple la norma chilena. T13 calificó de falso que el agua de las casas esté contaminada, aunque se apoya en lo que declara la propia empresa. Seis de las ocho plantas de Aguas Andinas y su filial Aguas Cordillera ligadas al Mapocho se detuvieron por precaución, según El Desconcierto. T13 explica que Las Condes, Vitacura y Lo Barnechea reciben agua del río Maipo y de fuentes subterráneas. El gobernador Claudio Orrego descartó un racionamiento inminente, pero advirtió que los riesgos siguen.",
+   "Otra cosa es el agua del río. Una muestra tomada el 4 de diciembre en El Arrayán, en Lo Barnechea, tenía casi 94 veces el manganeso que permite la norma de riego. En Quinta Normal eran unas 72 veces. Son datos de un estudio encargado por el Gobierno de Santiago. El Desconcierto recoge la recomendación de tratar esa agua antes de regar. También aclara que esos resultados, por sí solos, no prueban que haya alimentos contaminados. T13 desmiente dos consejos que circulan: hervir el agua no elimina los metales, y lavar las verduras protege solo en parte.",
+   "Falta saber bastante. No están los resultados que explicarían la muerte de peces y aves, ni se sabe cuánto tiempo quedarán los metales en el fondo del río. Las notas consultadas tampoco traen una fecha para reabrir las plantas de agua. En clave de análisis, el caso deja una pregunta para otras regiones, como el Maule: qué controles hacen falta cuando un mismo río sirve para beber, regar y producir. Este texto usa información publicada hasta el 24 de diciembre. Las recomendaciones pueden cambiar, así que para decidir qué beber, regar o comer conviene revisar los avisos del Ministerio de Salud."
+  ],
+  "fuentes": [
+   {
+    "t": "T13, verificación de datos (24 dic 2026)",
+    "url": "https://www.t13.cl/noticia/nacional/derrame-rio-mapocho-verdad-no-emergencia-ambiental-afecta-santiago-23-12-2026"
+   },
+   {
+    "t": "The Clinic, cronología (21 dic 2026)",
+    "url": "https://www.theclinic.cl/2026/12/21/de-derrames-en-noviembre-a-la-primera-voceria-de-kast-la-cronologia-del-desastre-de-anglo-american-que-contamino-el-rio-mapocho/"
+   },
+   {
+    "t": "El Desconcierto (19 dic 2026)",
+    "url": "https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-todo-lo-que-necesitas-saber-lo-sucedido-los-bronces-anglo-american-n5465018"
+   }
+  ]
+ },
+ {
+  "id": "desempleo-maule-linares-curico-talca",
+  "imagen": "talca",
+  "cat": "Maule",
+  "fecha": "2026-12-25",
+  "titulo": "Desempleo en el Maule llega a 10,9 %: cómo están Linares, Curicó y Talca",
+  "resumen": "Es la región donde más subió la desocupación en un año. Linares tiene la tasa más alta y Talca el mayor aumento.",
+  "cuerpo": [
+   "El Maule es la región de Chile donde más subió el desempleo en un año. La tasa llegó a 10,9 % entre agosto y octubre de 2026, según las cifras del Instituto Nacional de Estadísticas (INE) que publicó Diario El Centro. Son 3,3 puntos más que un año antes. El promedio del país es 10,0 %. VLN Radio detalla que el Maule tiene ahora la tercera tasa más alta, después de Ñuble y O'Higgins.",
+   "En personas, la región suma 60.221 desocupados, 18.025 más que un año atrás, informa VLN Radio. Y hay 16.657 personas menos trabajando. La cantidad de gente que trabaja o busca trabajo casi no cambió: creció 0,2 %. Eso indica que el alza viene sobre todo de empleos que se perdieron, y no de más personas que salieron a buscar.",
+   "Las tres provincias que aparecen en los informes superan el 10 %. Linares tiene la tasa más alta: 12,1 %. Le siguen Curicó, con 10,9 %, y Talca, con 10,1 %. Talca es la que más subió en un año, con 4 puntos. Linares subió 3,6 y Curicó, 2,2. VLN Radio advierte que las cifras por provincia se deben leer con cautela, por su margen de error. Las notas consultadas no traen el dato de Cauquenes.",
+   "El golpe no es parejo. Las mujeres perdieron 12.532 empleos y los hombres 4.125, según Diario El Centro. El desempleo femenino llegó a 13,1 % y el masculino a 9,2 %, de acuerdo con VLN Radio. La misma radio informa que la ocupación de las personas de 15 a 34 años cayó 10,9 %. Por rubro, el trabajo bajó 13,7 % en agricultura y pesca, y 19,5 % en alojamiento y servicio de comidas, según Diario Talca.",
+   "Hasta aquí los datos. En clave de análisis, conviene ser prudente, porque las notas consultadas no explican las causas. Como se compara con los mismos meses del año anterior, la temporada baja del campo no basta para explicar el alza. La informalidad bajó un poco, a 31,4 %, pero eso no es necesariamente una buena noticia: ocurre dentro de una caída general del empleo. Hacia adelante hay que mirar si la cosecha de verano recupera puestos, en un año difícil para la cereza: el gremio Frutas de Chile bajó en 30 % su estimación de exportaciones, según Pauta."
+  ],
+  "fuentes": [
+   {
+    "t": "Diario El Centro (27 nov 2026)",
+    "url": "https://www.diarioelcentro.cl/2026/11/27/maule-registra-la-mayor-alza-del-desempleo-en-chile-cifra-llega-al-109-y-afecta-al-empleo-femenino-y-agricola/"
+   },
+   {
+    "t": "VLN Radio (27 nov 2026)",
+    "url": "https://www.vlnradio.cl/noticias/economia/2026/11/27/desempleo-en-el-maule-sube-a-109-y-registra-el-mayor-aumento-anual-del-pais/"
+   },
+   {
+    "t": "Diario Talca (27 nov 2026)",
+    "url": "https://diariotalca.cl/alarma-por-aumento-de-la-tasa-de-desocupacion-en-el-maule-que-llego-al-109/"
+   },
+   {
+    "t": "Pauta, estimación de cerezas (2 dic 2026)",
+    "url": "https://www.pauta.cl/actualidad/2026/12/02/exportaciones-de-cerezas-reducen-en-un-30-la-estimacion-de-envios-para-la-temporada-2026-2027.html"
+   }
+  ]
+ },
+ {
   "id": "el-nino-maule-verano-cerezas",
   "cat": "Maule",
   "fecha": "2026-12-24",
