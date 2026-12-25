@@ -113,5 +113,45 @@
    }
   ],
   "imagen": "dakar"
+ },
+ "PE": {
+  "titulo": "Perú: exportaciones récord, con El Niño en contra",
+  "fecha": "2026-12-24",
+  "resumen": "Perú vende al exterior más que nunca gracias al cobre y al oro. Al mismo tiempo, un El Niño muy fuerte golpea la pesca y el campo, y frena un poco su crecimiento.",
+  "sectores": [
+   {
+    "d": "Las ventas de cobre llegaron a 31.455 millones de dólares entre enero y octubre de 2026, un 33,4 % más, según datos oficiales peruanos que publicó Pueblo en Línea, medio estatal chino. La agencia Andina, del Estado peruano, cuenta 66 proyectos mineros en cartera por 64.075 millones.",
+    "t": "Minería"
+   },
+   {
+    "d": "El puerto de Chancay, al norte de Lima, ganó peso muy rápido. Las exportaciones que salieron por ahí sumaron 488 millones de dólares entre enero y julio, poco más del doble que un año antes, según IPAE, una asociación empresarial.",
+    "t": "Puertos"
+   },
+   {
+    "d": "Superó los 15.000 millones de dólares en 2025, un récord, y creció 6,9 % en los primeros cuatro meses de 2026, según Andina. El Niño complica la segunda parte del año.",
+    "t": "Agroexportación"
+   }
+  ],
+  "ciencia": "Andina señala que la minería abre espacio a proveedores de tecnología y servicios especializados, y ubica a las empresas de tecnología financiera entre las áreas con más oportunidades.",
+  "riesgos": "El Banco Central peruano bajó de 3,2 % a 3 % el crecimiento esperado para 2026 y calcula una inflación de 6,8 %, según Infobae. Los mayores daños de El Niño estarían en la agricultura, la pesca y la industria que procesa esas materias primas. También pesa la dependencia del precio de los metales.",
+  "fuentes": [
+   {
+    "t": "Infobae, proyecciones del Banco Central de Perú (18 dic 2026)",
+    "url": "https://www.infobae.com/peru/2026/12/18/no-tenemos-precedentes-en-200-anos-bcrp-ubica-en-68-la-inflacion-de-peru-para-2026-por-el-nino/"
+   },
+   {
+    "t": "Pueblo en Línea / Xinhua (7 dic 2026)",
+    "url": "http://spanish.peopledaily.com.cn/n3/2026/1207/c31617-20526606.html"
+   },
+   {
+    "t": "Agencia Andina (nov 2026)",
+    "url": "https://andina.pe/agencia/noticia-mineria-agroexportacion-puertos-y-fintech-abren-oportunidades-negocio-peru-1087766.aspx"
+   },
+   {
+    "t": "IPAE Acción Empresarial (sept 2026)",
+    "url": "https://www.ipae.pe/peru-tiene-potencial-para-crecer-pero-que-condiciones-necesita-para-convertirlo-en-crecimiento-sostenido-cade-ejecutivos-2026-pondra-la-economia-en-perspectiva/"
+   }
+  ],
+  "imagen": "lima"
  }
 }

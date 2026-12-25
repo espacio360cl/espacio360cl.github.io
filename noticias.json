@@ -1,5 +1,70 @@
 [
  {
+  "titulo": "Ciberataque compromete un sistema del Ministerio del Interior de Francia",
+  "url": "https://actualidad-rt.com/actualidad/644414-ciberataque-compromete-sistema-ministerio-interior",
+  "medio": "RT en Español",
+  "fecha": "2026-12-24T11:46:17.000Z",
+  "tema": "Tecnología",
+  "imagen": "codigo"
+ },
+ {
+  "titulo": "Derrame Los Bronces: Exdirectora del SEA explica sanciones y delitos ambientales | Sonar Informativo",
+  "url": "https://www.youtube.com/watch?v=ZpfcgA52ArQ",
+  "medio": "Sonar FM",
+  "fecha": "2026-12-24T11:45:20.000Z",
+  "tema": "Medio ambiente",
+  "video": true,
+  "imagen": "mina-rajo"
+ },
+ {
+  "titulo": "Zelenski propone extender hasta el 7 de enero la tregua de 48 horas",
+  "url": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065",
+  "medio": "DW Español",
+  "fecha": "2026-12-24T11:45:00.000Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "kremlin"
+ },
+ {
+  "titulo": "El mayor desastre ambiental de Chile en el río que atraviesa Santiago desata la alarma por el consumo de agua y hortalizas",
+  "url": "https://elpais.com/chile/2026-12-24/el-mayor-desastre-ambiental-de-chile-en-el-rio-que-atraviesa-santiago-desata-la-alarma-por-el-consumo-de-agua-y-hortalizas.html",
+  "medio": "El País",
+  "fecha": "2026-12-24T09:30:00.000Z",
+  "tema": "Chile",
+  "imagen": "santiago"
+ },
+ {
+  "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+  "url": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-24T04:43:24.000Z",
+  "tema": "Política",
+  "imagen": "londres"
+ },
+ {
+  "titulo": "Paraguay declara \"catástrofe climática\" por el impacto de El Niño",
+  "url": "https://www.france24.com/es/video/20261224-paraguay-declara-cat%C3%A1strofe-clim%C3%A1tica-por-el-impacto-de-el-ni%C3%B1o",
+  "medio": "France 24",
+  "fecha": "2026-12-24T01:23:48.000Z",
+  "tema": "Medio ambiente",
+  "imagen": "inundacion"
+ },
+ {
+  "titulo": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
+  "url": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-24T01:01:49.000Z",
+  "tema": "Internacional",
+  "imagen": "naciones-unidas"
+ },
+ {
+  "titulo": "Estados Unidos y China extienden su tregua arancelaria por seis meses",
+  "url": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278",
+  "medio": "DW Español",
+  "fecha": "2026-12-23T23:58:00.000Z",
+  "tema": "Economía",
+  "imagen": "shanghai"
+ },
+ {
   "titulo": "Francia adelanta las elecciones presidenciales para evitar que coincidan con el 1 de mayo",
   "url": "https://www.france24.com/es/europa/20261223-francia-adelanta-las-elecciones-presidenciales-para-evitar-que-coincidan-con-el-1-de-mayo",
   "medio": "France 24",
