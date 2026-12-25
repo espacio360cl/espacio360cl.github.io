@@ -1,25 +1,201 @@
 {
- "actualizado": "2026-12-25T12:49:50.817Z",
+ "actualizado": "2026-12-25T23:50:37.653Z",
  "noticias": [
   {
-   "titulo": "Japón se prepara para una guerra prolongada, pero ¿contra quién?",
-   "url": "https://actualidad-rt.com/actualidad/644295-japon-prepara-guerra-prolongada-contra-quien",
+   "titulo": "El avión eléctrico chino CE-25A marca el rumbo de los vuelos sin emisiones",
+   "url": "https://actualidad-rt.com/actualidad/644628-avion-electrico-chino-ce25a-marca-rumbo-vuelos-sin-emisiones",
    "medio": "RT en Español",
-   "fecha": "2026-12-25T12:44:50.000Z",
+   "fecha": "2026-12-25T23:40:08.000Z",
+   "tema": "Medio ambiente"
+  },
+  {
+   "titulo": "Calles bajo el agua y un puente colapsado: inundaciones y deslizamientos dejan víctimas mortales en Ecuador (VIDEOS)",
+   "url": "https://actualidad-rt.com/actualidad/644642-navidad-tragica-ecuador-deslizamientos-e-inundaciones",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T23:38:27.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Varios heridos tras una explosión en el sótano de un edificio en Alemania en Nochebuena",
+   "url": "https://actualidad-rt.com/actualidad/644652-heridos-explosion-sotano-edificio-alemania",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T23:03:30.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Marco Rubio y Cuba: una obsesión personal que puede definir sus aspiraciones a la Casa Blanca",
+   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261225-marco-rubio-y-cuba-una-obsesi%C3%B3n-personal-que-puede-catapultar-sus-aspiraciones-a-la-casa-blanca",
+   "medio": "France 24",
+   "fecha": "2026-12-25T23:01:53.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Reportan explosiones en Kiev",
+   "url": "https://actualidad-rt.com/actualidad/644648-reportan-explosiones-kiev",
+   "medio": "RT en Español",
+   "fecha": "2026-12-25T22:23:03.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Cocinar una ensalada en el espacio: cosmonautas rusos preparan plato típico de Año Nuevo en gravedad cero",
-   "url": "https://actualidad-rt.com/viral/644587-video-cosmonautas-rusos-preparar-plato-a%C3%B1o-nuevo-eei",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T12:42:42.000Z",
+   "titulo": "Termina la tregua por Navidad entre Ucrania y Rusia",
+   "url": "https://www.dw.com/es/termina-la-tregua-por-navidad-entre-ucrania-y-rusia/a-80296506",
+   "medio": "DW Español",
+   "fecha": "2026-12-25T22:16:00.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Protestas antigubernamentales y caos callejero sacuden Israel durante las fiestas navideñas (VIDEOS)",
-   "url": "https://actualidad-rt.com/actualidad/644560-video-protestas-antigubernamentales-caos-callejero-sacuden-israel-fiestas-navidenas",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T12:38:33.000Z",
+   "titulo": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+   "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T21:35:47.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Finlandia convoca al embajador ruso tras una violación “grave y anómala” de su espacio aéreo",
+   "url": "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
+   "medio": "France 24",
+   "fecha": "2026-12-25T20:56:06.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Sheikh Hasina volverá a Bangladesh pese a su condena a muerte, anuncia su partido",
+   "url": "https://www.france24.com/es/video/20261225-heikh-hasina-volver%C3%A1-a-bangladesh-pese-a-su-condena-a-muerte-anuncia-su-partido",
+   "medio": "France 24",
+   "fecha": "2026-12-25T20:46:20.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Finlandia: el objeto volador derribado era \"probablemente\" un misil ruso cargado de explosivos",
+   "url": "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
+   "medio": "France 24",
+   "fecha": "2026-12-25T20:45:31.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Wilmar Roldán: \"León XIV dio un mensaje centrado en exaltar la dignidad humana\"",
+   "url": "https://www.france24.com/es/video/20261225-wilmar-rold%C3%A1n-le%C3%B3n-xiv-dio-un-mensaje-centrado-en-exaltar-la-dignidad-humana",
+   "medio": "France 24",
+   "fecha": "2026-12-25T20:44:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Fieles en San Pedro reciben con optimismo el llamado a la paz de León XIV",
+   "url": "https://www.france24.com/es/video/20261225-fieles-en-san-pedro-reciben-con-optimismo-el-llamado-a-la-paz-de-le%C3%B3n-xiv",
+   "medio": "France 24",
+   "fecha": "2026-12-25T20:43:40.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Caos aéreo y cortes de luz en EE. UU. por una tormenta invernal en plena Navidad",
+   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261225-caos-a%C3%A9reo-y-cortes-de-luz-en-ee-uu-por-una-tormenta-invernal-en-plena-navidad",
+   "medio": "France 24",
+   "fecha": "2026-12-25T20:27:42.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "“El mejor regalo de Navidad”: Hilary Swank se convierte en madre de su tercer hijo a los 52 años",
+   "url": "https://elpais.com/us/entretenimiento/2026-12-25/el-mejor-regalo-de-navidad-hilary-swank-se-convierte-en-madre-de-su-tercer-hijo-a-los-52-anos.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T20:03:37.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Tregua de Navidad en Ucrania: “Es la primera vez que veo un árbol iluminado”",
+   "url": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T19:16:10.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Sheikh Hasina prepara su regreso a Bangladesh en medio de tensiones políticas y una condena a muerte",
+   "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
+   "medio": "France 24",
+   "fecha": "2026-12-25T18:56:01.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
+   "url": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
+   "medio": "France 24",
+   "fecha": "2026-12-25T17:40:45.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "China advierte a Trump que ponga fin a sus “amenazas” contra el Gobierno de Cuba",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-china-advierte-a-trump-que-ponga-fin-a-sus-amenazas-contra-el-gobierno-de-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-25T17:05:13.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Ucrania y Rusia se acusan mutuamente de violar el cese el fuego de Navidad",
+   "url": "https://www.france24.com/es/video/20261225-ucrania-y-rusia-se-acusan-mutuamente-de-violar-el-cese-el-fuego-de-navidad",
+   "medio": "France 24",
+   "fecha": "2026-12-25T16:28:15.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Papa pide por la paz en Ucrania, Gaza y Sudán en su discurso de Navidad",
+   "url": "https://www.france24.com/es/video/20261225-papa-pide-por-la-paz-en-ucrania-gaza-y-sud%C3%A1n-en-su-discurso-de-navidad",
+   "medio": "France 24",
+   "fecha": "2026-12-25T16:06:19.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Detenidos cuatro integrantes de Los Mayitos en Sinaloa",
+   "url": "https://elpais.com/mexico/2026-12-25/detenidos-cuatro-integrantes-de-los-mayos-en-sinaloa.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T15:47:54.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "León XIV pide a los fieles \"actuar con humanidad\" en su mensaje de Navidad",
+   "url": "https://www.france24.com/es/video/20261225-le%C3%B3n-xiv-pide-a-los-fieles-actuar-con-humanidad-en-su-mensaje-de-navidad",
+   "medio": "France 24",
+   "fecha": "2026-12-25T15:42:11.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Festival Levitation por primera vez en Chile #SonarTech",
+   "url": "https://www.youtube.com/shorts/32m80bU8MII",
+   "medio": "Sonar FM",
+   "fecha": "2026-12-25T15:05:10.000Z",
+   "tema": "Chile",
+   "video": true
+  },
+  {
+   "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
+   "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T14:37:56.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 400 vuelos en Navidad",
+   "url": "https://elpais.com/us/2026-12-25/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-obliga-a-cancelar-mas-de-250-vuelos-en-navidad.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T14:03:53.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
+   "url": "https://www.bbc.com/mundo/articles/cqlymprzz1e9o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-25T13:59:15.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Finlandia: objeto derribado “muy probablemente” era un misil ruso",
+   "url": "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152",
+   "medio": "DW Español",
+   "fecha": "2026-12-25T13:58:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El papa pide en su discurso de Navidad por la paz en Ucrania, Gaza y Sudán y el “despertar de las conciencias”",
+   "url": "https://www.france24.com/es/europa/20261225-el-papa-pide-en-su-discurso-de-navidad-por-la-paz-en-ucrania-gaza-y-sud%C3%A1n-y-el-despertar-de-las-conciencias",
+   "medio": "France 24",
+   "fecha": "2026-12-25T13:57:18.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -44,14 +220,7 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "El Pentágono autoriza incrementar los vuelos militares para deportar migrantes en 2027",
-   "url": "https://actualidad-rt.com/actualidad/644585-pentagono-autoriza-incrementar-vuelos-deportar-migrantes",
-   "medio": "RT en Español",
-   "fecha": "2026-12-25T11:46:43.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+   "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
    "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
    "medio": "El País",
    "fecha": "2026-12-25T11:05:43.000Z",
@@ -93,6 +262,13 @@
    "tema": "Internacional"
   },
   {
+   "titulo": "“¿Santa me puede devolver a mi papá?”: la desolación de las familias que pasan esta Navidad separadas por el ICE",
+   "url": "https://elpais.com/us/migracion/2026-12-25/santa-me-puede-devolver-a-mi-papa-la-desolacion-de-las-familias-que-pasan-esta-navidad-separadas-por-el-ice.html",
+   "medio": "El País",
+   "fecha": "2026-12-25T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
    "titulo": "Javier Milei busca suavizar su discurso tras su año más complicado y con la mirada puesta en la campaña de 2027",
    "url": "https://elpais.com/argentina/2026-12-25/javier-milei-busca-suavizar-su-discurso-tras-su-ano-mas-complicado-y-con-la-mirada-puesta-en-la-campana-de-2027.html",
    "medio": "El País",
@@ -102,55 +278,6 @@
   {
    "titulo": "Gildo Insfrán, el caudillo que lleva tres décadas gobernando un rincón de Argentina",
    "url": "https://elpais.com/argentina/2026-12-25/gildo-insfran-el-caudillo-que-lleva-tres-decadas-gobernando-un-rincon-de-argentina.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "“¿Santa me puede devolver a mi papá?”: la desolación de las familias que pasan esta Navidad separadas por el ICE",
-   "url": "https://elpais.com/us/migracion/2026-12-25/santa-me-puede-devolver-a-mi-papa-la-desolacion-de-las-familias-que-pasan-esta-navidad-separadas-por-el-ice.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El río Mapocho, un mes bajo contaminación tóxica: la crisis ambiental que golpea a Santiago",
-   "url": "https://elpais.com/chile/2026-12-25/el-rio-mapocho-un-mes-bajo-contaminacion-toxica-la-crisis-ambiental-que-golpea-a-santiago.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:30:00.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "Las Navidades en la cárcel de dos alcaldesas del Estado de México acusadas de corrupción",
-   "url": "https://elpais.com/mexico/2026-12-25/las-navidades-en-la-carcel-de-dos-alcaldesas-del-estado-de-mexico-acusadas-de-corrupcion.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:30:00.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Una jueza ordena al Gobierno de Trump dejar de esconder la ubicación de algunos migrantes detenidos",
-   "url": "https://elpais.com/us/migracion/2026-12-25/una-jueza-ordena-al-gobierno-de-trump-dejar-de-esconder-la-ubicacion-de-algunos-migrantes-detenidos.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Inflación, embalses bajos y riesgo de dengue: se agudizan los efectos de ‘El Niño’ en Colombia",
-   "url": "https://elpais.com/america-colombia/2026-12-25/inflacion-embalses-bajos-y-riesgo-de-dengue-se-agudizan-los-efectos-de-el-nino-en-colombia.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:30:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Una escuela vacía en el corazón de Vaca Muerta por altas emisiones de metano",
-   "url": "https://elpais.com/america-futura/2026-12-25/una-escuela-vacia-en-el-corazon-de-vaca-muerta-por-altas-emisiones-de-metano.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:30:00.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "Senderismo, playas poco concurridas y cenotes: los destinos en tendencia de México",
-   "url": "https://elpais.com/mexico/2026-12-25/senderismo-playas-poco-concurridas-y-cenotes-los-destinos-en-tendencia-de-mexico.html",
    "medio": "El País",
    "fecha": "2026-12-25T09:30:00.000Z",
    "tema": "Internacional"
@@ -177,41 +304,6 @@
    "tema": "Tecnología"
   },
   {
-   "titulo": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte",
-   "url": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte",
-   "medio": "France 24",
-   "fecha": "2026-12-25T01:23:55.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Rusia y Ucrania mantienen en gran medida la tregua de Navidad, pese a denuncias cruzadas",
-   "url": "https://www.france24.com/es/video/20261225-rusia-y-ucrania-mantienen-en-gran-medida-la-tregua-de-navidad-pese-a-denuncias-cruzadas",
-   "medio": "France 24",
-   "fecha": "2026-12-25T01:23:05.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "¿Quién cuidará de una población cada vez más longeva en México?",
-   "url": "https://www.france24.com/es/video/20261225-qui%C3%A9n-cuidar%C3%A1-de-una-poblaci%C3%B3n-cada-vez-m%C3%A1s-longeva-en-m%C3%A9xico",
-   "medio": "France 24",
-   "fecha": "2026-12-25T01:22:37.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Rusia y Ucrania se acusan de ataques, pero mantienen la tregua por la Navidad católica",
-   "url": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica",
-   "medio": "France 24",
-   "fecha": "2026-12-25T01:12:21.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Un año sin Maduro y sin elecciones en Venezuela: ¿irá a las urnas el país en 2027?",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-un-a%C3%B1o-sin-maduro-y-sin-elecciones-en-venezuela-ir%C3%A1-a-las-urnas-el-pa%C3%ADs-en-2027",
-   "medio": "France 24",
-   "fecha": "2026-12-25T01:00:20.000Z",
-   "tema": "Política"
-  },
-  {
    "titulo": "Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
    "url": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navide%C3%B1a-se-mantiene-pese-a-incidentes/a-80293706",
    "medio": "DW Español",
@@ -226,67 +318,11 @@
    "tema": "Tecnología"
   },
   {
-   "titulo": "Ante la presión de Trump, el presidente de Cuba dice que permanecen \"activados\" para evitar una \"sorpresa\"",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-ante-la-presi%C3%B3n-de-trump-el-presidente-de-cuba-dice-que-permanecen-activados-para-evitar-una-sorpresa",
-   "medio": "France 24",
-   "fecha": "2026-12-24T23:38:03.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Asciende a 64 el número de muertos por una avalancha de lodo en Perú; 60 personas siguen desaparecidas",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-asciende-a-64-el-n%C3%BAmero-de-muertos-por-una-avalancha-de-lodo-en-per%C3%BA-60-personas-siguen-desaparecidas",
-   "medio": "France 24",
-   "fecha": "2026-12-24T21:59:12.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
+   "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\"",
    "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-24T21:30:13.000Z",
    "tema": "Ciencia"
-  },
-  {
-   "titulo": "Bolivia confirma el rescate de 26 mineros de un yacimiento de oro inundado a raíz de El Niño",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-bolivia-confirma-el-rescate-de-26-mineros-de-un-yacimiento-de-oro-inundado-a-ra%C3%ADz-de-el-ni%C3%B1o",
-   "medio": "France 24",
-   "fecha": "2026-12-24T21:28:13.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027",
-   "url": "https://www.france24.com/es/video/20261224-estados-unidos-y-china-prorrogan-su-tregua-arancelaria-hasta-julio-de-2027",
-   "medio": "France 24",
-   "fecha": "2026-12-24T20:23:59.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El Gran Bazar de Teherán vuelve a llenarse un año después, pero los bolsillos siguen muy golpeados",
-   "url": "https://www.france24.com/es/video/20261224-el-gran-bazar-de-teher%C3%A1n-vuelve-a-llenarse-un-a%C3%B1o-despu%C3%A9s-pero-los-bolsillos-siguen-muy-golpeados",
-   "medio": "France 24",
-   "fecha": "2026-12-24T20:22:40.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "Ronald Dávila, rescatista en La Guaira, habló sobre las necesidades a seis meses del terremoto",
-   "url": "https://www.france24.com/es/video/20261224-ronald-d%C3%A1vila-rescatista-en-la-guaira-habl%C3%B3-sobre-las-necesidades-a-seis-meses-del-terremoto",
-   "medio": "France 24",
-   "fecha": "2026-12-24T20:20:23.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Belén celebra la Navidad con la esperanza de un futuro mejor en la Cisjordania ocupada",
-   "url": "https://www.france24.com/es/medio-oriente/20261224-bel%C3%A9n-celebra-la-navidad-con-la-esperanza-de-un-futuro-mejor-en-la-cisjordania-ocupada",
-   "medio": "France 24",
-   "fecha": "2026-12-24T20:10:30.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Belén celebra la navidad marcada por los recientes ataques de colonos israelíes",
-   "url": "https://www.france24.com/es/video/20261224-bel%C3%A9n-celebra-la-navidad-marcada-por-los-recientes-ataques-de-colonos-israel%C3%ADes",
-   "medio": "France 24",
-   "fecha": "2026-12-24T20:00:04.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Trump rebaja las expectativas sobre una intervención en Cuba",
@@ -300,27 +336,6 @@
    "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-24T17:52:38.000Z",
-   "tema": "Ciencia"
-  },
-  {
-   "titulo": "Países Bajos prohíbe la venta de los lentes inteligentes de Meta",
-   "url": "https://www.dw.com/es/pa%C3%ADses-bajos-proh%C3%ADbe-la-venta-de-los-lentes-inteligentes-de-meta/a-80293184",
-   "medio": "DW Español",
-   "fecha": "2026-12-24T17:31:00.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "Navidad antes de tiempo en Brasil: los trabajadores tienen ahora derecho a dos días de descanso a la semana",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-navidad-antes-de-tiempo-en-brasil-los-trabajadores-tienen-ahora-derecho-a-dos-d%C3%ADas-de-descanso-a-la-semana",
-   "medio": "France 24",
-   "fecha": "2026-12-24T16:49:19.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Mukbang: ¿por qué nos gusta ver comer a desconocidos?",
-   "url": "https://www.dw.com/es/mukbang-%C2%BFpor-qu%C3%A9-nos-gusta-ver-comer-a-desconocidos/a-80282392",
-   "medio": "DW Español",
-   "fecha": "2026-12-24T16:10:00.000Z",
    "tema": "Ciencia"
   },
   {
@@ -358,13 +373,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-24T04:43:24.000Z",
    "tema": "Política"
-  },
-  {
-   "titulo": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
-   "url": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-24T01:01:49.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
@@ -408,14 +416,6 @@
    "medio": "Sonar FM",
    "fecha": "2026-12-23T12:56:55.000Z",
    "tema": "Política",
-   "video": true
-  },
-  {
-   "titulo": "Presidenta del Colmed por contaminación del Mapocho: \"Faltan datos\" | Sonar Informativo",
-   "url": "https://www.youtube.com/watch?v=M26dj0igCwg",
-   "medio": "Sonar FM",
-   "fecha": "2026-12-23T12:14:42.000Z",
-   "tema": "Medio ambiente",
    "video": true
   },
   {
