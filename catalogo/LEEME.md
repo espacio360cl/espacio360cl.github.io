@@ -7,4 +7,4 @@ Variantes guardadas, sin uso en la página:
 3. `azul-ultramar/` (#2b3df5)
 4. `azul-brillante/` (#1f7aff)
 
-`mundo-en-el-cero/`: el globo reemplaza el 0 de 360, con el símbolo de grados. En verde y en los cuatro azules, sin uso en la página.
+`mundo-en-el-cero/`: el globo reemplaza el 0 de 360, con el símbolo de grados, ambos del color de la letra. Ojo en verde y en los cuatro azules, sin uso en la página.
