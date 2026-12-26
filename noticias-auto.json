@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-26T22:26:01.791Z",
+ "actualizado": "2026-12-26T22:42:34.240Z",
  "noticias": [
-  {
-   "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones y mensajes de Trump sobre el gobierno comunista de la isla",
-   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-26T22:17:57.000Z",
-   "tema": "Internacional"
-  },
   {
    "titulo": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
    "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
    "medio": "El País",
-   "fecha": "2026-12-26T22:10:10.000Z",
+   "fecha": "2026-12-26T22:39:30.000Z",
    "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno comunista de la isla",
+   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-26T22:17:57.000Z",
+   "tema": "Internacional"
   },
   {
    "titulo": "Díaz-Canel afirma que “no habrá rendición” si EE UU ataca Cuba",
