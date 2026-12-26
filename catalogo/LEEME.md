@@ -6,3 +6,5 @@ Variantes guardadas, sin uso en la página:
 2. `azul-electrico/` (#0a5cff)
 3. `azul-ultramar/` (#2b3df5)
 4. `azul-brillante/` (#1f7aff)
+
+`mundo-en-el-cero/`: el globo reemplaza el 0 de 360, con el símbolo de grados. En verde y en los cuatro azules, sin uso en la página.
