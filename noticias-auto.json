@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-26T22:18:22.838Z",
+ "actualizado": "2026-12-26T22:21:15.334Z",
  "noticias": [
+  {
+   "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones y mensajes de Trump sobre el gobierno comunista de la isla",
+   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-26T22:17:57.000Z",
+   "tema": "Internacional"
+  },
   {
    "titulo": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
    "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
@@ -414,14 +421,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-24T12:28:58.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Derrame Los Bronces: Exdirectora del SEA explica sanciones y delitos ambientales | Sonar Informativo",
-   "url": "https://www.youtube.com/watch?v=ZpfcgA52ArQ",
-   "medio": "Sonar FM",
-   "fecha": "2026-12-24T11:45:20.000Z",
-   "tema": "Medio ambiente",
-   "video": true
   }
  ]
 }
