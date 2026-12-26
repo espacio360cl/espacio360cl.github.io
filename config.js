@@ -9,7 +9,7 @@ window.SITIO = {
   lema: "Una mirada en 360 grados. Noticias desde el Maule hacia el mundo.",
   autor: "José San Martín Bustos",
   autorDescripcion:
-    "Administrador público en formación, mención Ciencia Política (Universidad de Concepción). " +
+    "Egresado de Administración Pública y licenciado en Ciencias Políticas de la Universidad de Concepción. " +
     "Escribe sobre política y economía internacional, desarrollo territorial y la Región del Maule.",
   correo: "", // ej.: "tucorreo@gmail.com" (queda vacío si no quieres mostrarlo)
 
