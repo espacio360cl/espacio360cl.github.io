@@ -1,5 +1,5 @@
 # Catálogo de logos de Espacio 360
-- `verde-oficial/`: el logo que usa la página (#4cbb17).
+- `verde-oficial/`: el logo que usa la página en modo oscuro (#4cbb17).
 
 Variantes guardadas, sin uso en la página:
 1. `azul-rey/` (#2456d6)

@@ -16,12 +16,14 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="marca/icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="marca/icono-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-title" content="Espacio 360">
 <meta property="og:url" content="https://espacio360cl.github.io/">
 <meta property="og:image" content="https://espacio360cl.github.io/marca/compartir.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Montserrat:wght@800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Montserrat:wght@800&family=Pixelify+Sans:wght@500;700&family=Press+Start+2P&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <script src="modo.js"></script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1418);--ink:light-dark(#16232a,#e8eef0);--soft:light-dark(#56656d,#9fb0b8);--line:light-dark(#dfe5e8,#2e4046);--card:light-dark(#ffffff,#15222a);--fondo:#16252c;--fondo2:#101b22;--verde:light-dark(#1c3f8f,#39542c);--acento:light-dark(#0a5cff,#4cbb17);--tinta-acento:light-dark(#fff,#122028);--vt:light-dark(#0a4fdc,#4cbb17);--vl:light-dark(#0a4fdc,#a3d65c);--tx:light-dark(#16232a,#fff);--tinte:light-dark(#f2f5fa,#101b22);--sans:"Archivo",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif}
@@ -142,7 +144,17 @@ body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:non
 .portada .tx{display:block;padding:20px 22px 22px}.portada .cat{display:block;font-size:14px;font-weight:700;color:var(--vt);margin-bottom:8px}
 .portada h2{font-size:clamp(24px,2.6vw,32px);line-height:1.15}
 .portada p{font-family:var(--serif);font-size:16px;color:light-dark(#44545c,#c9d6db);margin:10px 0 0}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+/* Viñetas de temperatura y fecha (vinetas.js) */
+.hero{grid-template-areas:"tx vi" "tx fo";grid-template-rows:auto 1fr;row-gap:20px}.hero>div:first-child{grid-area:tx}.portada{grid-area:fo;align-self:start}
+#vinetas{grid-area:vi;justify-self:end;display:flex;gap:12px;font-family:"Pixelify Sans",var(--sans);line-height:1.05}
+.vin{min-width:176px;background:#c6c6c6;color:#111;padding:3px;border:2px solid;border-color:#fff #3a3a3a #3a3a3a #fff;outline:1px solid #111}
+.vin .vt{background:linear-gradient(90deg,#000a8a,#1a86d8);color:#fff;font-size:15px;font-weight:700;padding:4px 7px}
+.vin .vc{display:flex;align-items:center;gap:10px;height:66px;padding:0 10px;margin-top:3px;border:2px solid;border-color:#7b7b7b #fff #fff #7b7b7b;font-size:15px;white-space:nowrap}
+.tiempo .vc{background:linear-gradient(#58c4ff 55%,#a9e4ff 55% 78%,#7fd06a 78%);color:#0a2140}.tiempo.gris .vc{background:linear-gradient(#aab6c6 55%,#c6cfdb 55% 78%,#7d9c79 78%)}.tiempo.noche .vc{background:linear-gradient(#1a2360 55%,#2c3a86 55% 78%,#24523f 78%);color:#fff}
+.tiempo svg{width:70px;height:58px;flex:none;animation:brinca 1.6s steps(2) infinite}@keyframes brinca{50%{transform:translateY(-3px)}}
+.vin b,.vin i{font-family:"Press Start 2P",monospace;font-weight:400;font-style:normal}.vin i{font-size:12px}.tiempo b{display:block;font-size:22px;margin:3px 0 6px}.fecha .vc{background:#0a8f8b;color:#fff}.fecha b{font-size:34px;color:#ffe45c;text-shadow:3px 3px 0 #064f4d}.fecha span{line-height:1.35}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"vi" "tx" "fo";grid-template-rows:none}#vinetas{justify-self:stretch;gap:8px}.vin{flex:1;min-width:0}.vin .vc{padding:0 6px;gap:6px}.tiempo svg{width:58px;height:48px}.vin .vc{font-size:14px}.tiempo b{font-size:19px}.fecha b{font-size:28px}}
+#instalarNota{font-weight:700;margin:12px 0 0}
 </style>
 <section id="inicio">
   <div class="wrap" id="franja" hidden></div>
@@ -155,11 +167,14 @@ body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:non
       <div class="acciones">
         <a class="btn b1" href="#articulos">Leer artículos</a>
         <a class="btn b2" href="#mapas">Explorar el mapa</a>
+        <button class="btn b2" id="instalar" hidden>Instalar la app</button>
       </div>
+      <p id="instalarNota" role="status" hidden></p>
       <ul class="temas" aria-label="Temas">
         <li>Noticias y actualidad</li><li>Análisis político</li><li>Geopolítica</li><li>Análisis internacional</li><li>Estudios e indicadores</li><li>Proyectos para el desarrollo</li><li>Música</li><li>Idiomas</li>
       </ul>
     </div>
+    <div id="vinetas" hidden></div>
     <a class="portada" id="portada" href="articulos/" hidden></a>
   </div>
 </section>
@@ -298,7 +313,7 @@ body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:non
       <p class="ayuda" id="indAyuda"></p>
       <div class="ind" id="indGrid"></div>
     </div>
-    <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por comuna); Biblioteca del Congreso Nacional, reportes comunales con datos del Censo 2024 (ruralidad y población nacida fuera de Chile). La superficie es aproximada, calculada a partir de los límites comunales del mapa. Los indicadores al día provienen de la API pública de <a href="https://mindicador.cl/" target="_blank" rel="noopener">mindicador.cl</a>, que replica las cifras del Banco Central, el INE, el SII y Cochilco.</p>
+    <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por comuna); Biblioteca del Congreso Nacional, reportes comunales con datos del Censo 2024 (ruralidad y población nacida fuera de Chile). La superficie es aproximada, calculada a partir de los límites comunales del mapa. Los indicadores al día provienen de la API pública de <a href="https://mindicador.cl/" target="_blank" rel="noopener">mindicador.cl</a>, que replica las cifras del Banco Central, el INE, el SII y Cochilco. La temperatura de la portada viene de <a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a> (CC BY 4.0).</p>
   </div>
 </section>
 
@@ -448,6 +463,8 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 .panta{position:relative}
 .panta .pf{position:absolute;top:50%;translate:0 -50%;z-index:2;width:52px;height:52px;border-radius:50%;border:1px solid light-dark(#cbd6da,#ffffff40);background:light-dark(#fff,#101b22);color:light-dark(#16232a,#fff);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 4px 14px #0003;display:grid;place-items:center}
 .panta .pf:hover{background:var(--acento);border-color:var(--acento);color:var(--tinta-acento)}#pAnt{left:-26px}#pSig{right:-26px}
+@media(min-width:861px){.pod{position:relative}.panta{position:static}#pAnt{left:calc(50% - min(50vw - 14px,664px))}#pSig{right:calc(50% - min(50vw - 14px,664px))}}
+@media(min-width:861px) and (max-width:1360px){.pod{padding-inline:84px}}
 @media(max-width:860px){#pAnt{left:-8px}#pSig{right:-8px}.panta .pf{width:46px;height:46px}.pod>div:first-child{min-height:0}}
 #pProg{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
 #pProg button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid light-dark(#cbd6da,#ffffff2e);background:transparent;font-weight:700;font-size:15px;cursor:pointer}
@@ -456,7 +473,7 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 .pasa{animation:pasa .38s cubic-bezier(.2,.7,.2,1)}@keyframes pasa{from{transform:translateX(var(--pl,60px));opacity:0}}
 .pod p.txt{font-family:var(--serif);font-size:18px;color:light-dark(#3d4e56,#d3dde1);max-width:50ch;margin:16px 0 20px}
 .pod ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 22px}
-.pod li{font-size:14px;padding:6px 12px;border-radius:999px;background:light-dark(#e0e8f6,#ffffff14);color:light-dark(#22333b,#e6eef1)}
+.pod li button{font-size:14px;min-height:40px;padding:0 14px;border:0;cursor:pointer;border-radius:999px;background:light-dark(#e0e8f6,#ffffff14);color:light-dark(#22333b,#e6eef1)}.pod li button:hover{background:var(--acento);color:var(--tinta-acento)}
 #ytLink{background:var(--acento);color:var(--tinta-acento)}
 #ytCaja{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:light-dark(#fff,#0c1418);border:1px solid light-dark(#cbd6da,#ffffff22);display:grid;place-items:center;padding:24px}
 #ytCaja iframe{width:100%;height:100%;border:0;display:block}
@@ -471,7 +488,7 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
       <div id="pTexto" aria-live="polite">
       <h2><span id="pNom">Modo Avión</span></h2>
       <p class="frase" id="pFrase">Conversaciones sobre Chile y el mundo</p>
-      <p class="txt" id="pTxt">Un programa de análisis en estudio, con varias cámaras y voces, para conversar con calma lo que las noticias cuentan a la rápida.</p>
+      <p class="txt" id="pTxt">Un programa de análisis político en estudio, con conversaciones profundas para analizar lo que las noticias cuentan a la rápida.</p>
       <ul id="pTemas" aria-label="Temas del programa"><li>Política</li><li>Economía</li><li>Elecciones</li><li>Geopolítica</li><li>Conflictos y crisis</li><li>Tendencias globales</li></ul>
       </div>
       <a id="ytLink" class="btn" href="#podcast" target="_blank" rel="noopener" hidden>Ver el canal en YouTube</a>
@@ -725,13 +742,14 @@ Promise.all([traer("noticias.json"), AUTO ? traer("noticias-auto.json") : null])
 addEventListener("claude:export", e => e.detail.setRows("#tira", TIT.map(n => ({ "Titular": n.titulo, "Medio": n.medio, "Fecha": n.fecha, "Tema": n.tema, "Comentario": n.nota || "", "Enlace": n.url }))));
 
 // ---------- Publicaciones
-let filtro = "Todas";
+let filtro = "Todas", deTema = null; // deTema: categorías que reúne un tema del podcast (config.js, temasCategorias)
 function chips() {
-  $("#chips").innerHTML = ["Todas", ...CATS].map(c => `<button aria-pressed="${c === filtro}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+  $("#chips").innerHTML = ["Todas", ...(deTema ? [filtro] : []), ...CATS].map(c => `<button aria-pressed="${c === filtro}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
 }
 function grid() {
-  const lista = PUB.filter(p => filtro === "Todas" || p.cat === filtro);
-  $("#pubs").innerHTML = lista.length ? lista.map((p, i) => `
+  let lista = PUB.filter(p => filtro === "Todas" || (deTema ? deTema.includes(p.cat) : p.cat === filtro)), aviso = "";
+  if (!lista.length && deTema) { aviso = `<p class="nota" style="grid-column:1/-1">Todavía no hay artículos sobre ${esc(filtro)}. Mientras tanto, estos son los más recientes.</p>`; lista = PUB.slice(0, 3); }
+  $("#pubs").innerHTML = lista.length ? aviso + lista.map((p, i) => `
     <a class="art${i === 0 && filtro === "Todas" ? " destacado" : ""}" data-id="${esc(p.id)}" href="articulos/${esc(p.id)}.html">
       ${figura(p)}
       <span class="cat">${esc(p.cat)}</span>
@@ -743,7 +761,8 @@ function grid() {
   c.hidden = !u;
   if (u) { c.dataset.id = u.id; c.href = `articulos/${u.id}.html`; c.innerHTML = `${figura(u)}<span class="tx"><span class="cat">Lo último · ${esc(u.cat)}</span><h2>${esc(u.titulo)}</h2><p>${esc(u.resumen)}</p></span>`; }
 }
-$("#chips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; filtro = b.dataset.c; chips(); grid(); });
+$("#chips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.c === filtro) return; filtro = b.dataset.c; deTema = null; chips(); grid(); });
+window.verTema = t => { filtro = t; deTema = (S.temasCategorias || {})[t] || [t]; chips(); grid(); $("#chips").scrollLeft = 0; (window.abrirVista || (id => { location.hash = id; }))("articulos"); };
 const lector = $("#lector");
 function leer(id) {
   const p = PUB.find(x => x.id === id); if (!p) return;
@@ -979,7 +998,7 @@ fetch("datos/indicadores.json", { cache: "no-store" }).then(r => r.ok ? r.json()
     n = (i + P.length) % P.length;
     const p = P[n], lista = /^[\w-]{12,}$/.test(p.lista || "") ? p.lista : n === 0 && /^UC[\w-]{22}$/.test(canal) ? "UU" + canal.slice(2) : "";
     $("#pNom").textContent = p.nombre; $("#pFrase").textContent = p.frase; $("#pTxt").textContent = p.texto;
-    $("#pTemas").innerHTML = (p.temas || []).map(t => `<li>${esc(t)}</li>`).join("");
+    $("#pTemas").innerHTML = (p.temas || []).map(t => `<li><button data-t="${esc(t)}" title="Ver los artículos de este tema">${esc(t)}</button></li>`).join("");
     caja.classList.toggle("plena", !!(lista || p.imagen));
     if (lista && !enVista) {
       const f = document.createElement("iframe");
@@ -993,6 +1012,7 @@ fetch("datos/indicadores.json", { cache: "no-store" }).then(r => r.ok ? r.json()
   };
   if (P.length) {
     pon(0);
+    $("#pTemas").addEventListener("click", e => { const b = e.target.closest("[data-t]"); if (b) window.verTema(b.dataset.t); });
     $("#pAnt").addEventListener("click", () => pon(n - 1, -1));
     $("#pSig").addEventListener("click", () => pon(n + 1, 1));
     $("#pProg").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const k = +b.dataset.p; if (k !== n) { pon(k, k > n ? 1 : -1); $(`#pProg [data-p="${k}"]`).focus(); } });
@@ -1131,5 +1151,7 @@ canales();
 <script src="publicidad.js"></script>
 <script src="mundo.js"></script>
 <script src="vistas.js"></script>
+<script src="vinetas.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

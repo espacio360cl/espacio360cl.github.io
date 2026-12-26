@@ -43,16 +43,29 @@ window.SITIO = {
   // "enlace" es la dirección pública del canal, ej.: "https://www.youtube.com/@tucanal".
   youtube: { canal: "", enlace: "" },
 
+  // Qué categorías de artículos abre cada tema del podcast al tocarlo.
+  temasCategorias: {
+    "Política": ["Análisis político", "Ciencia política", "Filosofía política"],
+    "Economía": ["Economía y comercio exterior"],
+    "Elecciones": ["Análisis político", "Ciencia política"],
+    "Geopolítica": ["Geopolítica y conflictos", "Análisis internacional", "Diplomacia y foros internacionales"],
+    "Conflictos y crisis": ["Geopolítica y conflictos"],
+    "Tendencias globales": ["Análisis internacional", "Economía y comercio exterior", "Tecnología e IA"],
+    "Innovación": ["Tecnología e IA"], "Ciencia": ["Tecnología e IA", "Medio ambiente"], "Tecnología": ["Tecnología e IA"],
+    "Chile": ["Análisis político", "Maule", "Economía y comercio exterior", "Medio ambiente"],
+    "Problemas del país": ["Maule", "Medio ambiente", "Economía y comercio exterior"], "Vida diaria": ["Maule", "Medio ambiente"],
+  },
+
   // Programas del podcast. "lista" es el ID de la lista de YouTube de cada programa (empieza con PL).
   programas: [
     { nombre: "Modo Avión", frase: "Conversaciones sobre Chile y el mundo", lista: "",
-      texto: "Un programa de análisis en estudio, con varias cámaras y voces, para conversar con calma lo que las noticias cuentan a la rápida.",
+      texto: "Un programa de análisis político en estudio, con conversaciones profundas para analizar lo que las noticias cuentan a la rápida.",
       temas: ["Política", "Economía", "Elecciones", "Geopolítica", "Conflictos y crisis", "Tendencias globales"] },
     { nombre: "Código QR", frase: "Conversaciones sobre innovación, ciencia y tecnología", lista: "",
       texto: "Un programa para entender los avances que están cambiando la forma de vivir, trabajar y producir. El código de la imagen funciona: abre Espacio 360 en el celular.",
       temas: ["Innovación", "Ciencia", "Tecnología"], imagen: "img/programa-codigo-qr.svg", alt: "Las palabras Código QR en blanco sobre negro, junto a un código QR que abre Espacio 360" },
     { nombre: "Haciendo Patria", frase: "Conversaciones sobre los problemas que aquejan a los chilenos", lista: "",
       texto: "Un programa para hablar de los problemas que viven los chilenos y de cómo enfrentarlos.",
-      temas: ["Chile", "Problemas del país", "Vida diaria"], imagen: "img/programa-haciendo-patria.svg", alt: "Bandera de Chile ondeando" },
+      temas: ["Chile", "Problemas del país", "Vida diaria"], imagen: "img/programa-haciendo-patria.jpg", alt: "Bandera de Chile de tela sobre una mesa de madera (imagen creada por computador)" },
   ],
 };
