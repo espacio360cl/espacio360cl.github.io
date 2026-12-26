@@ -70,6 +70,17 @@ nav a:hover{background:light-dark(#edf1f8,#ffffff14);color:var(--tx)}
 .ondas i:nth-child(2){height:11px;animation-delay:.15s}.ondas i:nth-child(3){height:8px;animation-delay:.3s}
 @keyframes onda{50%{height:14px}}
 @media(max-width:640px){header .wrap{gap:8px}#luz{padding:0;border:0}#luz button{min-width:44px;height:44px;border:1px solid light-dark(#cbd6da,#ffffff2e)}:root[data-theme=light] #luz [data-luz=light],:root[data-theme=dark] #luz [data-luz=dark]{display:none}#btnRadio .fl{display:none}.marca{font-size:18px;gap:8px}.marca svg{width:53px;height:30px}#mus{max-width:none}#mTit{display:none}#btnRadio{padding:0 13px}#mus.suena .ondas{display:none}#mus.suena #btnRadio{padding:0 12px 0 2px}}
+/* Ventanas: cada pestaña muestra solo su sección, que entra de lado (vistas.js) */
+nav a[aria-current]{color:var(--tx);font-weight:700;box-shadow:inset 0 -3px var(--acento);border-radius:8px 8px 0 0}
+body.vista section.fuera{display:none}
+body.vista section.activa{min-height:75vh;padding-top:clamp(20px,3vw,36px)}
+html{overflow-x:clip}
+section.entra{animation:entra .42s cubic-bezier(.2,.7,.2,1)}
+@keyframes entra{from{transform:translateX(var(--lado,60vw));opacity:0}}
+.volver{display:none}body.vista .activa .volver{display:inline-flex;align-items:center;min-height:44px;margin:0 0 14px;font-weight:700;text-decoration:none;color:var(--vt)}
+h2 a.abre{text-decoration:none}h2 a.abre:hover{color:var(--vt)}h2 a.abre::after{content:" ›";color:var(--vt);font-weight:700}
+body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:none}
+@media(max-width:760px){header .wrap{height:auto;flex-wrap:wrap;padding-top:8px;gap:0 8px}header nav{order:3;flex:0 0 100%;scrollbar-width:none}header nav::-webkit-scrollbar{display:none}.marca{margin-right:auto}html{scroll-padding-top:116px}#radio{max-height:calc(100vh - 128px)!important}}
 </style>
 <header>
   <div class="wrap">
@@ -814,7 +825,7 @@ if (M) {
   }));
   $("#leyenda").innerHTML = RAMPA.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "menos de " + CORTES[0] : i === RAMPA.length - 1 ? "más de " + CORTES[i - 1] : CORTES[i - 1] + " a " + CORTES[i]}</span>`).join("") + `<span style="flex-basis:100%">habitantes por km²</span>`;
   elegir(sel);
-  window.elegirComuna = n => { const i = M.comunas.findIndex(c => c.n === n); if (i >= 0) { elegir(i); document.getElementById("mapas").scrollIntoView(); } };
+  window.elegirComuna = n => { const i = M.comunas.findIndex(c => c.n === n); if (i >= 0) { elegir(i); window.abrirVista ? window.abrirVista("mapas") : document.getElementById("mapas").scrollIntoView(); } };
 
   // ---------- Datos del Maule: cifras y barras
   const R = CEN.region || {};
@@ -1082,5 +1093,6 @@ canales();
 </script>
 <script src="publicidad.js"></script>
 <script src="mundo.js"></script>
+<script src="vistas.js"></script>
 </body>
 </html>
