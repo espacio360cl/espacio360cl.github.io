@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Montserrat:wght@800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <script src="modo.js"></script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1418);--ink:light-dark(#16232a,#e8eef0);--soft:light-dark(#56656d,#9fb0b8);--line:light-dark(#dfe5e8,#2e4046);--card:light-dark(#ffffff,#15222a);--fondo:#16252c;--fondo2:#101b22;--verde:#1c3f8f;--acento:#0a5cff;--tinta-acento:#fff;--vt:light-dark(#0a4fdc,#74a8ff);--vl:light-dark(#0a4fdc,#8db8ff);--tx:light-dark(#16232a,#fff);--tinte:light-dark(#f2f5fa,#101b22);--sans:"Archivo",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1418);--ink:light-dark(#16232a,#e8eef0);--soft:light-dark(#56656d,#9fb0b8);--line:light-dark(#dfe5e8,#2e4046);--card:light-dark(#ffffff,#15222a);--fondo:#16252c;--fondo2:#101b22;--verde:light-dark(#1c3f8f,#39542c);--acento:light-dark(#0a5cff,#4cbb17);--tinta-acento:light-dark(#fff,#122028);--vt:light-dark(#0a4fdc,#4cbb17);--vl:light-dark(#0a4fdc,#a3d65c);--tx:light-dark(#16232a,#fff);--tinte:light-dark(#f2f5fa,#101b22);--sans:"Archivo",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -84,7 +84,7 @@ body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:non
 </style>
 <header>
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Espacio 360, inicio"><svg viewBox="0 0 238 134" aria-hidden="true"><mask id="lk" maskUnits="userSpaceOnUse" x="0" y="0" width="238" height="134"><path fill="#fff" d="M0 0H238V134H0Z"/><circle cx="179.1" cy="36" r="7.8" fill="none" stroke="#000" stroke-width="4.8"/><path stroke="#000" stroke-width=".78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></mask><g fill="#0a5cff" mask="url(#lk)"><path fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle cx="120.25" cy="67.08" r="28.83"/></g></svg><b>Espacio 360</b></a>
+    <a class="marca" href="#inicio" aria-label="Espacio 360, inicio"><svg viewBox="0 0 238 134" aria-hidden="true"><mask id="lk" maskUnits="userSpaceOnUse" x="0" y="0" width="238" height="134"><path fill="#fff" d="M0 0H238V134H0Z"/><circle cx="179.1" cy="36" r="7.8" fill="none" stroke="#000" stroke-width="4.8"/><path stroke="#000" stroke-width=".78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></mask><g style="fill:var(--acento)" mask="url(#lk)"><path fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle cx="120.25" cy="67.08" r="28.83"/></g></svg><b>Espacio 360</b></a>
     <nav class="scroll" aria-label="Secciones">
       <a href="#titulares">Titulares</a>
       <a href="#articulos">Artículos</a>
@@ -148,7 +148,7 @@ body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:non
   <div class="wrap" id="franja" hidden></div>
   <div class="wrap hero">
     <div>
-      <div class="sello"><svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila y el símbolo de grados"><mask id="lh" maskUnits="userSpaceOnUse" x="0" y="0" width="238" height="134"><path fill="#fff" d="M0 0H238V134H0Z"/><circle cx="179.1" cy="36" r="7.8" fill="none" stroke="#000" stroke-width="4.8"/><path stroke="#000" stroke-width=".78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></mask><g fill="#0a5cff" mask="url(#lh)"><path fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle cx="120.25" cy="67.08" r="28.83"/></g></svg>
+      <div class="sello"><svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila y el símbolo de grados"><mask id="lh" maskUnits="userSpaceOnUse" x="0" y="0" width="238" height="134"><path fill="#fff" d="M0 0H238V134H0Z"/><circle cx="179.1" cy="36" r="7.8" fill="none" stroke="#000" stroke-width="4.8"/><path stroke="#000" stroke-width=".78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></mask><g style="fill:var(--acento)" mask="url(#lh)"><path fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle cx="120.25" cy="67.08" r="28.83"/></g></svg>
       <h1>Espacio 360</h1></div>
       <p id="lema"></p>
       <p class="intro">Un portal para mirar en todas las direcciones: noticias y actualidad, análisis político, geopolítica y análisis internacional, estudios e indicadores, proyectos para el desarrollo, música y un espacio para aprender idiomas con uso funcional. Del Maule a Chile y al mundo, con datos, mapas interactivos y un podcast.</p>
@@ -443,9 +443,20 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 #podcast{background:light-dark(#f2f5fa,#16252c);color:var(--tx)}
 #podcast .kicker{color:light-dark(#4e5e66,#b9c7cd)}
 .pod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,48px);align-items:center}
+#podcast .kicker{margin-bottom:clamp(20px,3vw,34px)}
+.pod h2{font-size:clamp(42px,5.4vw,68px)}.pod .frase{font-size:clamp(20px,2vw,25px);font-weight:700;line-height:1.25;margin:12px 0 0;text-wrap:balance}
+.panta{position:relative}
+.panta .pf{position:absolute;top:50%;translate:0 -50%;z-index:2;width:52px;height:52px;border-radius:50%;border:1px solid light-dark(#cbd6da,#ffffff40);background:light-dark(#fff,#101b22);color:light-dark(#16232a,#fff);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 4px 14px #0003;display:grid;place-items:center}
+.panta .pf:hover{background:var(--acento);border-color:var(--acento);color:var(--tinta-acento)}#pAnt{left:-26px}#pSig{right:-26px}
+@media(max-width:860px){#pAnt{left:-8px}#pSig{right:-8px}.panta .pf{width:46px;height:46px}.pod>div:first-child{min-height:0}}
+#pProg{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+#pProg button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid light-dark(#cbd6da,#ffffff2e);background:transparent;font-weight:700;font-size:15px;cursor:pointer}
+#pProg button[aria-pressed=true]{background:light-dark(#16252c,#e8eef0);border-color:transparent;color:light-dark(#fff,#101b22)}
+#ytCaja.plena{padding:0}#ytCaja.plena img{width:100%;height:100%;object-fit:cover;display:block}
+.pasa{animation:pasa .38s cubic-bezier(.2,.7,.2,1)}@keyframes pasa{from{transform:translateX(var(--pl,60px));opacity:0}}
 .pod p.txt{font-family:var(--serif);font-size:18px;color:light-dark(#3d4e56,#d3dde1);max-width:50ch;margin:16px 0 20px}
 .pod ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 22px}
-.pod li{font-size:14px;padding:6px 12px;border-radius:999px;background:light-dark(#dfe9e2,#ffffff14);color:light-dark(#22333b,#e6eef1)}
+.pod li{font-size:14px;padding:6px 12px;border-radius:999px;background:light-dark(#e0e8f6,#ffffff14);color:light-dark(#22333b,#e6eef1)}
 #ytLink{background:var(--acento);color:var(--tinta-acento)}
 #ytCaja{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:light-dark(#fff,#0c1418);border:1px solid light-dark(#cbd6da,#ffffff22);display:grid;place-items:center;padding:24px}
 #ytCaja iframe{width:100%;height:100%;border:0;display:block}
@@ -457,21 +468,29 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
   <div class="wrap pod">
     <div>
       <p class="kicker">Podcast en video</p>
-      <h2>Conversaciones sobre Chile y el mundo</h2>
-      <p class="txt">Un programa de análisis en estudio, con varias cámaras y voces, para conversar con calma lo que las noticias cuentan a la rápida.</p>
-      <ul aria-label="Temas del podcast"><li>Política</li><li>Economía</li><li>Elecciones</li><li>Geopolítica</li><li>Conflictos y crisis</li><li>Tendencias globales</li></ul>
+      <div id="pTexto" aria-live="polite">
+      <h2><span id="pNom">Modo Avión</span></h2>
+      <p class="frase" id="pFrase">Conversaciones sobre Chile y el mundo</p>
+      <p class="txt" id="pTxt">Un programa de análisis en estudio, con varias cámaras y voces, para conversar con calma lo que las noticias cuentan a la rápida.</p>
+      <ul id="pTemas" aria-label="Temas del programa"><li>Política</li><li>Economía</li><li>Elecciones</li><li>Geopolítica</li><li>Conflictos y crisis</li><li>Tendencias globales</li></ul>
+      </div>
       <a id="ytLink" class="btn" href="#podcast" target="_blank" rel="noopener" hidden>Ver el canal en YouTube</a>
     </div>
     <div>
+      <div class="panta">
+      <button class="pf" id="pAnt" aria-label="Programa anterior">‹</button>
+      <button class="pf" id="pSig" aria-label="Programa siguiente">›</button>
       <div id="ytCaja">
         <svg viewBox="0 0 240 150" role="img" aria-label="Ilustración de un estudio con tres micrófonos sobre una mesa">
           <rect x="10" y="104" width="220" height="10" rx="3" fill="#2e4046"/>
           <g fill="#6e808c"><rect x="46" y="58" width="14" height="30" rx="7"/><rect x="113" y="50" width="14" height="38" rx="7"/><rect x="180" y="58" width="14" height="30" rx="7"/></g>
           <g stroke="#6e808c" stroke-width="3" fill="none"><path d="M53 88v16M120 88v16M187 88v16"/><path d="M40 78a13 13 0 0 0 26 0M107 74a13 13 0 0 0 26 0M174 78a13 13 0 0 0 26 0"/></g>
-          <circle cx="120" cy="24" r="8" fill="#0a5cff"/><path d="M134 16a18 18 0 0 1 0 16M106 16a18 18 0 0 0 0 16" stroke="#0a5cff" stroke-width="3" fill="none"/>
+          <circle cx="120" cy="24" r="8" style="fill:var(--acento)"/><path d="M134 16a18 18 0 0 1 0 16M106 16a18 18 0 0 0 0 16" style="stroke:var(--acento)" stroke-width="3" fill="none"/>
         </svg>
       </div>
+      </div>
       <p id="ytNota"></p>
+      <div id="pProg" role="group" aria-label="Programas del podcast"></div>
     </div>
   </div>
 </section>
@@ -612,7 +631,7 @@ dialog#lector::backdrop{background:#0c1418cc}
 #radio #canales button{padding:8px 12px;text-align:left;line-height:1.2}
 #canales small{display:block;font-weight:500;font-size:13px;color:light-dark(#44545c,#b9c7cd);margin-top:2px}
 #radio #canales button[aria-pressed=true]{background:var(--acento);border-color:var(--acento);color:var(--tinta-acento)}
-#canales button[aria-pressed=true] small{color:#17300c}
+#canales button[aria-pressed=true] small{color:inherit}
 #rVideo{height:204px;background:#000;margin-top:10px;border-radius:10px;overflow:hidden}
 #rVideo iframe,#rVideo>div{width:100%;height:100%;border:0;display:block}
 #rSC{margin-top:8px}#rSC iframe{display:block;width:100%;height:20px;border:0;border-radius:4px}
@@ -950,18 +969,36 @@ function indicadores(d) {
 indicadores(null);
 fetch("datos/indicadores.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(indicadores);
 
-// ---------- Podcast (canal de YouTube en config.js)
+// ---------- Podcast: varios programas (config.js), con flechas para pasar de uno a otro
 {
-  const yt = S.youtube || {}, caja = $("#ytCaja"), canal = String(yt.canal || "");
+  const yt = S.youtube || {}, caja = $("#ytCaja"), dibujo = caja.innerHTML, canal = String(yt.canal || ""), P = S.programas || [];
   const enVista = !!self.claude || /claude/i.test(location.hostname);
   if (/^https:\/\//.test(String(yt.enlace || ""))) { const a = $("#ytLink"); a.href = yt.enlace; a.hidden = false; }
-  if (/^UC[\w-]{22}$/.test(canal) && !enVista) {
-    const f = document.createElement("iframe");
-    f.src = `https://www.youtube-nocookie.com/embed/videoseries?list=UU${canal.slice(2)}`;
-    f.title = "Episodios del podcast"; f.allow = "encrypted-media; picture-in-picture"; f.allowFullscreen = true; f.loading = "lazy";
-    caja.textContent = ""; caja.append(f);
-  } else {
-    $("#ytNota").textContent = /^UC/.test(canal) ? "Los episodios se ven en el sitio publicado: esta vista previa bloquea los reproductores externos." : "Primer episodio, próximamente.";
+  let n = 0;
+  const pon = (i, lado) => {
+    n = (i + P.length) % P.length;
+    const p = P[n], lista = /^[\w-]{12,}$/.test(p.lista || "") ? p.lista : n === 0 && /^UC[\w-]{22}$/.test(canal) ? "UU" + canal.slice(2) : "";
+    $("#pNom").textContent = p.nombre; $("#pFrase").textContent = p.frase; $("#pTxt").textContent = p.texto;
+    $("#pTemas").innerHTML = (p.temas || []).map(t => `<li>${esc(t)}</li>`).join("");
+    caja.classList.toggle("plena", !!(lista || p.imagen));
+    if (lista && !enVista) {
+      const f = document.createElement("iframe");
+      f.src = `https://www.youtube-nocookie.com/embed/videoseries?list=${lista}`;
+      f.title = "Episodios de " + p.nombre; f.allow = "encrypted-media; picture-in-picture"; f.allowFullscreen = true; f.loading = "lazy";
+      caja.replaceChildren(f);
+    } else caja.innerHTML = p.imagen ? `<img src="${esc(p.imagen)}" alt="${esc(p.alt || p.nombre)}" width="640" height="360">` : dibujo;
+    $("#ytNota").textContent = lista ? "" : "Primer episodio, próximamente.";
+    $("#pProg").innerHTML = P.map((x, k) => `<button aria-pressed="${k === n}" data-p="${k}">${esc(x.nombre)}</button>`).join("");
+    if (lado) for (const e of [$("#pTexto"), caja]) { e.style.setProperty("--pl", lado * 80 + "px"); e.classList.remove("pasa"); void e.offsetWidth; e.classList.add("pasa"); }
+  };
+  if (P.length) {
+    pon(0);
+    $("#pAnt").addEventListener("click", () => pon(n - 1, -1));
+    $("#pSig").addEventListener("click", () => pon(n + 1, 1));
+    $("#pProg").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const k = +b.dataset.p; if (k !== n) { pon(k, k > n ? 1 : -1); $(`#pProg [data-p="${k}"]`).focus(); } });
+    let x0 = null, y0 = 0;
+    caja.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    caja.addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - x0, v = e.changedTouches[0].clientY - y0; if (Math.abs(d) > 45 && Math.abs(d) > 1.5 * Math.abs(v)) pon(n + (d < 0 ? 1 : -1), d < 0 ? 1 : -1); }, { passive: true });
   }
 }
 

@@ -8,3 +8,5 @@ Variantes guardadas, sin uso en la página:
 4. `azul-brillante/` (#1f7aff)
 
 `mundo-en-el-cero/`: el globo reemplaza el 0 de 360, con el símbolo de grados, ambos del color de la letra. Ojo en verde y en los cuatro azules, sin uso en la página.
+
+En uso desde el 26-12-2026: azul eléctrico en modo diurno (y en el ícono y la imagen al compartir) y verde en modo oscuro.
