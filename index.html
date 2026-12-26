@@ -110,9 +110,9 @@ nav a:hover{background:light-dark(#edf2ee,#ffffff14);color:var(--tx)}
 
 <style>
 #inicio{background:light-dark(#fff,#16252c);border-bottom:1px solid light-dark(#dfe5e8,transparent);color:var(--tx);padding:clamp(36px,6vw,72px) 0;position:relative;overflow:hidden}
-#tira{position:relative;z-index:1;margin-top:calc(-1*clamp(20px,4vw,48px));margin-bottom:clamp(18px,2.6vw,32px)}
-#tira a{display:flex;justify-content:space-between;align-items:center;gap:22px;min-height:44px;overflow-x:auto;scrollbar-width:none;text-decoration:none;font-size:14px;white-space:nowrap;border-bottom:1px solid light-dark(#dfe5e8,#ffffff1f)}
-#tira a::-webkit-scrollbar{display:none}#tira span{flex:none;color:light-dark(#56656d,#b9c7cd)}#tira b{color:var(--tx);margin-left:4px;font-variant-numeric:tabular-nums}#tira a:hover b{color:var(--vt)}
+#franja{position:relative;z-index:1;margin-top:calc(-1*clamp(20px,4vw,48px));margin-bottom:clamp(18px,2.6vw,32px)}
+#franja a{display:flex;justify-content:space-between;align-items:center;gap:22px;min-height:44px;overflow-x:auto;scrollbar-width:none;text-decoration:none;font-size:14px;white-space:nowrap;border-bottom:1px solid light-dark(#dfe5e8,#ffffff1f)}
+#franja a::-webkit-scrollbar{display:none}#franja span{flex:none;color:light-dark(#56656d,#b9c7cd)}#franja b{color:var(--tx);margin-left:4px;font-variant-numeric:tabular-nums}#franja a:hover b{color:var(--vt)}
 #inicio::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,light-dark(transparent,#00000033));pointer-events:none}
 .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
 .hero h1{font-family:Montserrat,var(--sans);font-weight:800;font-size:clamp(42px,7.4vw,86px);letter-spacing:-.03em}
@@ -134,7 +134,7 @@ nav a:hover{background:light-dark(#edf2ee,#ffffff14);color:var(--tx)}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="inicio">
-  <div class="wrap" id="tira" hidden></div>
+  <div class="wrap" id="franja" hidden></div>
   <div class="wrap hero">
     <div>
       <div class="sello"><svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila y el símbolo de grados"><mask id="lh" maskUnits="userSpaceOnUse" x="0" y="0" width="238" height="134"><path fill="#fff" d="M0 0H238V134H0Z"/><circle cx="179.1" cy="36" r="7.8" fill="none" stroke="#000" stroke-width="4.8"/><path stroke="#000" stroke-width=".78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></mask><g fill="#4cbb17" mask="url(#lh)"><path fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle cx="120.25" cy="67.08" r="28.83"/></g></svg>
@@ -914,7 +914,7 @@ function indicadores(d) {
   if (!l.length) {
     $("#indAyuda").textContent = "Dólar, euro, UF, UTM, cobre, IPC, Imacec y desocupación nacional: los valores aparecerán aquí en la próxima actualización.";
     $("#indGrid").innerHTML = "";
-    $("#tira").hidden = true;
+    $("#franja").hidden = true;
     return;
   }
   const f = String(d.actualizado || "").slice(0, 10);
@@ -924,11 +924,11 @@ function indicadores(d) {
   const viejo = x => { const m = /([a-z]+) de (\d{4})$/.exec(x.ultimo_periodo || ""); return !m || MES.indexOf(m[1]) < 0 || (+f.slice(0, 4) * 12 + +f.slice(5, 7) - 1) - (+m[2] * 12 + MES.indexOf(m[1])) > 6; };
   const corto = { "Dólar observado": "Dólar", "Desocupación nacional": "Desempleo" };
   const t = l.filter(x => !viejo(x));
-  $("#tira").innerHTML = `<a href="#indic" aria-label="Indicadores al día: ver el detalle">` + t.map(x => {
+  $("#franja").innerHTML = `<a href="#indic" aria-label="Indicadores al día: ver el detalle">` + t.map(x => {
     const v = x.valor_texto || num(x.ultimo_valor, 1), u = x.unidad || "";
     return `<span>${esc(corto[x.nombre] || x.nombre)} <b>${u.startsWith("%") ? esc(v) + " %" : u.startsWith("dólares") ? "US$ " + esc(v) : "$" + esc(v)}</b></span>`;
   }).join("") + `</a>`;
-  $("#tira").hidden = !t.length;
+  $("#franja").hidden = !t.length;
   let grupo = "";
   $("#indGrid").innerHTML = l.map(x => {
     const cab = x.grupo !== grupo ? `<h4>${esc(grupo = x.grupo)}</h4>` : "";
