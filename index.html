@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Montserrat:wght@800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <script src="modo.js"></script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1418);--ink:light-dark(#16232a,#e8eef0);--soft:light-dark(#56656d,#9fb0b8);--line:light-dark(#dfe5e8,#2e4046);--card:light-dark(#ffffff,#15222a);--fondo:#16252c;--fondo2:#101b22;--verde:#39542c;--acento:#4cbb17;--tinta-acento:#122028;--vt:light-dark(#2e7410,#4cbb17);--vl:light-dark(#2e7410,#a3d65c);--tx:light-dark(#16232a,#fff);--tinte:light-dark(#f2f6f3,#101b22);--sans:"Archivo",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1418);--ink:light-dark(#16232a,#e8eef0);--soft:light-dark(#56656d,#9fb0b8);--line:light-dark(#dfe5e8,#2e4046);--card:light-dark(#ffffff,#15222a);--fondo:#16252c;--fondo2:#101b22;--verde:#1c3f8f;--acento:#0a5cff;--tinta-acento:#fff;--vt:light-dark(#0a4fdc,#74a8ff);--vl:light-dark(#0a4fdc,#8db8ff);--tx:light-dark(#16232a,#fff);--tinte:light-dark(#f2f5fa,#101b22);--sans:"Archivo",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -50,11 +50,11 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px;max-width:none
 .marca{display:flex;align-items:center;gap:10px;font-size:21px;text-decoration:none;letter-spacing:-.01em;flex:none}.marca b{font-family:Montserrat,var(--sans);font-weight:800}.marca svg{width:71px;height:40px}
 nav{display:flex;gap:4px;flex:1}
 nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px;color:light-dark(#33444c,#d3dde1);white-space:nowrap}
-nav a:hover{background:light-dark(#edf2ee,#ffffff14);color:var(--tx)}
+nav a:hover{background:light-dark(#edf1f8,#ffffff14);color:var(--tx)}
 #luz{display:flex;flex:none;gap:2px;padding:3px;border:1px solid light-dark(#cbd6da,#ffffff2e);border-radius:999px}
 :root:not([data-theme]) #luz{display:none}
 #luz button{display:flex;align-items:center;justify-content:center;min-width:38px;height:36px;padding:0 9px;border:0;border-radius:999px;background:transparent;color:light-dark(#44545c,#d3dde1);font:700 14px var(--sans);cursor:pointer}
-#luz button:hover{background:light-dark(#edf2ee,#ffffff14);color:light-dark(#16232a,#fff)}
+#luz button:hover{background:light-dark(#edf1f8,#ffffff14);color:light-dark(#16232a,#fff)}
 :root[data-theme=light] #luz [data-luz=light],:root[data-theme=dark] #luz [data-luz=dark]{background:light-dark(#16252c,#e8eef0);color:light-dark(#fff,#101b22)}
 @media(min-width:1220px){#luz button{padding:0 13px}#luz svg{display:none}}@media(max-width:1219px){#luz span{display:none}}
 @media(min-width:1220px) and (max-width:1359px){header:has(#mus.suena) #luz button{padding:0 9px}header:has(#mus.suena) #luz svg{display:block}header:has(#mus.suena) #luz span{display:none}}
@@ -73,7 +73,7 @@ nav a:hover{background:light-dark(#edf2ee,#ffffff14);color:var(--tx)}
 </style>
 <header>
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Espacio 360, inicio"><svg viewBox="0 0 238 134" aria-hidden="true"><mask id="lk" maskUnits="userSpaceOnUse" x="0" y="0" width="238" height="134"><path fill="#fff" d="M0 0H238V134H0Z"/><circle cx="179.1" cy="36" r="7.8" fill="none" stroke="#000" stroke-width="4.8"/><path stroke="#000" stroke-width=".78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></mask><g fill="#4cbb17" mask="url(#lk)"><path fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle cx="120.25" cy="67.08" r="28.83"/></g></svg><b>Espacio 360</b></a>
+    <a class="marca" href="#inicio" aria-label="Espacio 360, inicio"><svg viewBox="0 0 238 134" aria-hidden="true"><mask id="lk" maskUnits="userSpaceOnUse" x="0" y="0" width="238" height="134"><path fill="#fff" d="M0 0H238V134H0Z"/><circle cx="179.1" cy="36" r="7.8" fill="none" stroke="#000" stroke-width="4.8"/><path stroke="#000" stroke-width=".78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></mask><g fill="#0a5cff" mask="url(#lk)"><path fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle cx="120.25" cy="67.08" r="28.83"/></g></svg><b>Espacio 360</b></a>
     <nav class="scroll" aria-label="Secciones">
       <a href="#titulares">Titulares</a>
       <a href="#articulos">Artículos</a>
@@ -124,7 +124,7 @@ nav a:hover{background:light-dark(#edf2ee,#ffffff14);color:var(--tx)}
 .acciones{display:flex;flex-wrap:wrap;gap:10px}
 .acciones .b1{background:var(--acento);color:var(--tinta-acento)}.acciones .b2{background:light-dark(#fff,#ffffff1a);color:var(--tx);border:1px solid light-dark(#9fb0b8,#ffffff40)}
 .temas{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
-.temas li{font-size:14px;padding:6px 12px;border-radius:999px;background:light-dark(#e6eee8,#ffffff14);color:light-dark(#22333b,#e6eef1)}
+.temas li{font-size:14px;padding:6px 12px;border-radius:999px;background:light-dark(#e6ecf7,#ffffff14);color:light-dark(#22333b,#e6eef1)}
 .portada{display:block;width:100%;padding:0;text-align:left;background:light-dark(#fff,#101b22);color:var(--tx)!important;border:1px solid light-dark(#cbd6da,#ffffff26);border-radius:18px;overflow:hidden;cursor:pointer}
 .portada:hover{border-color:var(--acento)}
 .portada .foto img{aspect-ratio:16/9}
@@ -137,7 +137,7 @@ nav a:hover{background:light-dark(#edf2ee,#ffffff14);color:var(--tx)}
   <div class="wrap" id="franja" hidden></div>
   <div class="wrap hero">
     <div>
-      <div class="sello"><svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila y el símbolo de grados"><mask id="lh" maskUnits="userSpaceOnUse" x="0" y="0" width="238" height="134"><path fill="#fff" d="M0 0H238V134H0Z"/><circle cx="179.1" cy="36" r="7.8" fill="none" stroke="#000" stroke-width="4.8"/><path stroke="#000" stroke-width=".78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></mask><g fill="#4cbb17" mask="url(#lh)"><path fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle cx="120.25" cy="67.08" r="28.83"/></g></svg>
+      <div class="sello"><svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila y el símbolo de grados"><mask id="lh" maskUnits="userSpaceOnUse" x="0" y="0" width="238" height="134"><path fill="#fff" d="M0 0H238V134H0Z"/><circle cx="179.1" cy="36" r="7.8" fill="none" stroke="#000" stroke-width="4.8"/><path stroke="#000" stroke-width=".78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></mask><g fill="#0a5cff" mask="url(#lh)"><path fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle cx="120.25" cy="67.08" r="28.83"/></g></svg>
       <h1>Espacio 360</h1></div>
       <p id="lema"></p>
       <p class="intro">Un portal para mirar en todas las direcciones: noticias y actualidad, análisis político, geopolítica y análisis internacional, estudios e indicadores, proyectos para el desarrollo, música y un espacio para aprender idiomas con uso funcional. Del Maule a Chile y al mundo, con datos, mapas interactivos y un podcast.</p>
@@ -429,7 +429,7 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 </section>
 
 <style>
-#podcast{background:light-dark(#f2f6f3,#16252c);color:var(--tx)}
+#podcast{background:light-dark(#f2f5fa,#16252c);color:var(--tx)}
 #podcast .kicker{color:light-dark(#4e5e66,#b9c7cd)}
 .pod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,48px);align-items:center}
 .pod p.txt{font-family:var(--serif);font-size:18px;color:light-dark(#3d4e56,#d3dde1);max-width:50ch;margin:16px 0 20px}
@@ -457,7 +457,7 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
           <rect x="10" y="104" width="220" height="10" rx="3" fill="#2e4046"/>
           <g fill="#6e808c"><rect x="46" y="58" width="14" height="30" rx="7"/><rect x="113" y="50" width="14" height="38" rx="7"/><rect x="180" y="58" width="14" height="30" rx="7"/></g>
           <g stroke="#6e808c" stroke-width="3" fill="none"><path d="M53 88v16M120 88v16M187 88v16"/><path d="M40 78a13 13 0 0 0 26 0M107 74a13 13 0 0 0 26 0M174 78a13 13 0 0 0 26 0"/></g>
-          <circle cx="120" cy="24" r="8" fill="#4cbb17"/><path d="M134 16a18 18 0 0 1 0 16M106 16a18 18 0 0 0 0 16" stroke="#4cbb17" stroke-width="3" fill="none"/>
+          <circle cx="120" cy="24" r="8" fill="#0a5cff"/><path d="M134 16a18 18 0 0 1 0 16M106 16a18 18 0 0 0 0 16" stroke="#0a5cff" stroke-width="3" fill="none"/>
         </svg>
       </div>
       <p id="ytNota"></p>
@@ -593,7 +593,7 @@ dialog#lector::backdrop{background:#0c1418cc}
 
 <style>
 #radio{position:absolute;top:calc(100% + 8px);right:clamp(8px,2.2vw,32px);width:348px;max-height:calc(100vh - 84px);overflow:auto;background:light-dark(#fff,#101b22);color:var(--tx);border:1px solid light-dark(#cbd6da,#ffffff26);border-top:3px solid var(--acento);border-radius:16px;box-shadow:0 14px 40px light-dark(#0003,#0007);padding:12px}
-#radio button{min-height:44px;border-radius:10px;border:1px solid light-dark(#cbd6da,#ffffff2e);background:light-dark(#f2f6f3,#ffffff14);color:var(--tx);cursor:pointer;font-weight:700;font-size:15px;padding:0 12px}
+#radio button{min-height:44px;border-radius:10px;border:1px solid light-dark(#cbd6da,#ffffff2e);background:light-dark(#f2f5fa,#ffffff14);color:var(--tx);cursor:pointer;font-weight:700;font-size:15px;padding:0 12px}
 #radio button:hover{background:light-dark(#e3ebe5,#ffffff26)}
 .modos{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid light-dark(#cbd6da,#ffffff2e);border-radius:12px;padding:3px;margin-bottom:10px}
 #radio .modos button{border:0;background:transparent;border-radius:9px;min-height:40px;color:light-dark(#44545c,#d3dde1)}#radio .modos button[aria-pressed=true]{background:light-dark(#16252c,#fff);color:light-dark(#fff,#101b22)}
@@ -1035,7 +1035,7 @@ function motorSC(r) {
   cargarSC().then(() => {
     if (yo !== turno) return;
     const f = document.createElement("iframe"); f.allow = "autoplay"; f.title = "Reproductor de SoundCloud";
-    f.src = "https://w.soundcloud.com/player/?url=" + encodeURIComponent(dir()) + "&auto_play=false&color=%234cbb17" + op; $("#rSC").replaceChildren(f);
+    f.src = "https://w.soundcloud.com/player/?url=" + encodeURIComponent(dir()) + "&auto_play=false&color=%230a5cff" + op; $("#rSC").replaceChildren(f);
     w = window.SC.Widget(f); w.bind(window.SC.Widget.Events.READY, () => { if (yo !== turno) return; w.unbind(window.SC.Widget.Events.READY); atar(); elegir(); });
     setTimeout(() => { if (yo === turno && !sonando) aviso("Si no empieza, toca Reproducir."); }, 9000);
   }).catch(() => aviso("No se pudo conectar con SoundCloud. Revisa tu conexión o si un bloqueador lo impide."));
