@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-26T22:04:28.352Z",
+ "actualizado": "2026-12-26T22:05:25.827Z",
  "noticias": [
+  {
+   "titulo": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
+   "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T22:03:11.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
   {
    "titulo": "La trampa de la IA complaciente: por qué no conviene fiarse al 100% de los consejos de salud de tu 'chatbot'",
    "url": "https://actualidad-rt.com/actualidad/644771-trampa-ia-complaciente-conviene-fiarse",
@@ -20,13 +27,6 @@
    "url": "https://actualidad-rt.com/actualidad/644769-israel-dice-haber-eliminado-jefe-estado-mayor-hezbola",
    "medio": "RT en Español",
    "fecha": "2026-12-26T21:11:58.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
-   "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
-   "medio": "El País",
-   "fecha": "2026-12-26T21:06:22.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
