@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T02:46:13.664Z",
+ "actualizado": "2026-12-26T12:10:40.408Z",
  "indicadores": [
   {
    "grupo": "Monedas y reajustes",
@@ -76,11 +76,10 @@
    "nombre": "UF",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 41630.28,
-   "valor_texto": "41.630,28",
-   "ultimo_periodo": "25 de diciembre de 2026",
+   "ultimo_valor": 41638.31,
+   "valor_texto": "41.638,31",
+   "ultimo_periodo": "26 de diciembre de 2026",
    "forma": [
-    41453.67,
     41460.56,
     41467.45,
     41474.35,
@@ -103,7 +102,8 @@
     41606.18,
     41614.21,
     41622.24,
-    41630.28
+    41630.28,
+    41638.31
    ]
   },
   {

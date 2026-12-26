@@ -1,40 +1,222 @@
 {
- "actualizado": "2026-12-26T02:45:48.640Z",
+ "actualizado": "2026-12-26T12:10:15.212Z",
  "noticias": [
+  {
+   "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
+   "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-26T12:06:51.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Un gigante armamentístico prospera al calor de la histeria bélica europea",
+   "url": "https://actualidad-rt.com/actualidad/644698-gigante-armamentistico-prosperar-calor-histeria",
+   "medio": "RT en Español",
+   "fecha": "2026-12-26T12:05:44.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Ofensiva de Boko Haram en Chad deja al menos 56 soldados muertos",
+   "url": "https://www.dw.com/es/ofensiva-de-boko-haram-en-chad-deja-al-menos-56-soldados-muertos/a-80297890",
+   "medio": "DW Español",
+   "fecha": "2026-12-26T11:56:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Astrónomos captan una señal inédita procedente de un planeta fuera del sistema solar",
+   "url": "https://actualidad-rt.com/actualidad/644711-astronomos-captar-senal-ineditas-exoplanetas",
+   "medio": "RT en Español",
+   "fecha": "2026-12-26T11:54:32.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "El 'padrino de la IA': Estamos creando \"una especie de ser alienígena\" que será cada vez más difícil de descifrar",
+   "url": "https://actualidad-rt.com/actualidad/644719-padrino-ia-creando-especie-alienigena",
+   "medio": "RT en Español",
+   "fecha": "2026-12-26T11:46:16.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "Infantino respalda el regreso de las selecciones juveniles de Rusia y Bielorrusia a las competiciones internacionales",
+   "url": "https://actualidad-rt.com/actualidad/644686-infantino-respaldar-regreso-selecciones-juveniles",
+   "medio": "RT en Español",
+   "fecha": "2026-12-26T11:43:50.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El 'Willy Wonka' de Silicon Valley: experiencias humanas para sobrevivir a la presión de la IA",
+   "url": "https://actualidad-rt.com/actualidad/644702-willy-wonka-silicon-valley-experiencias-humanas",
+   "medio": "RT en Español",
+   "fecha": "2026-12-26T11:40:22.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Un peligro que podría volver: descubren un virus de hace 4.000 años pariente de la viruela",
+   "url": "https://actualidad-rt.com/actualidad/644703-peligro-podria-volver-descubren-virus",
+   "medio": "RT en Español",
+   "fecha": "2026-12-26T11:31:48.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+   "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T11:26:25.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Así era viajar por Alemania en 1828: Goethe atravesó 40 fronteras",
+   "url": "https://www.dw.com/es/as%C3%AD-era-viajar-por-alemania-en-1828-goethe-atraves%C3%B3-40-fronteras/a-80265201",
+   "medio": "DW Español",
+   "fecha": "2026-12-26T11:23:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Ejército de Sudán denuncia ataque de fuerzas rebeldes desde Etiopía",
+   "url": "https://www.dw.com/es/ej%C3%A9rcito-de-sud%C3%A1n-denuncia-ataque-de-fuerzas-rebeldes-desde-etiop%C3%ADa/a-80297684",
+   "medio": "DW Español",
+   "fecha": "2026-12-26T10:23:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+   "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Una madre deportada, una hija en Florida y la amenaza de un ataque a Cuba",
+   "url": "https://elpais.com/us/migracion/2026-12-26/una-madre-deportada-una-hija-en-florida-y-la-amenaza-de-un-ataque-a-cuba.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Entre la lealtad y la subordinación: 2026, el año en el que Colombia volvió a mirar a Estados Unidos como un aliado",
+   "url": "https://elpais.com/america-colombia/2026-12-26/entre-la-lealtad-y-la-subordinacion-2026-el-ano-en-el-que-colombia-volvio-a-mirar-a-estados-unidos-como-un-aliado.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El Washington de Trump: radiografía visual de los cambios del presidente en la capital de EE UU",
+   "url": "https://elpais.com/us/2026-12-26/el-washington-de-trump-radiografia-visual-de-los-cambios-del-presidente-en-la-capital-de-ee-uu.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "La científica que encontró en el fondo del mar un alivio para la enfermedad de su hijo",
+   "url": "https://elpais.com/argentina/2026-12-26/la-cientifica-que-encontro-en-el-fondo-del-mar-un-alivio-para-la-enfermedad-de-su-hijo.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "Más allá de la cáscara: las consecuencias ambientales y sociales de la producción bananera en Costa Rica",
+   "url": "https://elpais.com/america-futura/2026-12-26/mas-alla-de-la-cascara-las-consecuencias-ambientales-y-sociales-de-la-produccion-bananera-en-costa-rica.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Medio ambiente"
+  },
+  {
+   "titulo": "México mide el impacto de la menopausia en su economía",
+   "url": "https://elpais.com/mexico/economia/2026-12-26/mexico-mide-el-impacto-de-la-menopausia-en-su-economia.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "De la Espriella y Petro encarecen a dos manos el empleo formal en Colombia",
+   "url": "https://elpais.com/america-colombia/2026-12-26/de-la-espriella-y-petro-encarecen-a-dos-manos-el-empleo-formal-en-colombia.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Doce predicciones para México",
+   "url": "https://elpais.com/mexico/opinion/2026-12-26/doce-predicciones-para-mexico.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Matrimonio igualitario: activistas japoneses esperan un cambio",
+   "url": "https://www.dw.com/es/matrimonio-igualitario-activistas-japoneses-esperan-un-cambio/a-80296501",
+   "medio": "DW Español",
+   "fecha": "2026-12-26T09:25:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Ataques rusos dejan un muerto y 13 heridos en Ucrania",
+   "url": "https://www.dw.com/es/ataques-rusos-dejan-un-muerto-y-13-heridos-en-ucrania/a-80297390",
+   "medio": "DW Español",
+   "fecha": "2026-12-26T08:52:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El líder militar de Birmania visitará China en busca de legitimación",
+   "url": "https://www.dw.com/es/el-l%C3%ADder-militar-de-birmania-visitar%C3%A1-china-en-busca-de-legitimaci%C3%B3n/a-80296997",
+   "medio": "DW Español",
+   "fecha": "2026-12-26T05:55:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
+   "url": "https://www.bbc.com/mundo/articles/c65y178j7zx5o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-26T04:59:27.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T04:40:00.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción",
+   "url": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T04:30:01.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Gobiernos ultras, recesión económica",
+   "url": "https://elpais.com/economia/2026-12-26/gobiernos-ultras-recesion-economica.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T04:30:01.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Elmer Mendoza, escritor: “Yo siempre evito que la realidad me condicione”",
+   "url": "https://elpais.com/babelia/2026-12-26/elmer-mendoza-escritor-yo-siempre-evito-que-la-realidad-me-condicione.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T04:30:01.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "China prevé \"caos\" si Trump firma la ley de restricción de chips",
+   "url": "https://www.dw.com/es/china-prev%C3%A9-caos-si-trump-firma-la-ley-de-restricci%C3%B3n-de-chips/a-80296674",
+   "medio": "DW Español",
+   "fecha": "2026-12-26T04:03:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
+   "medio": "France 24",
+   "fecha": "2026-12-26T03:05:15.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
   {
    "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
    "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-26T02:22:33.000Z",
    "tema": "Tecnología"
-  },
-  {
-   "titulo": "Un feroz incendio arrasa una residencia de ancianos en Brasil y deja múltiples muertos (VIDEOS)",
-   "url": "https://actualidad-rt.com/actualidad/644663-feroz-incendio-arrasa-residencia-ancianos-muertos",
-   "medio": "RT en Español",
-   "fecha": "2026-12-26T02:12:58.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "Milagro de Navidad en el desierto: Un camionero salva a tres perritos abandonados",
-   "url": "https://actualidad-rt.com/viral/644664-milagro-navidad-desierto-camionero-salva-perritos-abandonados",
-   "medio": "RT en Español",
-   "fecha": "2026-12-26T02:00:49.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "Una base de EE.UU. en Kuwait fue atacada y una milicia iraquí se atribuye el golpe",
-   "url": "https://actualidad-rt.com/actualidad/644656-base-eeuu-kuwait-atacada-milicia",
-   "medio": "RT en Español",
-   "fecha": "2026-12-26T02:00:01.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Así luce una galaxia a 250 millones de años luz de la Tierra y una impresionante supernova (FOTOS)",
-   "url": "https://actualidad-rt.com/actualidad/644651-sudafrica-revela-impresionantes-detalles-universo-profundo",
-   "medio": "RT en Español",
-   "fecha": "2026-12-26T01:56:31.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Grupo armado iraquí proiraní reivindica ataque contra Kuwait",
@@ -44,20 +226,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Un sorprendente 'ángel celestial' aparece en el espacio y la NASA lo capta en detalle (FOTO)",
-   "url": "https://actualidad-rt.com/actualidad/644661-sorprendente-angel-celestial-aparece-espacio",
-   "medio": "RT en Español",
-   "fecha": "2026-12-26T01:53:34.000Z",
-   "tema": "Ciencia"
-  },
-  {
-   "titulo": "Japón cede ante EE.UU. y aprueba una financiación récord para la presencia de tropas norteamericanas",
-   "url": "https://actualidad-rt.com/actualidad/644643-pais-asiatico-fuerzas-armadas-eeuu-territorio",
-   "medio": "RT en Español",
-   "fecha": "2026-12-26T01:44:31.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
    "url": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
    "medio": "France 24",
@@ -65,24 +233,10 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles luego de la tregua por Navidad",
-   "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
-   "medio": "El País",
-   "fecha": "2026-12-26T01:31:20.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Israel bombardea y devasta tres puntos de Gaza después de ordenar la evacuación de los residentes",
    "url": "https://www.france24.com/es/medio-oriente/20261226-israel-bombardea-y-devasta-tres-puntos-de-gaza-despu%C3%A9s-de-ordenar-la-evacuaci%C3%B3n-de-los-residentes",
    "medio": "France 24",
    "fecha": "2026-12-26T01:11:14.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Enfrentamientos con fuegos artificiales y gas lacrimógeno entre partidarios de Hezbolá y Policía en Líbano (VIDEOS)",
-   "url": "https://actualidad-rt.com/actualidad/644657-enfrentamientos-fuegos-artificiales-gas-lacrimogeno",
-   "medio": "RT en Español",
-   "fecha": "2026-12-26T01:10:03.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -135,13 +289,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
-   "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T21:35:47.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Finlandia convoca al embajador ruso tras una violación “grave y anómala” de su espacio aéreo",
    "url": "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
    "medio": "France 24",
@@ -184,54 +331,12 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "“El mejor regalo de Navidad”: Hilary Swank se convierte en madre de su tercer hijo a los 52 años",
-   "url": "https://elpais.com/us/entretenimiento/2026-12-25/el-mejor-regalo-de-navidad-hilary-swank-se-convierte-en-madre-de-su-tercer-hijo-a-los-52-anos.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T20:03:37.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "Tregua de Navidad en Ucrania: “Es la primera vez que veo un árbol iluminado”",
-   "url": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T19:16:10.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Sheikh Hasina prepara su regreso a Bangladesh en medio de tensiones políticas y una condena a muerte",
-   "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
-   "medio": "France 24",
-   "fecha": "2026-12-25T18:56:01.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Detenidos cuatro integrantes de Los Mayitos en Sinaloa",
-   "url": "https://elpais.com/mexico/2026-12-25/detenidos-cuatro-integrantes-de-los-mayos-en-sinaloa.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T15:47:54.000Z",
-   "tema": "Economía"
-  },
-  {
    "titulo": "Festival Levitation por primera vez en Chile #SonarTech",
    "url": "https://www.youtube.com/shorts/32m80bU8MII",
    "medio": "Sonar FM",
    "fecha": "2026-12-25T15:05:10.000Z",
    "tema": "Chile",
    "video": true
-  },
-  {
-   "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
-   "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T14:37:56.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 400 vuelos en Navidad",
-   "url": "https://elpais.com/us/2026-12-25/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-obliga-a-cancelar-mas-de-250-vuelos-en-navidad.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T14:03:53.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
@@ -262,94 +367,10 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
-   "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T11:52:04.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
-   "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T11:05:43.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Japón: Gobierno aprueba presupuesto récord para el año fiscal 2027",
-   "url": "https://www.dw.com/es/jap%C3%B3n-gobierno-aprueba-presupuesto-r%C3%A9cord-para-el-a%C3%B1o-fiscal-2027/a-80295452",
-   "medio": "DW Español",
-   "fecha": "2026-12-25T11:05:00.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
-   "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T10:54:44.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Rusia reabre el puente de Crimea bajo un “esquema temporal”",
-   "url": "https://www.dw.com/es/rusia-reabre-el-puente-de-crimea-bajo-un-esquema-temporal/a-80295015",
-   "medio": "DW Español",
-   "fecha": "2026-12-25T10:25:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
-   "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T10:17:37.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
-   "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:32:20.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "“¿Santa me puede devolver a mi papá?”: la desolación de las familias que pasan esta Navidad separadas por el ICE",
-   "url": "https://elpais.com/us/migracion/2026-12-25/santa-me-puede-devolver-a-mi-papa-la-desolacion-de-las-familias-que-pasan-esta-navidad-separadas-por-el-ice.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Javier Milei busca suavizar su discurso tras su año más complicado y con la mirada puesta en la campaña de 2027",
-   "url": "https://elpais.com/argentina/2026-12-25/javier-milei-busca-suavizar-su-discurso-tras-su-ano-mas-complicado-y-con-la-mirada-puesta-en-la-campana-de-2027.html",
-   "medio": "El País",
-   "fecha": "2026-12-25T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "China llama a Estados Unidos a dejar de amenazar a Cuba",
-   "url": "https://www.dw.com/es/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/a-80294491",
-   "medio": "DW Español",
-   "fecha": "2026-12-25T08:56:00.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
    "url": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-25T04:58:43.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Trump descarta vetar proyecto que restringe las exportaciones de chips",
-   "url": "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708",
-   "medio": "DW Español",
-   "fecha": "2026-12-25T01:31:00.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
-   "url": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navide%C3%B1a-se-mantiene-pese-a-incidentes/a-80293706",
-   "medio": "DW Español",
-   "fecha": "2026-12-25T00:35:00.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -364,6 +385,13 @@
    "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-24T21:30:13.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
+   "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-24T17:52:38.000Z",
    "tema": "Ciencia"
   },
   {
@@ -394,35 +422,6 @@
    "fecha": "2026-12-24T11:45:20.000Z",
    "tema": "Medio ambiente",
    "video": true
-  },
-  {
-   "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
-   "url": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-24T04:43:24.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
-   "url": "https://www.bbc.com/mundo/articles/c65yy5nexkxpo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-24T00:21:41.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "Sello Alerce: 50 años de historia, música y cultura chilena",
-   "url": "https://www.youtube.com/watch?v=FVg9HedWogI",
-   "medio": "Sonar FM",
-   "fecha": "2026-12-24T00:00:10.000Z",
-   "tema": "Chile",
-   "video": true
-  },
-  {
-   "titulo": "La estrecha relación que Clint Eastwood mantuvo a través del cine con México y España",
-   "url": "https://www.bbc.com/mundo/articles/ck055g3rr6edo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-23T22:59:15.000Z",
-   "tema": "Internacional"
   }
  ]
 }
