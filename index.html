@@ -113,7 +113,9 @@ nav a:hover{background:light-dark(#edf2ee,#ffffff14);color:var(--tx)}
 #inicio::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,light-dark(transparent,#00000033));pointer-events:none}
 .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
 .hero h1{font-size:clamp(46px,8vw,92px);letter-spacing:-.03em}
-.hero .ojo{display:block;width:clamp(230px,30vw,400px);height:auto;margin:0 0 18px}
+.hero .ojo{display:block;width:clamp(230px,30vw,400px);height:auto;margin:0 auto 18px}
+.sello{width:fit-content;max-width:100%;text-align:center}
+@media(max-width:860px){.sello{margin:0 auto}#lema{text-align:center}}
 #lema{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:14px 0 12px;color:light-dark(#22333b,#e6eef1);max-width:30ch}
 .hero p.intro{font-family:var(--serif);font-size:17px;color:light-dark(#3d4e56,#c9d6db);max-width:52ch;margin:0 0 24px}
 .acciones{display:flex;flex-wrap:wrap;gap:10px}
@@ -131,8 +133,8 @@ nav a:hover{background:light-dark(#edf2ee,#ffffff14);color:var(--tx)}
 <section id="inicio">
   <div class="wrap hero">
     <div>
-      <svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila"><path fill="#4cbb17" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#4cbb17" cx="120.25" cy="67.08" r="28.83"/><clipPath id="lh"><circle cx="120.25" cy="67.08" r="28.83"/></clipPath><g clip-path="url(#lh)"><path fill="#fff" stroke="#fff" stroke-width="0.78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></g></svg>
-      <h1>Espacio 360</h1>
+      <div class="sello"><svg class="ojo" viewBox="0 0 238 134" role="img" aria-label="Logo de Espacio 360: un ojo con Latinoamérica en la pupila"><path fill="#4cbb17" fill-rule="evenodd" d="M0.50 67.00C53.33 13.28 101.39 5.67 124.17 5.67C193.94 5.67 234.30 66.30 237.50 67.00C190.19 121.86 140.65 128.00 120.83 128.00C52.36 128.00 2.00 66.99 0.50 67.00ZM68.75 67.08a51.50 51.50 0 1 0 103.00 0a51.50 51.50 0 1 0 -103.00 0Z"/><circle fill="#4cbb17" cx="120.25" cy="67.08" r="28.83"/><clipPath id="lh"><circle cx="120.25" cy="67.08" r="28.83"/></clipPath><g clip-path="url(#lh)"><path fill="#fff" stroke="#fff" stroke-width="0.78" stroke-linejoin="round" d="M98.24 43.37L105.10 43.86L107.31 47.29L107.55 50.72L109.51 50.97L110.73 49.01L113.43 48.76L112.69 51.70L115.64 52.44L115.39 55.62L117.11 56.60L121.03 53.91L126.66 54.89L130.58 57.83L132.78 61.01L140.13 63.71L141.36 65.91L138.91 69.34L136.95 74.73L133.03 76.20L129.11 81.10L127.64 83.55L124.94 84.29L124.21 87.47L123.23 91.39L120.53 89.68L120.53 83.06L122.25 71.79L118.82 69.10L115.88 63.71L117.59 57.83L115.39 58.32L112.20 55.38L103.14 51.21L103.63 47.54L101.18 49.25L98.48 45.33ZM113.67 46.80L116.37 47.05L122.74 49.99L121.76 51.21L118.33 49.99Z"/></g></svg>
+      <h1>Espacio 360</h1></div>
       <p id="lema"></p>
       <p class="intro">Un portal para mirar en todas las direcciones: noticias y actualidad, análisis político, geopolítica y análisis internacional, estudios e indicadores, proyectos para el desarrollo, música y un espacio para aprender idiomas con uso funcional. Del Maule a Chile y al mundo, con datos, mapas interactivos y un podcast.</p>
       <div class="acciones">
