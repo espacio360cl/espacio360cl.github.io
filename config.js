@@ -10,7 +10,7 @@ window.SITIO = {
   autor: "José San Martín Bustos",
   autorDescripcion:
     "Egresado de Administración Pública y licenciado en Ciencias Políticas de la Universidad de Concepción. " +
-    "Escribe sobre política y economía internacional, desarrollo territorial y la Región del Maule.",
+    "Escribe sobre análisis político e internacional, geopolítica, economía y comercio exterior; sobre ciencia, tecnología e innovación; y sobre desarrollo territorial, con ideas para la Región del Maule.",
   correo: "", // ej.: "tucorreo@gmail.com" (queda vacío si no quieres mostrarlo)
 
   // Enlace de la app de idiomas hecha en Base44 (pégalo cuando la publiques).
