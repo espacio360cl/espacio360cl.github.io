@@ -10,3 +10,5 @@ Variantes guardadas, sin uso en la página:
 `mundo-en-el-cero/`: el globo reemplaza el 0 de 360, con el símbolo de grados, ambos del color de la letra. Ojo en verde y en los cuatro azules, sin uso en la página.
 
 En uso desde el 26-12-2026: azul eléctrico en modo diurno (y en el ícono y la imagen al compartir) y verde en modo oscuro.
+
+Desde el 27-12-2026 el símbolo de grados va dentro del iris. `grado-en-el-parpado/` guarda la versión anterior, con el grado en el párpado.
