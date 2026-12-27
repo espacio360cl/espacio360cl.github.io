@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T16:46:24.219Z",
+ "actualizado": "2026-12-27T16:48:49.974Z",
  "noticias": [
   {
    "titulo": "El líder de Groenlandia rechazó hablar con Donald Trump en cuatro ocasiones",
@@ -14,6 +14,13 @@
    "medio": "RT en Español",
    "fecha": "2026-12-27T16:35:05.000Z",
    "tema": "Internacional"
+  },
+  {
+   "titulo": "AfD no está solo: ¿cuáles son los partidos de ultraderecha en Europa?",
+   "url": "https://www.dw.com/es/afd-no-est%C3%A1-solo-%C2%BFcu%C3%A1les-son-los-partidos-de-ultraderecha-en-europa/a-80300891",
+   "medio": "DW Español",
+   "fecha": "2026-12-27T16:32:00.000Z",
+   "tema": "Política"
   },
   {
    "titulo": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
@@ -301,13 +308,6 @@
    "medio": "France 24",
    "fecha": "2026-12-27T01:06:39.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Protestas en Israel terminan en choques y con 31 policías heridos",
-   "url": "https://www.dw.com/es/protestas-en-israel-terminan-en-choques-y-con-31-polic%C3%ADas-heridos/a-80299515",
-   "medio": "DW Español",
-   "fecha": "2026-12-27T01:06:00.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Simpatizantes de Hezbolá retoman las protestas y bloquean la vía al aeropuerto de Beirut",
