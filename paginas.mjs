@@ -15,7 +15,7 @@ const lee = f => readFile(f, "utf8"), json = async (f, d) => { try { return JSON
 const w = { window: {} }; w.window.window = w.window; const cx = vm.createContext(w);
 for (const f of ["config.js", "contenido.js", "mapa-mundo.js"]) vm.runInContext(await lee(f), cx);
 const S = w.window.SITIO, IMG = await json("img/banco.json", {}), T = await json("mundo/tendencias.json", {}), D = (await json("mundo/datos.json", { paises: {} })).paises, F = await json("mundo/fichas.json", {});
-const portada = await lee("index.html"), logo = portada.match(/<a class="marca"[^>]*>(<svg.*?<\/svg>)/s)[1], luz = portada.match(/<div id="luz".*?<\/div>/s)[0]; // el logo y el selector de modo son los mismos de la portada
+const portada = await lee("index.html"), luz = portada.match(/<div id="luz".*?<\/div>/s)[0]; // el selector de modo es el mismo de la portada
 const CONTADOR = /^[a-z0-9-]+$/i.test(String(S.contador || "").trim());
 const NOM = Object.fromEntries(w.window.MUNDO.paises.filter(p => p.a).map(p => [p.a, p.n]));
 
@@ -48,7 +48,7 @@ function pagina({ ruta, titulo, resumen, img, cuerpo, ld, tipo = "article", fech
 <link rel="icon" href="${up}marca/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${up}marca/icono-180.png"><link rel="alternate" type="application/rss+xml" title="Espacio 360" href="${BASE}rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Montserrat:wght@800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet"><script src="${up}modo.js"></script><link rel="stylesheet" href="${up}pagina.css">
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` : ""}</head><body>
-<header><div><a class="marca" href="${up || "./"}">${logo}<span>Espacio 36<span class="cero">0</span></span></a><nav aria-label="Secciones"><a href="${up || "./"}#titulares">Titulares</a><a href="${up}articulos/">Artículos</a><a href="${up || "./"}#mapas">Mapas</a><a href="${up}acerca.html">Acerca de</a></nav>${luz}</div></header>
+<header><div><a class="marca" href="${up || "./"}" aria-label="Espacio 360, inicio"><span class="lg"></span></a><nav aria-label="Secciones"><a href="${up || "./"}#titulares">Titulares</a><a href="${up}articulos/">Artículos</a><a href="${up || "./"}#mapas">Mapas</a><a href="${up}acerca.html">Acerca de</a></nav>${luz}</div></header>
 <main>${cuerpo(up, u)}</main>
 <footer><div><b>Espacio 360</b><span>${e(S.lema)}</span><a href="${up}acerca.html">Acerca de</a><a href="${BASE}rss.xml">RSS</a></div></footer>
 <script src="${up}config.js"></script><script src="${up}visitas.js"></script><script src="${up}publicidad.js"></script></body></html>
