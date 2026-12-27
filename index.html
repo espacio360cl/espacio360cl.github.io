@@ -94,10 +94,10 @@ h2 a.abre{text-decoration:none}h2 a.abre:hover{color:var(--vt)}h2 a.abre::after{
 body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:none}
 @media(max-width:760px){header .wrap{height:auto;flex-wrap:wrap;padding-top:8px;gap:0 8px}header nav{order:3;flex:0 0 100%;scrollbar-width:none}header nav::-webkit-scrollbar{display:none}.marca{margin-right:auto}html{scroll-padding-top:116px}#radio{max-height:calc(100vh - 128px)!important}}
 /* Barra azul Shazam: logo y ojo blancos y pestañas con forma de teja (azul en diurno, verde en oscuro); las tejas llegan al borde de abajo */
-header{--b1:light-dark(#0088ff,#4cbb17);--b2:light-dark(#0074ea,#41a612);--t1:light-dark(#0079ec,#33870f);--t2:light-dark(#0068d6,#2a730b);--to:light-dark(#0057b8,#205a07);--osc:light-dark(#082567,#101b22);background:linear-gradient(var(--b1),var(--b2));color:#fff;border-bottom:1px solid var(--osc)}
+header{--b1:light-dark(#0088ff,#4cbb17);--b2:light-dark(#0074ea,#41a612);--t1:light-dark(#0079ec,transparent);--t2:light-dark(#0068d6,transparent);--to:light-dark(#0057b8,#2f7d0e);--osc:light-dark(#082567,#101b22);background:linear-gradient(var(--b1),var(--b2));color:#fff;border-bottom:1px solid var(--osc)}
 .marca .lg::before{background:#fff;-webkit-mask-image:url(marca/logo-ojo-barra.svg);mask-image:url(marca/logo-ojo-barra.svg)}.marca .lg::after{background:#fff}
 header nav{align-self:stretch;gap:0;padding:0 2px}
-header nav a,header nav a[aria-current]{display:flex;align-items:center;flex:none;height:64px;padding:0 12px;margin-left:-1.5px;border:1.5px solid #ffffffb8;border-top:0;border-radius:0 0 17px 17px;background:linear-gradient(var(--t1),var(--t2));color:#fff;font-weight:700;box-shadow:none;white-space:nowrap}
+header nav a,header nav a[aria-current]{display:flex;align-items:center;flex:none;height:64px;padding:0 12px;margin-left:-1.5px;border:1.5px solid #ffffffb8;border-top:0;border-radius:0 0 17px 17px;background:linear-gradient(var(--t1),var(--t2));color:#fff;font-weight:700;box-shadow:none;white-space:nowrap;text-shadow:0 1px 2px light-dark(transparent,#0a2a00d9),0 0 1px light-dark(transparent,#0a2a00b3)}
 header nav a:hover{background:var(--to);color:#fff}
 header nav a[aria-current]{background:var(--osc);color:#fff}
 header :focus-visible{outline:3px solid #fff;outline-offset:-3px}
