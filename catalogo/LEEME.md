@@ -14,3 +14,5 @@ En uso desde el 26-12-2026: azul eléctrico en modo diurno (y en el ícono y la 
 Desde el 27-12-2026 el símbolo de grados va dentro del iris. `grado-en-el-parpado/` guarda la versión anterior, con el grado en el párpado.
 
 Desde el 27-12-2026 (tarde) el logo oficial une nombre y ojo: `marca/logo-diurno.svg` y `marca/logo-oscuro.svg`. `ojo-y-nombre-separados/` guarda la versión anterior; el ojo solo sigue como ícono de la app.
+
+`marca/logo-barra.svg`: versión para la barra de la página, letras blancas y ojo zafiro (#082567) sobre azul #0088ff.

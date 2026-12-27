@@ -93,6 +93,19 @@ section.entra{animation:entra .42s cubic-bezier(.2,.7,.2,1)}
 h2 a.abre{text-decoration:none}h2 a.abre:hover{color:var(--vt)}h2 a.abre::after{content:" ›";color:var(--vt);font-weight:700}
 body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:none}
 @media(max-width:760px){header .wrap{height:auto;flex-wrap:wrap;padding-top:8px;gap:0 8px}header nav{order:3;flex:0 0 100%;scrollbar-width:none}header nav::-webkit-scrollbar{display:none}.marca{margin-right:auto}html{scroll-padding-top:116px}#radio{max-height:calc(100vh - 128px)!important}}
+/* Barra azul Shazam: logo blanco con ojo zafiro y pestañas con forma de teja (igual en diurno y oscuro) */
+header{background:linear-gradient(#0088ff,#0074ea);color:#fff;border-bottom:1px solid #082567}
+.marca .lg::before{background:#082567}.marca .lg::after{background:#fff}
+header nav{align-self:stretch;gap:0;padding:0 2px}
+header nav a,header nav a[aria-current]{display:flex;align-items:center;flex:none;height:52px;padding:0 12px;margin-left:-1.5px;border:1.5px solid #ffffffb8;border-top:0;border-radius:0 0 17px 17px;background:linear-gradient(#0079ec,#0068d6);color:#fff;font-weight:700;box-shadow:none;white-space:nowrap}
+header nav a:hover{background:#0057b8;color:#fff}
+header nav a[aria-current]{background:#082567;color:#fff}
+header :focus-visible{outline:3px solid #fff;outline-offset:-3px}
+header #luz{border-color:#ffffffb8}header #luz button{color:#fff}header #luz button:hover{background:#ffffff2e;color:#fff}
+:root[data-theme] header #luz button:is([data-luz=light],[data-luz=dark]){border-color:#ffffffb8}
+:root[data-theme=light] header #luz [data-luz=light],:root[data-theme=dark] header #luz [data-luz=dark]{background:#fff;color:#082567}
+#mus{background:#fff;color:#082567}
+@media(max-width:760px){header nav{border-top:1.5px solid #ffffffb8}header nav a,header nav a[aria-current]{height:44px}header .wrap{padding-bottom:6px}}
 </style>
 <header>
   <div class="wrap">
@@ -619,7 +632,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <style>
 /* Diseñar: amarillos en modo diurno, mostaza en modo oscuro (disenar.js) */
-#disenar,body:has(#disenar.activa) header nav{--acento:light-dark(#ffd21f,#e3ad25);--tinta-acento:#2b2200;--vt:light-dark(#775900,#f2c75c);--line:light-dark(#ecd98f,#ffffff2e);--soft:light-dark(#5a4a1c,#f1e2b8)}
+#disenar{--acento:light-dark(#ffd21f,#e3ad25);--tinta-acento:#2b2200;--vt:light-dark(#775900,#f2c75c);--line:light-dark(#ecd98f,#ffffff2e);--soft:light-dark(#5a4a1c,#f1e2b8)}
 #disenar{background:light-dark(#fff9df,#3b2d06)}#disenar h2,#disenar h3{color:light-dark(#5c4600,#ffe9ab)}#disenar .kicker{color:var(--vt)}
 #disenar .txt{font-family:var(--serif);font-size:18px;color:var(--soft);max-width:62ch;margin:14px 0 22px}
 .dtes{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 24px;padding:0}.dtes li{padding:8px 14px;border-radius:999px;background:light-dark(#ffeda3,#5b470d);color:light-dark(#3f3000,#fff3cf);font-size:15px}
@@ -656,14 +669,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <style>
 .creditos{padding-block:18px;font-size:14px;color:var(--soft)}.creditos summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}.creditos ul{columns:3 280px;padding-left:18px;margin:6px 0 0}.creditos li{margin:0 0 6px;break-inside:avoid}
 /* Paletas propias: Proyectos en naranjos pastel, Idiomas en rojos y guindas claros, Sobre en granate y burdeo */
-#proyectos,body:has(#proyectos.activa) header nav{--acento:light-dark(#f59442,#ffab5e);--tinta-acento:#351800;--vt:light-dark(#ab4700,#ffb877);--line:light-dark(#f4cda3,#ffffff2e);--soft:light-dark(#5f4633,#f3dcc8)}
+#proyectos{--acento:light-dark(#f59442,#ffab5e);--tinta-acento:#351800;--vt:light-dark(#ab4700,#ffb877);--line:light-dark(#f4cda3,#ffffff2e);--soft:light-dark(#5f4633,#f3dcc8)}
 #proyectos{background:light-dark(#ffefdd,#3a2110)}#proyectos h2,#proyectos h3{color:light-dark(#7a3300,#ffe6cc)}#proyectos .kicker{color:var(--vt)}#proyectos .proy:nth-child(even){background:light-dark(#ffddb8,#ffffff1f)}
-#idiomas,body:has(#idiomas.activa) header nav{--acento:light-dark(#d5121e,#ff5a5f);--tinta-acento:light-dark(#fff,#2b0004);--vt:light-dark(#b30f1a,#ffbcbc);--line:light-dark(#ffc9c9,#ffffff40);--soft:light-dark(#623b3d,#ffe0e0)}
+#idiomas{--acento:light-dark(#d5121e,#ff5a5f);--tinta-acento:light-dark(#fff,#2b0004);--vt:light-dark(#b30f1a,#ffbcbc);--line:light-dark(#ffc9c9,#ffffff40);--soft:light-dark(#623b3d,#ffe0e0)}
 #idiomas{background:light-dark(#fff3f3,#860a13)}#idiomas h2{color:light-dark(#a30d18,#fff)}#idiomas .kicker{color:var(--vt)}
 #idiomas .term{color:light-dark(#430a0e,#fff);background:light-dark(#fff,#9d0e18)}#idiomas .term:nth-child(2){background:light-dark(#ffe6e6,#b1131e)}#idiomas .term:nth-child(3){background:light-dark(#ffd6d6,#c51924)}#idiomas .term:nth-child(4){background:light-dark(#ffc4c4,#d8202c)}
 #idiomas .term .zh{color:light-dark(#a30d18,#fff)}#idiomas .term .py,#idiomas .term .es{color:light-dark(#55181c,#fff);border-color:light-dark(#a30d1833,#ffffff4d)}
 #btnApp:not([aria-disabled=true]){background:var(--acento);color:var(--tinta-acento)}#btnApp[aria-disabled=true]{background:light-dark(#ffd6d6,#b1131e);color:var(--soft)}
-#sobre,body:has(#sobre.activa) header nav{--acento:light-dark(#7a1f38,#ff8a9a);--tinta-acento:light-dark(#fff,#3a0610);--vt:light-dark(#7a1f38,#ffa9b5);--line:light-dark(#dfc0c8,#ffffff2e);--soft:light-dark(#54303a,#f3d5da)}
+#sobre{--acento:light-dark(#7a1f38,#ff8a9a);--tinta-acento:light-dark(#fff,#3a0610);--vt:light-dark(#7a1f38,#ffa9b5);--line:light-dark(#dfc0c8,#ffffff2e);--soft:light-dark(#54303a,#f3d5da)}
 #sobre{background:light-dark(#f3e3e7,#37101a)}#sobre h2{color:light-dark(#6a142c,#ffdfe4)}#sobre .kicker{color:var(--vt)}
 </style>
 <details class="creditos wrap" id="creditos" hidden><summary>Créditos de las imágenes</summary><p>Fotografías de uso libre de Wikimedia Commons, recortadas para esta página. Son imágenes de referencia: no siempre muestran el hecho exacto de la noticia.</p><ul></ul></details>
