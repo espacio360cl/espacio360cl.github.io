@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T22:57:08.618Z",
+ "actualizado": "2026-12-27T23:03:58.960Z",
  "noticias": [
   {
    "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
@@ -125,13 +125,6 @@
    "url": "https://www.france24.com/es/video/20261227-qu%C3%A9-implican-los-nuevos-ataques-de-israel-contra-l%C3%ADbano-bajo-el-nuevo-gobierno-de-eisenkot",
    "medio": "France 24",
    "fecha": "2026-12-27T18:54:26.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Trump: \"Irán dice que su actividad nuclear es 'más fuerte que antes'. ¿De qué se trata todo esto?\"",
-   "url": "https://actualidad-rt.com/actualidad/644887-trump-iran-dice-actividad-nuclear-mas-fuerte-antes-de-que-se-trata",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T18:36:06.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -421,6 +414,13 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-25T12:03:36.000Z",
    "tema": "Internacional"
+  },
+  {
+   "titulo": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+   "url": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-25T04:58:43.000Z",
+   "tema": "Geopolítica y conflictos"
   }
  ]
 }
