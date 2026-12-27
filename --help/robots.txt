@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://espacio360cl.github.io/sitemap.xml
-Sitemap: https://espacio360cl.github.io/noticias-sitemap.xml
