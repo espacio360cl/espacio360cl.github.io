@@ -1,6 +1,12 @@
 {
- "revisado": "2026-12-27T12:11:55.359Z",
+ "revisado": "2026-12-27T12:49:51.069Z",
  "fuentes": [
+  {
+   "medio": "BBC News Mundo",
+   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+   "ok": true,
+   "titulares": 31
+  },
   {
    "medio": "France 24",
    "url": "https://www.france24.com/es/rss",
@@ -9,27 +15,9 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
-   "ok": true,
-   "titulares": 23
-  },
-  {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
-   "ok": true,
-   "titulares": 11
-  },
-  {
-   "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
    "ok": true,
    "titulares": 27
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
-   "ok": true,
-   "titulares": 39
   },
   {
    "medio": "El País",
@@ -44,22 +32,34 @@
    "titulares": 100
   },
   {
-   "medio": "BBC News Mundo",
-   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "ok": true,
-   "titulares": 31
-  },
-  {
    "medio": "Sonar FM",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
    "ok": true,
    "titulares": 15
   },
   {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+   "ok": true,
+   "titulares": 39
+  },
+  {
    "medio": "RT en Español",
    "url": "https://actualidad-rt.com/feeds/all.rss",
    "ok": true,
    "titulares": 10
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+   "ok": true,
+   "titulares": 23
+  },
+  {
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "ok": true,
+   "titulares": 11
   }
  ]
 }
