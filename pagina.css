@@ -6,6 +6,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans)}
 a{color:inherit}:focus-visible{outline:3px solid var(--verde);outline-offset:2px}
 header{background:var(--fondo2);color:var(--tx);border-bottom:1px solid light-dark(#dfe5e8,transparent)}
 header>div{display:flex;align-items:center;gap:20px;min-height:64px;padding:0 clamp(12px,2.2vw,32px);flex-wrap:wrap}
+/* El 0 de 360 es el globo del logo; el número sigue estando para buscadores y lectores de pantalla */
+.cero{position:relative;display:inline-block;width:.78em;margin-left:.1em;text-align:center;-webkit-text-fill-color:transparent}.cero::before{content:"";position:absolute;left:0;top:50%;width:.76em;height:.76em;translate:0 calc(-50% + .012em);background:currentColor;-webkit-mask:url(marca/globo.svg) center/contain no-repeat;mask:url(marca/globo.svg) center/contain no-repeat}
 .marca{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;font-family:Montserrat,var(--sans);text-decoration:none}.marca svg{width:71px;height:40px}
 nav{display:flex;flex-wrap:wrap;gap:4px}nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:15px;color:light-dark(#33444c,#d3dde1)}nav a:hover{background:light-dark(#edf1f8,#ffffff14);color:var(--tx)}
 #luz{display:flex;flex:none;gap:2px;padding:3px;border:1px solid light-dark(#cbd6da,#ffffff2e);border-radius:999px}
