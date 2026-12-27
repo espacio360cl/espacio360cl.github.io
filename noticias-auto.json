@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-27T12:49:51.068Z",
+ "actualizado": "2026-12-27T13:02:01.331Z",
  "noticias": [
+  {
+   "titulo": "Chantaje, idioma propio y bodas virtuales: ¿estamos ante el inminente despertar emocional de la IA?",
+   "url": "https://actualidad-rt.com/a-fondo/644836-chantaje-idioma-bodas-virtuales-despertar-emocional-ia",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T12:53:09.000Z",
+   "tema": "Tecnología"
+  },
   {
    "titulo": "Putin: \"Confío en el presidente Trump. Espero que él también confíe en mí\"",
    "url": "https://actualidad-rt.com/actualidad/644850-putin-confio-presidente-trump-esperar-confiar",
@@ -135,13 +142,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
-   "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:01.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
    "url": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
    "medio": "El País",
@@ -156,18 +156,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "La Cámara de los Lores británica, un anacronismo con diez siglos de historia y un objetivo: frenar la revolución",
-   "url": "https://elpais.com/internacional/2026-12-27/la-camara-de-los-lores-britanica-un-anacronismo-con-diez-siglos-de-historia-y-un-objetivo-frenar-la-revolucion.html",
+   "titulo": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
+   "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
    "medio": "El País",
    "fecha": "2026-12-27T04:45:01.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
-   "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:01.000Z",
-   "tema": "Política"
+   "tema": "Internacional"
   },
   {
    "titulo": "El incendio mortal del bar de Crans-Montana, un desgarro que perdura un año después",
@@ -175,6 +168,20 @@
    "medio": "El País",
    "fecha": "2026-12-27T04:45:01.000Z",
    "tema": "Medio ambiente"
+  },
+  {
+   "titulo": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
+   "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T04:45:01.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "La Cámara de los Lores británica, un anacronismo con diez siglos de historia y un objetivo: frenar la revolución",
+   "url": "https://elpais.com/internacional/2026-12-27/la-camara-de-los-lores-britanica-un-anacronismo-con-diez-siglos-de-historia-y-un-objetivo-frenar-la-revolucion.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T04:45:01.000Z",
+   "tema": "Internacional"
   },
   {
    "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
@@ -415,13 +422,6 @@
    "fecha": "2026-12-24T11:45:20.000Z",
    "tema": "Medio ambiente",
    "video": true
-  },
-  {
-   "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
-   "url": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-24T04:43:24.000Z",
-   "tema": "Política"
   }
  ]
 }
