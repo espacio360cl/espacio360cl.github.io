@@ -520,14 +520,12 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 </section>
 
 <style>
-#proyectos{background:light-dark(#e9f3e2,#39542c);color:var(--tx)}
-#proyectos .kicker{color:light-dark(#3f5a30,#cfe0c4)}
 .proys{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-top:28px}
-.proy{background:light-dark(#fff,#ffffff12);border:1px solid light-dark(#c9dcbd,#ffffff2e);border-radius:16px;padding:26px}
+.proy{background:light-dark(#fffaf4,#ffffff12);border:1px solid var(--line);border-radius:16px;padding:26px}
 .proy .est{display:inline-block;font-size:14px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--acento);color:var(--tinta-acento)}
 .proy h3{font-size:clamp(24px,2.8vw,32px);margin:14px 0 10px}
-.proy p{font-family:var(--serif);margin:0;color:light-dark(#3d4e56,#e3efe5);font-size:17px}
-.proy ul{margin:14px 0 0;padding-left:20px;color:light-dark(#3d4e56,#e3efe5)}
+.proy p{font-family:var(--serif);margin:0;color:var(--soft);font-size:17px}
+.proy ul{margin:14px 0 0;padding-left:20px;color:var(--soft)}
 </style>
 <section id="proyectos">
   <div class="wrap">
@@ -599,9 +597,8 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 </section>
 
 <style>
-#sobre{border-top:1px solid var(--line)}
 .sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px}
-.sobre p{font-family:var(--serif);font-size:18px;margin:0 0 10px;max-width:60ch}
+.sobre p{color:var(--soft);font-family:var(--serif);font-size:18px;margin:0 0 10px;max-width:60ch}
 footer{background:var(--tinte);color:light-dark(#44545c,#b9c7cd);border-top:1px solid light-dark(#dfe5e8,transparent);padding:28px 0;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media(max-width:760px){.sobre{grid-template-columns:minmax(0,1fr)}}
@@ -614,6 +611,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </section>
 <style>
 .creditos{padding:18px 0;font-size:14px;color:var(--soft)}.creditos summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}.creditos ul{columns:3 280px;padding-left:18px;margin:6px 0 0}.creditos li{margin:0 0 6px;break-inside:avoid}
+/* Paletas propias: Proyectos en naranjos pastel, Idiomas en rojos y guindas claros, Sobre en granate y burdeo */
+#proyectos,body:has(#proyectos.activa) header nav{--acento:light-dark(#f59442,#ffab5e);--tinta-acento:#351800;--vt:light-dark(#ab4700,#ffb877);--line:light-dark(#f4cda3,#ffffff2e);--soft:light-dark(#5f4633,#f3dcc8)}
+#proyectos{background:light-dark(#ffefdd,#3a2110)}#proyectos h2,#proyectos h3{color:light-dark(#7a3300,#ffe6cc)}#proyectos .kicker{color:var(--vt)}#proyectos .proy:nth-child(even){background:light-dark(#ffddb8,#ffffff1f)}
+#idiomas,body:has(#idiomas.activa) header nav{--acento:light-dark(#c8102e,#ff8a9a);--tinta-acento:light-dark(#fff,#3a0610);--vt:light-dark(#a80f2b,#ffa9b5);--line:light-dark(#f2bcc4,#ffffff2e);--soft:light-dark(#633a42,#f3d5da)}
+#idiomas{background:light-dark(#fdebed,#37101a)}#idiomas h2{color:light-dark(#8a0f28,#ffdfe4)}#idiomas .kicker{color:var(--vt)}
+#idiomas .term{color:light-dark(#3f0914,#fff);background:light-dark(#fff6f7,#4b1622)}#idiomas .term:nth-child(2){background:light-dark(#fbd9de,#5f1b2a)}#idiomas .term:nth-child(3){background:light-dark(#f6bcc5,#742133)}#idiomas .term:nth-child(4){background:light-dark(#ef9dab,#8b283d)}
+#idiomas .term .zh{color:light-dark(#8a0f28,#ffc3cc)}#idiomas .term .py,#idiomas .term .es{color:light-dark(#4f1420,#ffe6ea);border-color:light-dark(#8a0f2833,#ffffff33)}
+#btnApp:not([aria-disabled=true]){background:var(--acento);color:var(--tinta-acento)}#btnApp[aria-disabled=true]{background:light-dark(#f6cfd5,#5f1b2a);color:var(--soft)}
+#sobre,body:has(#sobre.activa) header nav{--acento:light-dark(#7a1f38,#e58aa0);--tinta-acento:light-dark(#fff,#2b0a14);--vt:light-dark(#7a1f38,#f0a6b7);--line:light-dark(#dfc0c8,#ffffff2e);--soft:light-dark(#54303a,#ecd6db)}
+#sobre{background:light-dark(#f3e3e7,#2b0d16)}#sobre h2{color:light-dark(#6a142c,#f9dbe2)}#sobre .kicker{color:var(--vt)}
 </style>
 <details class="creditos wrap" id="creditos" hidden><summary>Créditos de las imágenes</summary><p>Fotografías de uso libre de Wikimedia Commons, recortadas para esta página. Son imágenes de referencia: no siempre muestran el hecho exacto de la noticia.</p><ul></ul></details>
 <footer><div class="wrap"><span><b data-nombre>Espacio 360</b> · <span id="anio"></span></span><span>Una mirada en 360 grados. Noticias desde el Maule hacia el mundo.</span><a href="articulos/">Todos los artículos</a><a href="acerca.html">Acerca de</a><a href="rss.xml">RSS</a></div></footer>
