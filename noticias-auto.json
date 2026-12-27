@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-27T04:26:11.299Z",
+ "actualizado": "2026-12-27T04:32:37.839Z",
  "noticias": [
+  {
+   "titulo": "Díaz-Canel asegura que no habrá \"rendición ni sorpresas\" en Cuba ante el peligro de agresión de EE.UU.",
+   "url": "https://actualidad-rt.com/actualidad/644804-diaz-canel-asegura-no-habra-rendicion-cuba",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T04:31:02.000Z",
+   "tema": "Internacional"
+  },
   {
    "titulo": "Exvocera de Zelenski: \"La industria siderúrgica de Ucrania prácticamente ha desaparecido\"",
    "url": "https://actualidad-rt.com/actualidad/644799-exvocera-zelenski-industria-siderurgica-ucrania-desaparecido",
@@ -44,11 +51,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "La UE advierte a Serbia que no \"tolerará\" sus lazos con Rusia y Belgrado responde",
-   "url": "https://actualidad-rt.com/actualidad/644773-ue-advierte-serbia-tolerara-lazos-rusia",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T02:30:45.000Z",
-   "tema": "Geopolítica y conflictos"
+   "titulo": "Claudio Orrego, gobernador de Santiago, por los tóxicos en el río Mapocho: “El dolor de todos es que nos contaminaron el alma de la ciudad”",
+   "url": "https://elpais.com/chile/2026-12-27/claudio-orrego-gobernador-de-santiago-por-los-toxicos-en-el-rio-mapocho-el-dolor-de-todos-es-que-nos-contaminaron-el-alma-de-la-ciudad.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T02:00:00.000Z",
+   "tema": "Chile"
   },
   {
    "titulo": "Polonia afirma que un posible dron ruso se estrelló en su territorio",
@@ -226,6 +233,13 @@
    "tema": "Economía"
   },
   {
+   "titulo": "Una acción militar en Cuba debe ser “aprobada por el Congreso”, dicen congresistas en EE UU",
+   "url": "https://elpais.com/us/2026-12-26/mas-voces-de-ambos-partidos-en-el-congreso-se-oponen-a-una-intervencion-militar-de-ee-uu-en-cuba.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T17:16:25.000Z",
+   "tema": "Internacional"
+  },
+  {
    "titulo": "Corea del Norte inaugura una estación turística de esquí",
    "url": "https://www.dw.com/es/corea-del-norte-inaugura-una-estaci%C3%B3n-tur%C3%ADstica-de-esqu%C3%AD/a-80298835",
    "medio": "DW Español",
@@ -321,20 +335,6 @@
    "url": "https://www.dw.com/es/ej%C3%A9rcito-de-sud%C3%A1n-denuncia-ataque-de-fuerzas-rebeldes-desde-etiop%C3%ADa/a-80297684",
    "medio": "DW Español",
    "fecha": "2026-12-26T10:23:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-   "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
-   "medio": "El País",
-   "fecha": "2026-12-26T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Una madre deportada, una hija en Florida y la amenaza de un ataque a Cuba",
-   "url": "https://elpais.com/us/migracion/2026-12-26/una-madre-deportada-una-hija-en-florida-y-la-amenaza-de-un-ataque-a-cuba.html",
-   "medio": "El País",
-   "fecha": "2026-12-26T09:30:00.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
