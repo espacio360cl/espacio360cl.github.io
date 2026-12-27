@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-27T16:45:34.361Z",
+ "actualizado": "2026-12-27T16:46:24.219Z",
  "noticias": [
+  {
+   "titulo": "El líder de Groenlandia rechazó hablar con Donald Trump en cuatro ocasiones",
+   "url": "https://actualidad-rt.com/actualidad/644878-lider-groenlandia-rechazo-conversar-donald-trump-cuatro-ocasiones",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T16:45:31.000Z",
+   "tema": "Internacional"
+  },
   {
    "titulo": "La histórica yakuza está por extinguirse en Japón ante una nueva amenaza mucho más inquietante",
    "url": "https://actualidad-rt.com/actualidad/644868-yakuza-extinguirse-japon-nueva-amenaza-inquientante",
@@ -65,13 +72,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Harry Potter logra el mayor debut de HBO en el Reino Unido desde el final de 'Juego de tronos'",
-   "url": "https://actualidad-rt.com/actualidad/644861-harry-potter-logra-mayor-debut-hbo-juego-tronos",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T15:05:51.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Israel mata a un comandante militar de Hezbolá en un ataque en Líbano y Beirut denuncia una escalada",
    "url": "https://www.france24.com/es/medio-oriente/20261227-israel-mata-a-un-comandante-militar-de-hezbol%C3%A1-en-un-ataque-en-l%C3%ADbano-y-beirut-denuncia-una-escalada",
    "medio": "France 24",
@@ -79,7 +79,7 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "EE. UU. despliega una veintena de aviones cisterna en Florida en medio de la tensión con Cuba",
+   "titulo": "En directo: EE. UU. despliega una veintena de aviones cisterna en Florida en medio de la tensión con Cuba",
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba",
    "medio": "France 24",
    "fecha": "2026-12-27T14:45:37.000Z",
