@@ -45,9 +45,9 @@ footer{background:var(--tinte);color:light-dark(#44545c,#d3dde1);font-size:15px;
 .compartir{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:24px 0 0;font-size:15px}
 .compartir a,.compartir button{font:inherit;font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:inherit;text-decoration:none;cursor:pointer}.compartir a:hover,.compartir button:hover{border-color:var(--acento)}
 .anuncio{margin:28px 0 0}.anuncio a{display:flex;gap:16px;align-items:center;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card)}.anuncio img{width:96px;height:96px;object-fit:contain;flex:none}.anuncio small{display:block;font-size:12px;color:var(--soft)}.anuncio b{display:block;font-size:18px;line-height:1.2}.anuncio em{display:block;font-style:normal;color:var(--soft);font-size:15px;margin-top:4px}
-/* Barra azul Shazam: logo blanco con ojo zafiro y pestañas con forma de teja (igual en diurno y oscuro) */
+/* Barra azul Shazam: logo y ojo blancos y pestañas con forma de teja (igual en diurno y oscuro) */
 header{background:linear-gradient(#0088ff,#0074ea);color:#fff;border-bottom:1px solid #082567}
-.marca .lg::before{background:#082567}.marca .lg::after{background:#fff}
+.marca .lg::before{background:#fff;-webkit-mask-image:url(marca/logo-ojo-barra.svg);mask-image:url(marca/logo-ojo-barra.svg)}.marca .lg::after{background:#fff}
 header nav{align-self:stretch;gap:0;padding:0 2px}
 header nav a,header nav a[aria-current]{display:flex;align-items:center;flex:none;height:52px;padding:0 12px;margin-left:-1.5px;border:1.5px solid #ffffffb8;border-top:0;border-radius:0 0 17px 17px;background:linear-gradient(#0079ec,#0068d6);color:#fff;font-weight:700;box-shadow:none;white-space:nowrap}
 header nav a:hover{background:#0057b8;color:#fff}

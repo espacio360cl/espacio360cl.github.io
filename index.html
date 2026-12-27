@@ -93,9 +93,9 @@ section.entra{animation:entra .42s cubic-bezier(.2,.7,.2,1)}
 h2 a.abre{text-decoration:none}h2 a.abre:hover{color:var(--vt)}h2 a.abre::after{content:" ›";color:var(--vt);font-weight:700}
 body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:none}
 @media(max-width:760px){header .wrap{height:auto;flex-wrap:wrap;padding-top:8px;gap:0 8px}header nav{order:3;flex:0 0 100%;scrollbar-width:none}header nav::-webkit-scrollbar{display:none}.marca{margin-right:auto}html{scroll-padding-top:116px}#radio{max-height:calc(100vh - 128px)!important}}
-/* Barra azul Shazam: logo blanco con ojo zafiro y pestañas con forma de teja (igual en diurno y oscuro) */
+/* Barra azul Shazam: logo y ojo blancos y pestañas con forma de teja (igual en diurno y oscuro) */
 header{background:linear-gradient(#0088ff,#0074ea);color:#fff;border-bottom:1px solid #082567}
-.marca .lg::before{background:#082567}.marca .lg::after{background:#fff}
+.marca .lg::before{background:#fff;-webkit-mask-image:url(marca/logo-ojo-barra.svg);mask-image:url(marca/logo-ojo-barra.svg)}.marca .lg::after{background:#fff}
 header nav{align-self:stretch;gap:0;padding:0 2px}
 header nav a,header nav a[aria-current]{display:flex;align-items:center;flex:none;height:52px;padding:0 12px;margin-left:-1.5px;border:1.5px solid #ffffffb8;border-top:0;border-radius:0 0 17px 17px;background:linear-gradient(#0079ec,#0068d6);color:#fff;font-weight:700;box-shadow:none;white-space:nowrap}
 header nav a:hover{background:#0057b8;color:#fff}
