@@ -1,6 +1,30 @@
 {
- "revisado": "2026-12-27T16:48:49.976Z",
+ "revisado": "2026-12-27T16:49:58.253Z",
  "fuentes": [
+  {
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "ok": true,
+   "titulares": 11
+  },
+  {
+   "medio": "Sonar FM",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
+   "ok": true,
+   "titulares": 15
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+   "ok": true,
+   "titulares": 23
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
+   "ok": true,
+   "titulares": 27
+  },
   {
    "medio": "BBC News Mundo",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
@@ -15,24 +39,6 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
-   "ok": true,
-   "titulares": 23
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
-   "ok": true,
-   "titulares": 39
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
-   "ok": true,
-   "titulares": 27
-  },
-  {
-   "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
    "ok": true,
    "titulares": 22
@@ -44,22 +50,16 @@
    "titulares": 98
   },
   {
-   "medio": "Sonar FM",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
    "ok": true,
-   "titulares": 15
-  },
-  {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
-   "ok": true,
-   "titulares": 11
+   "titulares": 39
   },
   {
    "medio": "RT en Español",
    "url": "https://actualidad-rt.com/feeds/all.rss",
-   "ok": true,
-   "titulares": 10
+   "ok": false,
+   "error": "fetch failed"
   }
  ]
 }
