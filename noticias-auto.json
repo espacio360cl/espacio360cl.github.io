@@ -1,19 +1,159 @@
 {
- "actualizado": "2026-12-27T16:49:58.252Z",
+ "actualizado": "2026-12-27T22:49:26.303Z",
  "noticias": [
   {
-   "titulo": "El líder de Groenlandia rechazó hablar con Donald Trump en cuatro ocasiones",
-   "url": "https://actualidad-rt.com/actualidad/644878-lider-groenlandia-rechazo-conversar-donald-trump-cuatro-ocasiones",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T16:45:31.000Z",
+   "titulo": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia",
+   "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T22:36:07.000Z",
    "tema": "Internacional"
   },
   {
-   "titulo": "La histórica yakuza está por extinguirse en Japón ante una nueva amenaza mucho más inquietante",
-   "url": "https://actualidad-rt.com/actualidad/644868-yakuza-extinguirse-japon-nueva-amenaza-inquientante",
+   "titulo": "Díaz-Canel agradece las muestras de solidaridad internacional frente a las amenazas de agresión militar",
+   "url": "https://actualidad-rt.com/actualidad/644894-diaz-canel-agradece-muestras-solidaridad",
    "medio": "RT en Español",
-   "fecha": "2026-12-27T16:35:05.000Z",
+   "fecha": "2026-12-27T22:22:32.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Trump dice que no firmará la ley que restringe la exportación de chips, pero tampoco impedirá que entre en vigor",
+   "url": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T22:15:19.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+   "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T21:47:58.000Z",
    "tema": "Internacional"
+  },
+  {
+   "titulo": "\"Tenemos la oportunidad de liberar a Cuba\": Trump a 'Fox' en plena tensión con La Habana",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-27T21:37:41.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Trump rechaza una nueva ley que busca restringir las exportaciones de chips de IA a China",
+   "url": "https://actualidad-rt.com/actualidad/644898-trump-rechaza-ley-exportaciones-chips-china",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T21:35:51.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Estados Unidos moviliza más de 20 aeronaves cerca de Cuba y aumenta la tensión en el Caribe",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe",
+   "medio": "France 24",
+   "fecha": "2026-12-27T21:18:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Díaz-Canel: \"No queremos la guerra, pero no la tememos y defenderemos nuestra soberanía\"",
+   "url": "https://actualidad-rt.com/actualidad/644892-diaz-canel-queremos-guerra-tememos",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T21:14:51.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Trump comenta el ataque de Israel que eliminó al jefe del Estado Mayor de Hezbolá en el Líbano",
+   "url": "https://actualidad-rt.com/actualidad/644896-trump-comenta-ataque-israel-elimino",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T20:57:30.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Trump: Los iraníes son \"poco fiables\" en este momento",
+   "url": "https://actualidad-rt.com/actualidad/644897-trump-iranies-son-fiables",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T20:56:08.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Trump anuncia una prohibición de transferencias de dinero a Somalia en una nueva ofensiva contra inmigrantes de ese país",
+   "url": "https://elpais.com/us/migracion/2026-12-27/trump-anuncia-una-prohibicion-de-transferencias-de-dinero-a-somalia-en-una-nueva-ofensiva-contra-inmigrantes-de-ese-pais.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T20:23:43.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Al menos 21 muertos en Camerún en estampida previa a un concierto",
+   "url": "https://www.dw.com/es/al-menos-21-muertos-en-camer%C3%BAn-en-estampida-previa-a-un-concierto/a-80301962",
+   "medio": "DW Español",
+   "fecha": "2026-12-27T19:30:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "La advertencia de los hutíes a Riad tras sus 4 nuevos ataques contra objetivos sauditas",
+   "url": "https://actualidad-rt.com/actualidad/644890-advertencia-huties-riad",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T19:21:23.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Los hutíes anuncian los resultados de 4 nuevas operaciones contra objetivos estratégicos en Arabia Saudita",
+   "url": "https://actualidad-rt.com/actualidad/644889-huties-anuncian-resultados-4-nuevas-operaciones",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T19:19:05.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Tercer sábado de violentas manifestaciones en Israel contra el Gobierno de Eisenkot",
+   "url": "https://www.france24.com/es/video/20261227-tercer-s%C3%A1bado-de-violentas-manifestaciones-en-israel-contra-el-gobierno-de-eisenkot",
+   "medio": "France 24",
+   "fecha": "2026-12-27T19:06:22.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Informe desde Tokio: Japón aprueba presupuesto récord para defensa",
+   "url": "https://www.france24.com/es/video/20261227-informe-desde-tokio-jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-para-defensa",
+   "medio": "France 24",
+   "fecha": "2026-12-27T19:03:35.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "¿Qué implican los nuevos ataques de Israel contra Líbano bajo el nuevo Gobierno de Eisenkot?",
+   "url": "https://www.france24.com/es/video/20261227-qu%C3%A9-implican-los-nuevos-ataques-de-israel-contra-l%C3%ADbano-bajo-el-nuevo-gobierno-de-eisenkot",
+   "medio": "France 24",
+   "fecha": "2026-12-27T18:54:26.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Trump: \"Irán dice que su actividad nuclear es 'más fuerte que antes'. ¿De qué se trata todo esto?\"",
+   "url": "https://actualidad-rt.com/actualidad/644887-trump-iran-dice-actividad-nuclear-mas-fuerte-antes-de-que-se-trata",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T18:36:06.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
+   "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T18:33:43.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Crecen las voces de rechazo a una intervención militar de Estados Unidos en Cuba",
+   "url": "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T18:18:03.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El Consejo electoral de Haití anuncia el listado de los candidatos aceptados para las presidenciales",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-el-consejo-electoral-de-hait%C3%AD-anuncia-el-listado-de-los-candidatos-aceptados-para-las-presidenciales",
+   "medio": "France 24",
+   "fecha": "2026-12-27T17:51:10.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
+   "url": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-27T17:17:13.000Z",
+   "tema": "Tecnología"
   },
   {
    "titulo": "AfD no está solo: ¿cuáles son los partidos de ultraderecha en Europa?",
@@ -37,24 +177,10 @@
    "tema": "Ciencia"
   },
   {
-   "titulo": "Piloto brasileño de MotoGP conduce ebrio y choca 6 autos en España",
-   "url": "https://actualidad-rt.com/actualidad/644874-piloto-motogp-conducir-ebrio-chocar-autos-espana",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T16:21:18.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Israel retoma ataques contra Líbano y mata a jefe del Estado Mayor de Hezbolá",
    "url": "https://www.france24.com/es/video/20261227-israel-retoma-ataques-contra-l%C3%ADbano-y-mata-a-jefe-del-estado-mayor-de-hezbol%C3%A1",
    "medio": "France 24",
    "fecha": "2026-12-27T16:17:41.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "\"Una forma de locura\": Irán carga contra Israel por bombardear el Líbano",
-   "url": "https://actualidad-rt.com/actualidad/644871-forma-locura-iran-carga-israel",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T15:55:42.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -72,25 +198,11 @@
    "tema": "Tecnología"
   },
   {
-   "titulo": "Alertan sobre las peligrosas bacterias que los soldados ucranianos llevan a Europa",
-   "url": "https://actualidad-rt.com/actualidad/644859-alertan-peligrosas-bacterias-soldados-ucranianos",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T15:23:12.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Israel mata a un comandante militar de Hezbolá en un ataque en Líbano y Beirut denuncia una escalada",
    "url": "https://www.france24.com/es/medio-oriente/20261227-israel-mata-a-un-comandante-militar-de-hezbol%C3%A1-en-un-ataque-en-l%C3%ADbano-y-beirut-denuncia-una-escalada",
    "medio": "France 24",
    "fecha": "2026-12-27T15:02:49.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "En directo: EE. UU. despliega una veintena de aviones cisterna en Florida en medio de la tensión con Cuba",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-27T14:45:37.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Netanyahu llama a mantener las protestas contra el Gobierno israelí, que promete tolerancia cero ante la violencia",
@@ -156,25 +268,11 @@
    "tema": "Política"
   },
   {
-   "titulo": "Una amenaza por Navidad para el periodista Indalecio Benítez",
-   "url": "https://elpais.com/mexico/2026-12-27/una-amenaza-por-navidad-para-el-periodista-indalecio-benitez.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Un ‘tsunami azul’ gracias a los latinos",
    "url": "https://elpais.com/us/2026-12-27/un-tsunami-azul-gracias-a-los-latinos.html",
    "medio": "El País",
    "fecha": "2026-12-27T09:30:00.000Z",
    "tema": "Política"
-  },
-  {
-   "titulo": "2026 es el año más caluroso en México de lo que llevas de vida (pero el más fresco del resto)",
-   "url": "https://elpais.com/mexico/2026-12-27/2026-es-el-ano-mas-caluroso-en-mexico-de-lo-que-llevas-de-vida-pero-el-mas-fresco-del-resto.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T09:30:00.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Primíparos, influenciadores y títulos falsos: culmina el primer semestre de un Congreso que prioriza el espectáculo en redes frente al debate",
@@ -219,13 +317,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
-   "url": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:01.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
    "url": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
    "medio": "El País",
@@ -240,32 +331,11 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "El incendio mortal del bar de Crans-Montana, un desgarro que perdura un año después",
-   "url": "https://elpais.com/internacional/2026-12-27/el-incendio-mortal-del-bar-de-crans-montana-un-desgarro-que-perdura-un-ano-despues.html",
+   "titulo": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
+   "url": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
    "medio": "El País",
    "fecha": "2026-12-27T04:45:01.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
-   "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:01.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "La Cámara de los Lores británica, un anacronismo con diez siglos de historia y un objetivo: frenar la revolución",
-   "url": "https://elpais.com/internacional/2026-12-27/la-camara-de-los-lores-britanica-un-anacronismo-con-diez-siglos-de-historia-y-un-objetivo-frenar-la-revolucion.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:01.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
-   "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:00.000Z",
-   "tema": "Tecnología"
+   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Polonia afirma que un posible dron ruso se estrelló en su territorio",
@@ -275,7 +345,7 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "¿Retórica, mayor presión o intervención?: las opciones de Trump frente a Cuba",
+   "titulo": "Las opciones de Trump frente a Cuba: ¿retórica, mayor presión o intervención?",
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ret%C3%B3rica-mayor-presi%C3%B3n-o-intervenci%C3%B3n-las-opciones-de-trump-frente-a-cuba",
    "medio": "France 24",
    "fecha": "2026-12-27T01:35:18.000Z",
@@ -287,48 +357,6 @@
    "medio": "France 24",
    "fecha": "2026-12-27T01:31:39.000Z",
    "tema": "Política"
-  },
-  {
-   "titulo": "Israel ataca al jefe del Estado Mayor de Hezbolá cerca de Beirut",
-   "url": "https://www.france24.com/es/video/20261227-israel-ataca-al-jefe-del-estado-mayor-de-hezbol%C3%A1-cerca-de-beirut",
-   "medio": "France 24",
-   "fecha": "2026-12-27T01:29:30.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Vuelos suspendidos en Beirut tras bloqueos de vías por Hezbolá",
-   "url": "https://www.dw.com/es/vuelos-suspendidos-en-beirut-tras-bloqueos-de-v%C3%ADas-por-hezbol%C3%A1/a-80299513",
-   "medio": "DW Español",
-   "fecha": "2026-12-27T01:09:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "En imágenes: muerte y devastación por las lluvias en Esmeraldas, norte de Ecuador",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-en-im%C3%A1genes-muerte-y-devastaci%C3%B3n-por-las-lluvias-en-esmeraldas-norte-de-ecuador",
-   "medio": "France 24",
-   "fecha": "2026-12-27T01:06:39.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Simpatizantes de Hezbolá retoman las protestas y bloquean la vía al aeropuerto de Beirut",
-   "url": "https://www.france24.com/es/medio-oriente/20261226-simpatizantes-de-hezbol%C3%A1-retoman-las-protestas-y-bloquean-la-v%C3%ADa-al-aeropuerto-de-beirut",
-   "medio": "France 24",
-   "fecha": "2026-12-26T23:05:19.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Israel asegura haber atacado al jefe del Estado Mayor de Hezbolá en un bombardeo cerca de Beirut",
-   "url": "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut",
-   "medio": "France 24",
-   "fecha": "2026-12-26T20:56:40.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Cuba, bajo presión: ¿qué significan los movimientos militares de EE. UU.?",
-   "url": "https://www.france24.com/es/video/20261226-cuba-bajo-presi%C3%B3n-qu%C3%A9-significan-los-movimientos-militares-de-ee-uu",
-   "medio": "France 24",
-   "fecha": "2026-12-26T20:20:31.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
@@ -393,35 +421,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-25T12:03:36.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
-   "url": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-25T04:58:43.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
-   "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-24T23:59:07.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\"",
-   "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-24T21:30:13.000Z",
-   "tema": "Ciencia"
-  },
-  {
-   "titulo": "Derrame Los Bronces: Exdirectora del SEA explica sanciones y delitos ambientales | Sonar Informativo",
-   "url": "https://www.youtube.com/watch?v=ZpfcgA52ArQ",
-   "medio": "Sonar FM",
-   "fecha": "2026-12-24T11:45:20.000Z",
-   "tema": "Medio ambiente",
-   "video": true
   }
  ]
 }
