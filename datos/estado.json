@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-27T23:03:58.961Z",
+ "revisado": "2026-12-27T23:08:11.790Z",
  "fuentes": [
   {
    "medio": "France 24",
@@ -15,12 +15,6 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
-   "ok": true,
-   "titulares": 27
-  },
-  {
-   "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
    "ok": true,
    "titulares": 23
@@ -33,15 +27,9 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
    "ok": true,
-   "titulares": 39
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
-   "ok": true,
-   "titulares": 98
+   "titulares": 27
   },
   {
    "medio": "Sonar FM",
@@ -54,6 +42,18 @@
    "url": "https://actualidad-rt.com/feeds/all.rss",
    "ok": true,
    "titulares": 10
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+   "ok": true,
+   "titulares": 39
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "ok": true,
+   "titulares": 98
   },
   {
    "medio": "DW Español",
