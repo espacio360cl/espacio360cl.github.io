@@ -193,5 +193,45 @@
     "url": "https://www.cyfronet.pl/en/news/2026/inauguracja-gaia-ai-factory"
    }
   ]
+ },
+ "VN": {
+  "titulo": "Vietnam: su mayor crecimiento en treinta años, cada vez más apoyado en el crédito",
+  "fecha": "2026-12-26",
+  "imagen": "chips",
+  "resumen": "El Banco Mundial espera que Vietnam crezca 9,2 % en 2026, su ritmo más rápido en tres décadas. Lo empujan la electrónica, la inversión extranjera y el turismo. La otra cara es una economía que depende cada vez más de las importaciones y del crédito.",
+  "sectores": [
+   {
+    "d": "El Banco Mundial destaca su lugar en las cadenas de la electrónica, en pleno auge de la inversión en inteligencia artificial. Cerca de la mitad de los teléfonos y tabletas Galaxy de Samsung se fabrica en Vietnam, según TrendForce.",
+    "t": "Electrónica"
+   },
+   {
+    "d": "Los proyectos registrados sumaban 58.110 millones de dólares a fines de noviembre, 72,5 % más que un año antes. Lo efectivamente invertido fue menos: 26.800 millones, con un alza de 13,6 %. Son datos de VietnamPlus, un medio estatal.",
+    "t": "Inversión extranjera"
+   },
+   {
+    "d": "Llegaron unos 21,5 millones de visitantes extranjeros en los primeros once meses de 2026, un 12,6 % más, según VietnamPlus.",
+    "t": "Turismo"
+   }
+  ],
+  "ciencia": "En enero de 2026, el grupo Viettel, ligado a las fuerzas armadas, empezó a construir la primera fábrica de chips del país. Estará en el parque tecnológico de Hoa Lac, en un terreno de 27 hectáreas, y espera hacer pruebas de producción hacia fines de 2027, según TrendForce. La meta del gobierno para 2030 es tener cien empresas de diseño de chips. El mismo medio menciona dos obstáculos: faltan especialistas y el suministro eléctrico no siempre es estable.",
+  "riesgos": "El Banco Mundial advierte que el crecimiento se apoya cada vez más en importaciones y crédito, con presión sobre los precios y sobre la liquidez de los bancos. Entre enero y septiembre, las exportaciones de las empresas extranjeras crecieron cuatro veces más rápido que las de las locales. También le afectarían un freno de la inversión en inteligencia artificial, más barreras al comercio y los eventos climáticos. El Banco Asiático de Desarrollo agrega la incertidumbre por la política comercial de Estados Unidos, según VnExpress. Para 2027, el Banco Mundial espera un avance menor, de 8,6 %.",
+  "fuentes": [
+   {
+    "t": "Banco Mundial (9 dic 2026)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/viet-nam-set-for-fastest-growth-in-three-decades-wb"
+   },
+   {
+    "t": "VnExpress International (9 dic 2026)",
+    "url": "https://e.vnexpress.net/news/business/economy/world-bank-adb-lift-vietnam-s-2026-gdp-growth-forecasts-to-9-or-higher-5154295.html"
+   },
+   {
+    "t": "VietnamPlus, medio estatal (21 dic 2026)",
+    "url": "https://en.vietnamplus.vn/vietnams-2026-economic-performance-lays-foundation-for-double-digit-growth-in-2027-post357532.vnp"
+   },
+   {
+    "t": "TrendForce (22 ene 2026)",
+    "url": "https://www.trendforce.com/news/2026/01/22/news-vietnam-breaks-ground-on-first-domestic-chip-plant-reportedly-aims-trial-production-by-2027/"
+   }
+  ]
  }
 }

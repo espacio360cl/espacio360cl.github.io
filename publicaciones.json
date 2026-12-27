@@ -1,5 +1,78 @@
 [
   {
+    "id": "incendios-forestales-maule-2026-2027",
+    "imagen": "incendio",
+    "cat": "Maule",
+    "tambien": [
+      "Chile",
+      "Medio ambiente"
+    ],
+    "fecha": "2026-12-26",
+    "titulo": "Incendios forestales en el Maule: cómo viene la temporada 2026-2027 y qué está prohibido",
+    "resumen": "La temporada partió con menos incendios que la anterior, después de una primavera lluviosa. Pero el pasto que creció preocupa a las autoridades. Las quemas están prohibidas desde el 16 de noviembre.",
+    "cuerpo": [
+      "La temporada de incendios forestales partió más tranquila que la anterior en el Maule. Al 25 de noviembre iban 24 incendios en la región, contra 135 en la misma fecha del año pasado, según informó VLN Radio con datos de Conaf. La superficie quemada era de 43 hectáreas, contra 245. Después los números subieron: el 7 de diciembre, Diario Talca citaba datos de Conaf que ya hablaban de 41 incendios y 125,7 hectáreas, aunque la nota no dice de forma expresa que sean solo del Maule. Es el balance más reciente que encontramos.",
+      "El incendio más grande hasta esa fecha fue en Pencahue. Empezó el sábado 5 de diciembre en el sector rural de Botalcura y quemó 50 hectáreas de bosques y plantaciones, según Diario Talca. El medio indica que la causa sería una falla del tendido eléctrico, en medio de un viento fuerte. Trabajaron cinco brigadas de Conaf, helicópteros, aviones y bomberos. El avance del fuego se detuvo al día siguiente.",
+      "¿Por qué preocupa, si hay menos incendios? Por el pasto. El secretario regional de Agricultura, Alejandro Muñoz, explicó en agosto que las lluvias del invierno harían crecer mucho pasto, y que eso es un factor de riesgo, según El Regional. Marcelo Rodríguez, director regional subrogante de Conaf, atribuyó la baja a la primavera lluviosa y advirtió que la temporada puede ser muy compleja, según VLN Radio. La temporada pasada dejó 698 incendios y 11.883 hectáreas quemadas en el Maule, de acuerdo con Diario Talca.",
+      "Desde el 16 de noviembre están prohibidas todas las quemas en la región. Hacerlas es ilegal y puede traer multas y sanciones penales, según Diario Talca. El riesgo no está solo en el campo: el mismo diario informó que en San Javier un hombre fue formalizado, es decir, está siendo investigado, porque un asado terminó en un incendio de 15.000 metros cuadrados de pastizal. Entre los consejos para el campo que recoge VLN Radio están limpiar la vegetación alrededor de la maquinaria, tener agua a mano y evitar equipos que lancen chispas en las horas de calor. Ante humo o fuego, los teléfonos de emergencia son el 130 de Conaf y el 132 de Bomberos.",
+      "En clave de análisis, menos incendios no significa menos peligro. La temporada pasada lo mostró: hubo 21 % menos incendios que en la anterior, pero se quemó 128 % más superficie. Influyeron sobre todo dos incendios causados por rayos en la cordillera de Linares, según Diario Talca. Aun así, Conaf Maule señala que la causa principal es la negligencia de las personas, según El Regional. Eso quiere decir que buena parte se puede evitar. Hacia adelante hay que mirar tres cosas: los días de calor extremo, el viento y el pasto que se va secando."
+    ],
+    "fuentes": [
+      {
+        "t": "Diario Talca, incendio en Pencahue y balance (7 dic 2026)",
+        "url": "https://diariotalca.cl/conaf-declaro-contenido-el-incendio-forestal-mas-destructivo-de-la-actual-temporada-2026-2027/"
+      },
+      {
+        "t": "VLN Radio (25 nov 2026)",
+        "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/11/25/autoridades-del-maule-llaman-a-agricultores-a-extremar-cuidados-por-alza-de-temperaturas-y-riesgo-de-incendios/"
+      },
+      {
+        "t": "Diario Talca, campaña de prevención (21 nov 2026)",
+        "url": "https://diariotalca.cl/juntos-pongamos-un-alto-al-fuego-refuerzan-prevencion-contra-incendios-forestales-para-la-temporada-2026-2027/"
+      },
+      {
+        "t": "El Regional (18 ago 2026)",
+        "url": "https://www.elregional.cl/?p=15222"
+      }
+    ]
+  },
+  {
+    "id": "precio-cobre-2027-chile",
+    "imagen": "cobre-camiones",
+    "cat": "Economía y comercio exterior",
+    "tambien": [
+      "Chile"
+    ],
+    "fecha": "2026-12-26",
+    "titulo": "Precio del cobre: por qué bajó y qué significa para Chile en 2027",
+    "resumen": "La libra valía 5,39 dólares el 24 de diciembre, después de promediar más de 6 en octubre. Cochilco espera que Chile produzca un poco más en 2027. Para el Estado, cada centavo cuenta.",
+    "cuerpo": [
+      "El cobre cierra el año más barato que hace unos meses. El 24 de diciembre la libra valía 5,39 dólares, según el dato de Cochilco que muestran los indicadores de este sitio. En octubre promediaba 6,14 dólares, según Guía Minera de Chile. Aun así, 2026 fue un año de precios altos. Hasta la tercera semana de noviembre el promedio era de 6,15 dólares, 39 % más que en el mismo período de 2025, de acuerdo con el mismo medio.",
+      "La caída más fuerte que muestran las notas consultadas fue en noviembre. En la semana del 16 al 20 la libra perdió 10,13 % y quedó en 5,55 dólares, informó Guía Minera. El medio da varias razones: el temor a nuevas alzas de tasas en Estados Unidos, un dólar fuerte en el mundo, las dudas sobre el negocio de la inteligencia artificial y sus centros de datos, y una industria china que crece más lento.",
+      "Además, Chile está produciendo menos. Cochilco, la comisión estatal del cobre, estimó a fines de octubre que el país terminará 2026 con 4,94 millones de toneladas, una baja de 8,4 %. Las causas son minerales con menos cobre, mantenciones e interrupciones. Escondida, Codelco y Spence explican la mayor parte de la caída. Para 2027 espera 5,08 millones de toneladas, un 3 % más. También proyecta un precio promedio de 5,95 dólares, algo menor que los 6,18 que calculó para 2026. Hay que tener un cuidado: esa proyección se publicó antes de la caída de noviembre.",
+      "¿Por qué importa? Porque el cobre ayuda a financiar al Estado. Guía Minera cita estimaciones de mercado basadas en parámetros de la Dirección de Presupuestos: cada centavo de dólar que cambia el precio promedio del año mueve entre 35 y 50 millones de dólares de ingresos fiscales. No es una cifra oficial, pero ayuda a entender el tamaño del asunto.",
+      "En clave de análisis, el precio del 24 de diciembre está 56 centavos por debajo del promedio que Cochilco espera para 2027. Si se quedara ahí todo el año, y con esa misma regla, el Fisco recibiría entre unos 2.000 y 2.800 millones de dólares menos que con el precio proyectado. Es un cálculo simple de este sitio, no un pronóstico, porque el precio cambia todos los días. También puede subir: Cochilco ve para 2027 un excedente mundial pequeño, de 0,8 % del consumo, que un problema en las minas o una mayor demanda podría borrar. Hacia adelante conviene mirar las tasas en Estados Unidos, la demanda de China y si las minas chilenas recuperan producción."
+    ],
+    "fuentes": [
+      {
+        "t": "Cochilco, organismo estatal (30 oct 2026)",
+        "url": "https://www.cochilco.cl/web/cochilco-eleva-proyeccion-del-precio-del-cobre-a-us595-para-2027/"
+      },
+      {
+        "t": "Guía Minera de Chile, caída del cobre (23 nov 2026)",
+        "url": "https://www.guiaminera.cl/el-cobre-se-desploma-un-1013-semanal-y-enciende-alertas-en-el-fisco-tras-perder-el-piso-de-los-us-6/"
+      },
+      {
+        "t": "Guía Minera de Chile, proyecciones (2 nov 2026)",
+        "url": "https://www.guiaminera.cl/cochilco-proyecta-complejo-mercado-del-cobre-para-2026-2027-el-precio-promediara-us618-este-ano-pero-descendera-a-us595-por-libra-el-proximo/"
+      },
+      {
+        "t": "Mindicador, que replica el dato diario de Cochilco (24 dic 2026)",
+        "url": "https://mindicador.cl/"
+      }
+    ]
+  },
+  {
     "id": "contaminacion-rio-mapocho-que-se-sabe",
     "imagen": "mapocho-providencia",
     "cat": "Medio ambiente",
