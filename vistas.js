@@ -43,6 +43,7 @@
       if (si) { a.setAttribute("aria-current", "page"); const n = a.parentElement; n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }
       else a.removeAttribute("aria-current");
     }
+    dispatchEvent(new CustomEvent("vista", { detail: id }));
     document.title = casa ? titulo : `${nombre[id]} · Espacio 360`;
     if (casa) scrollTo({ top: y || 0, behavior: "instant" });
     else if (el !== s) el.scrollIntoView({ behavior: "instant" });
