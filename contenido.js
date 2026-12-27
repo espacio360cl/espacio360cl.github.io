@@ -2,6 +2,7 @@
 //  ARTÍCULOS — cada bloque { ... } es un artículo.
 //  Para publicar uno nuevo, copia un bloque, cambia el id y los textos,
 //  y ponlo al principio de la lista (los más nuevos van arriba).
+//  "cat" es la categoría principal; "tambien", las otras pestañas donde aparece.
 //  "cuerpo" es una lista de párrafos. "fuentes" es opcional.
 // =====================================================================
 
@@ -26,6 +27,7 @@ window.PUBLICACIONES = [
     id: "conflictos-cinco-preguntas",
     imagen: "naciones-unidas",
     cat: "Geopolítica y conflictos",
+    tambien: ["Análisis internacional", "Ciencia política"],
     fecha: "2026-12-20",
     titulo: "Cómo leer un conflicto internacional en cinco preguntas",
     resumen: "Un método breve para analizar cualquier conflicto sin perderse en el ruido diario de las noticias.",
@@ -40,6 +42,7 @@ window.PUBLICACIONES = [
     id: "balanza-comercial",
     imagen: "puerto",
     cat: "Economía y comercio exterior",
+    tambien: ["Maule", "Chile"],
     fecha: "2026-12-20",
     titulo: "Balanza comercial: qué mide y por qué importa a una región exportadora",
     resumen: "Superávit y déficit no son buenos o malos por sí solos: lo que importa es qué se vende, qué se compra y cómo se financia.",
@@ -66,6 +69,7 @@ window.PUBLICACIONES = [
     id: "maule-provincias-comunas",
     imagen: "rio-maule",
     cat: "Maule",
+    tambien: ["Chile", "Ciencia política"],
     fecha: "2026-12-20",
     titulo: "La Región del Maule: cuatro provincias y treinta comunas",
     resumen: "Cómo se organiza la región en provincias, distritos electorales y circunscripción senatorial.",
@@ -92,6 +96,7 @@ window.PUBLICACIONES = [
     id: "izquierda-derecha",
     imagen: "asamblea-francesa",
     cat: "Filosofía política",
+    tambien: ["Ciencia política"],
     fecha: "2026-12-20",
     titulo: "Izquierda y derecha: de dónde viene la distinción",
     resumen: "Del orden de los asientos en la Asamblea francesa de 1789 al criterio de la igualdad que propuso Norberto Bobbio.",

@@ -90,8 +90,8 @@ body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:non
     <nav class="scroll" aria-label="Secciones">
       <a href="#titulares">Titulares</a>
       <a href="#articulos">Artículos</a>
-      <a href="#datos">Datos</a>
       <a href="#mapas">Mapas</a>
+      <a href="#datos">Datos</a>
       <a href="#podcast">Podcast</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#idiomas">Idiomas</a>
@@ -258,69 +258,6 @@ body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:non
 </section>
 
 <style>
-#datos .sub{font-family:var(--serif);color:var(--soft);max-width:62ch;margin:12px 0 0;font-size:17px}
-.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:26px 0}
-.cifra{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-.cifra b{display:block;font-size:clamp(30px,3.6vw,40px);font-weight:800;line-height:1.05;letter-spacing:-.01em}
-.cifra span{display:block;font-size:15px;margin-top:6px}
-.cifra small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
-.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:start}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.panel h3{font-size:21px;margin-bottom:4px}
-.panel .ayuda{font-size:14px;color:var(--soft);margin:0 0 14px}
-.fila{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;align-items:center;margin:7px 0;font-size:15px}
-.fila .bar{height:22px;display:flex;align-items:center}
-.fila .bar i{display:block;height:100%;border-radius:0 4px 4px 0;min-width:2px}
-.fila .bar em{font-style:normal;font-size:14px;margin-left:8px;white-space:nowrap;color:var(--ink)}
-.fila.btn-fila{cursor:pointer;border-radius:6px}.fila.btn-fila:hover{background:light-dark(#eef1f2,#1c2b33)}
-#barCom{max-height:560px;overflow-y:auto;padding-right:6px}
-.orden{display:flex;gap:8px;margin-bottom:10px}
-.orden button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
-.orden button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-#indic{margin-top:18px}
-.ind{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}
-.ind h4{grid-column:1/-1;margin:12px 0 0;font-size:15px;color:var(--soft);font-weight:700}
-.icard{border:1px solid var(--line);border-radius:12px;padding:14px}
-.icard .n{font-size:14px;font-weight:700}
-.icard .v{font-size:28px;font-weight:800;margin-top:4px;line-height:1.1}
-.icard .u,.icard .f{font-size:13px;color:var(--soft)}
-.icard svg{width:100%;height:30px;display:block;margin:6px 0}
-.icard svg polyline{fill:none;stroke:var(--vt);stroke-width:2}
-.fuentes{font-size:14px;color:var(--soft);margin-top:16px;max-width:90ch}
-@media(max-width:900px){.dgrid{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="datos">
-  <div class="wrap">
-    <p class="kicker">Datos del Maule · Censo 2024</p>
-    <h2>Talca reúne a uno de cada cinco habitantes del Maule</h2>
-    <p class="sub">La región tiene 1.123.008 habitantes, repartidos en 30 comunas muy desiguales: Talca, Curicó y Linares concentran el 43,5 % de la población, y ocho comunas tienen menos de 10.000 habitantes.</p>
-    <div class="cifras" id="cifras"></div>
-    <div class="dgrid">
-      <div class="panel">
-        <h3>Población por provincia</h3>
-        <p class="ayuda">Habitantes y porcentaje del total regional</p>
-        <div id="barProv"></div>
-      </div>
-      <div class="panel">
-        <h3>Las 30 comunas</h3>
-        <p class="ayuda">Toca una comuna para verla en el mapa. El color indica su provincia.</p>
-        <div class="orden" role="group" aria-label="Ordenar comunas por">
-          <button aria-pressed="true" data-orden="pob">Población</button>
-          <button aria-pressed="false" data-orden="den">Habitantes por km²</button>
-        </div>
-        <div id="barCom"></div>
-      </div>
-    </div>
-    <div class="panel" id="indic">
-      <h3>Indicadores al día</h3>
-      <p class="ayuda" id="indAyuda"></p>
-      <div class="ind" id="indGrid"></div>
-    </div>
-    <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por comuna); Biblioteca del Congreso Nacional, reportes comunales con datos del Censo 2024 (ruralidad y población nacida fuera de Chile). La superficie es aproximada, calculada a partir de los límites comunales del mapa. Los indicadores al día provienen de la API pública de <a href="https://mindicador.cl/" target="_blank" rel="noopener">mindicador.cl</a>, que replica las cifras del Banco Central, el INE, el SII y Cochilco. La temperatura de la portada viene de <a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a> (CC BY 4.0).</p>
-  </div>
-</section>
-
-<style>
 #mapas{background:light-dark(#eef1f2,#101b21)}
 .tabs{display:flex;gap:6px;margin:22px 0 18px}
 .tabs button{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:700}
@@ -454,6 +391,69 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
       <div id="fichaMu" aria-live="polite"></div>
       <p class="fuentes"><span id="actMu"></span> Fuentes: <a href="https://data.worldbank.org/" target="_blank" rel="noopener">Banco Mundial, Indicadores del desarrollo mundial</a> (población, economía, productividad y ciencia); CIA World Factbook, vía el archivo público <a href="https://github.com/factbook/factbook.json" target="_blank" rel="noopener">factbook.json</a> (socios comerciales, productos y recursos naturales); <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (población, superficie y capital de las regiones, con la fecha de cada dato); SUBREI, <a href="https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/fichas/informe-comercial_enero_diciembre_2025.pdf" target="_blank" rel="noopener">Informe Comercial 2025</a> (exportaciones de Chile). Límites: Natural Earth; son referenciales y no implican una posición de este sitio sobre territorios en disputa.</p>
     </div>
+  </div>
+</section>
+
+<style>
+#datos .sub{font-family:var(--serif);color:var(--soft);max-width:62ch;margin:12px 0 0;font-size:17px}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:26px 0}
+.cifra{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.cifra b{display:block;font-size:clamp(30px,3.6vw,40px);font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.cifra span{display:block;font-size:15px;margin-top:6px}
+.cifra small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.panel h3{font-size:21px;margin-bottom:4px}
+.panel .ayuda{font-size:14px;color:var(--soft);margin:0 0 14px}
+.fila{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.fila .bar{height:22px;display:flex;align-items:center}
+.fila .bar i{display:block;height:100%;border-radius:0 4px 4px 0;min-width:2px}
+.fila .bar em{font-style:normal;font-size:14px;margin-left:8px;white-space:nowrap;color:var(--ink)}
+.fila.btn-fila{cursor:pointer;border-radius:6px}.fila.btn-fila:hover{background:light-dark(#eef1f2,#1c2b33)}
+#barCom{max-height:560px;overflow-y:auto;padding-right:6px}
+.orden{display:flex;gap:8px;margin-bottom:10px}
+.orden button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
+.orden button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#indic{margin-top:18px}
+.ind{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}
+.ind h4{grid-column:1/-1;margin:12px 0 0;font-size:15px;color:var(--soft);font-weight:700}
+.icard{border:1px solid var(--line);border-radius:12px;padding:14px}
+.icard .n{font-size:14px;font-weight:700}
+.icard .v{font-size:28px;font-weight:800;margin-top:4px;line-height:1.1}
+.icard .u,.icard .f{font-size:13px;color:var(--soft)}
+.icard svg{width:100%;height:30px;display:block;margin:6px 0}
+.icard svg polyline{fill:none;stroke:var(--vt);stroke-width:2}
+.fuentes{font-size:14px;color:var(--soft);margin-top:16px;max-width:90ch}
+@media(max-width:900px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="datos">
+  <div class="wrap">
+    <p class="kicker">Datos del Maule · Censo 2024</p>
+    <h2>Talca reúne a uno de cada cinco habitantes del Maule</h2>
+    <p class="sub">La región tiene 1.123.008 habitantes, repartidos en 30 comunas muy desiguales: Talca, Curicó y Linares concentran el 43,5 % de la población, y ocho comunas tienen menos de 10.000 habitantes.</p>
+    <div class="cifras" id="cifras"></div>
+    <div class="dgrid">
+      <div class="panel">
+        <h3>Población por provincia</h3>
+        <p class="ayuda">Habitantes y porcentaje del total regional</p>
+        <div id="barProv"></div>
+      </div>
+      <div class="panel">
+        <h3>Las 30 comunas</h3>
+        <p class="ayuda">Toca una comuna para verla en el mapa. El color indica su provincia.</p>
+        <div class="orden" role="group" aria-label="Ordenar comunas por">
+          <button aria-pressed="true" data-orden="pob">Población</button>
+          <button aria-pressed="false" data-orden="den">Habitantes por km²</button>
+        </div>
+        <div id="barCom"></div>
+      </div>
+    </div>
+    <div class="panel" id="indic">
+      <h3>Indicadores al día</h3>
+      <p class="ayuda" id="indAyuda"></p>
+      <div class="ind" id="indGrid"></div>
+    </div>
+    <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por comuna); Biblioteca del Congreso Nacional, reportes comunales con datos del Censo 2024 (ruralidad y población nacida fuera de Chile). La superficie es aproximada, calculada a partir de los límites comunales del mapa. Los indicadores al día provienen de la API pública de <a href="https://mindicador.cl/" target="_blank" rel="noopener">mindicador.cl</a>, que replica las cifras del Banco Central, el INE, el SII y Cochilco. La temperatura de la portada viene de <a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a> (CC BY 4.0).</p>
   </div>
 </section>
 
@@ -750,7 +750,7 @@ function chips() {
   $("#chips").innerHTML = ["Todas", ...(deTema ? [filtro] : []), ...CATS].map(c => `<button aria-pressed="${c === filtro}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
 }
 function grid() {
-  let lista = PUB.filter(p => filtro === "Todas" || (deTema ? deTema.includes(p.cat) : p.cat === filtro)), aviso = "";
+  let lista = PUB.filter(p => filtro === "Todas" || [p.cat, ...(p.tambien || [])].some(c => deTema ? deTema.includes(c) : c === filtro)), aviso = "";
   if (!lista.length && deTema) { aviso = `<p class="nota" style="grid-column:1/-1">Todavía no hay artículos sobre ${esc(filtro)}. Mientras tanto, estos son los más recientes.</p>`; lista = PUB.slice(0, 3); }
   $("#pubs").innerHTML = lista.length ? aviso + lista.map((p, i) => `
     <a class="art${i === 0 && filtro === "Todas" ? " destacado" : ""}" data-id="${esc(p.id)}" href="articulos/${esc(p.id)}.html">

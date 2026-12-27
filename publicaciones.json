@@ -1,244 +1,271 @@
 [
- {
-  "id": "contaminacion-rio-mapocho-que-se-sabe",
-  "imagen": "mapocho-providencia",
-  "cat": "Medio ambiente",
-  "fecha": "2026-12-25",
-  "titulo": "Contaminación del río Mapocho: qué se sabe, qué es falso y qué falta por aclarar",
-  "resumen": "Un mes después del primer derrame desde la mina Los Bronces, esto es lo confirmado sobre el agua potable, el riego y las sanciones.",
-  "cuerpo": [
-   "El río Mapocho, que cruza Santiago, recibió desde fines de noviembre descargas contaminadas que venían de la mina Los Bronces, de la empresa Anglo American. El Desconcierto relata que todo partió la madrugada del 25 de noviembre, cuando una falla eléctrica afectó las bombas de una planta. Un líquido ácido con metales pesados, según T13, llegó al estero San Francisco. Después hubo más episodios, el último conocido el 19 de diciembre. El medio Ciper, citado por El Desconcierto, contó al menos nueve descargas. The Clinic informó que el día 20 la empresa comunicó que las había detenido por completo.",
-   "La empresa apunta al clima. Según El Desconcierto, habla de un aumento extraordinario del agua por el deshielo, y de condiciones no vistas en 46 años de operación. T13 revisó esa idea y la calificó de imprecisa: el deshielo y El Niño influyeron, pero no fueron lo único. La Superintendencia del Medio Ambiente presentó tres cargos. El más grave es por entregar información incompleta y fuera de plazo; otro es por no cumplir medidas de prevención y por daño ambiental. Las multas podrían llegar a unos 13,8 millones de dólares, y un tribunal ambiental autorizó parar la mina por 10 días. Son cargos, no una condena: la empresa todavía puede presentar su defensa. La Fiscalía también investiga.",
-   "¿Es segura el agua de la llave en Santiago? La empresa sanitaria Aguas Andinas dice que sí, y que cumple la norma chilena. T13 calificó de falso que el agua de las casas esté contaminada, aunque se apoya en lo que declara la propia empresa. Seis de las ocho plantas de Aguas Andinas y su filial Aguas Cordillera ligadas al Mapocho se detuvieron por precaución, según El Desconcierto. T13 explica que Las Condes, Vitacura y Lo Barnechea reciben agua del río Maipo y de fuentes subterráneas. El gobernador Claudio Orrego descartó un racionamiento inminente, pero advirtió que los riesgos siguen.",
-   "Otra cosa es el agua del río. Una muestra tomada el 4 de diciembre en El Arrayán, en Lo Barnechea, tenía casi 94 veces el manganeso que permite la norma de riego. En Quinta Normal eran unas 72 veces. Son datos de un estudio encargado por el Gobierno de Santiago. El Desconcierto recoge la recomendación de tratar esa agua antes de regar. También aclara que esos resultados, por sí solos, no prueban que haya alimentos contaminados. T13 desmiente dos consejos que circulan: hervir el agua no elimina los metales, y lavar las verduras protege solo en parte.",
-   "Falta saber bastante. No están los resultados que explicarían la muerte de peces y aves, ni se sabe cuánto tiempo quedarán los metales en el fondo del río. Las notas consultadas tampoco traen una fecha para reabrir las plantas de agua. En clave de análisis, el caso deja una pregunta para otras regiones, como el Maule: qué controles hacen falta cuando un mismo río sirve para beber, regar y producir. Este texto usa información publicada hasta el 24 de diciembre. Las recomendaciones pueden cambiar, así que para decidir qué beber, regar o comer conviene revisar los avisos del Ministerio de Salud."
-  ],
-  "fuentes": [
-   {
-    "t": "T13, verificación de datos (24 dic 2026)",
-    "url": "https://www.t13.cl/noticia/nacional/derrame-rio-mapocho-verdad-no-emergencia-ambiental-afecta-santiago-23-12-2026"
-   },
-   {
-    "t": "The Clinic, cronología (21 dic 2026)",
-    "url": "https://www.theclinic.cl/2026/12/21/de-derrames-en-noviembre-a-la-primera-voceria-de-kast-la-cronologia-del-desastre-de-anglo-american-que-contamino-el-rio-mapocho/"
-   },
-   {
-    "t": "El Desconcierto (19 dic 2026)",
-    "url": "https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-todo-lo-que-necesitas-saber-lo-sucedido-los-bronces-anglo-american-n5465018"
-   }
-  ]
- },
- {
-  "id": "desempleo-maule-linares-curico-talca",
-  "imagen": "talca",
-  "cat": "Maule",
-  "fecha": "2026-12-25",
-  "titulo": "Desempleo en el Maule llega a 10,9 %: cómo están Linares, Curicó y Talca",
-  "resumen": "Es la región donde más subió la desocupación en un año. Linares tiene la tasa más alta y Talca el mayor aumento.",
-  "cuerpo": [
-   "El Maule es la región de Chile donde más subió el desempleo en un año. La tasa llegó a 10,9 % entre agosto y octubre de 2026, según las cifras del Instituto Nacional de Estadísticas (INE) que publicó Diario El Centro. Son 3,3 puntos más que un año antes. El promedio del país es 10,0 %. VLN Radio detalla que el Maule tiene ahora la tercera tasa más alta, después de Ñuble y O'Higgins.",
-   "En personas, la región suma 60.221 desocupados, 18.025 más que un año atrás, informa VLN Radio. Y hay 16.657 personas menos trabajando. La cantidad de gente que trabaja o busca trabajo casi no cambió: creció 0,2 %. Eso indica que el alza viene sobre todo de empleos que se perdieron, y no de más personas que salieron a buscar.",
-   "Las tres provincias que aparecen en los informes superan el 10 %. Linares tiene la tasa más alta: 12,1 %. Le siguen Curicó, con 10,9 %, y Talca, con 10,1 %. Talca es la que más subió en un año, con 4 puntos. Linares subió 3,6 y Curicó, 2,2. VLN Radio advierte que las cifras por provincia se deben leer con cautela, por su margen de error. Las notas consultadas no traen el dato de Cauquenes.",
-   "El golpe no es parejo. Las mujeres perdieron 12.532 empleos y los hombres 4.125, según Diario El Centro. El desempleo femenino llegó a 13,1 % y el masculino a 9,2 %, de acuerdo con VLN Radio. La misma radio informa que la ocupación de las personas de 15 a 34 años cayó 10,9 %. Por rubro, el trabajo bajó 13,7 % en agricultura y pesca, y 19,5 % en alojamiento y servicio de comidas, según Diario Talca.",
-   "Hasta aquí los datos. En clave de análisis, conviene ser prudente, porque las notas consultadas no explican las causas. Como se compara con los mismos meses del año anterior, la temporada baja del campo no basta para explicar el alza. La informalidad bajó un poco, a 31,4 %, pero eso no es necesariamente una buena noticia: ocurre dentro de una caída general del empleo. Hacia adelante hay que mirar si la cosecha de verano recupera puestos, en un año difícil para la cereza: el gremio Frutas de Chile bajó en 30 % su estimación de exportaciones, según Pauta."
-  ],
-  "fuentes": [
-   {
-    "t": "Diario El Centro (27 nov 2026)",
-    "url": "https://www.diarioelcentro.cl/2026/11/27/maule-registra-la-mayor-alza-del-desempleo-en-chile-cifra-llega-al-109-y-afecta-al-empleo-femenino-y-agricola/"
-   },
-   {
-    "t": "VLN Radio (27 nov 2026)",
-    "url": "https://www.vlnradio.cl/noticias/economia/2026/11/27/desempleo-en-el-maule-sube-a-109-y-registra-el-mayor-aumento-anual-del-pais/"
-   },
-   {
-    "t": "Diario Talca (27 nov 2026)",
-    "url": "https://diariotalca.cl/alarma-por-aumento-de-la-tasa-de-desocupacion-en-el-maule-que-llego-al-109/"
-   },
-   {
-    "t": "Pauta, estimación de cerezas (2 dic 2026)",
-    "url": "https://www.pauta.cl/actualidad/2026/12/02/exportaciones-de-cerezas-reducen-en-un-30-la-estimacion-de-envios-para-la-temporada-2026-2027.html"
-   }
-  ]
- },
- {
-  "id": "el-nino-maule-verano-cerezas",
-  "cat": "Maule",
-  "fecha": "2026-12-24",
-  "titulo": "El Niño en el Maule: qué se espera este verano y por qué golpea a las cerezas",
-  "resumen": "El pronóstico oficial no anuncia un verano muy lluvioso en la región, pero sí deja abierta la puerta a olas de calor. La cereza ya sintió el golpe en primavera.",
-  "cuerpo": [
-   "El Niño es un calentamiento del océano Pacífico que cambia las lluvias y las temperaturas en buena parte del mundo. La Dirección Meteorológica de Chile da por segura su presencia entre diciembre y febrero, y espera que siga hasta el otoño de 2027, según informó Emol.",
-   "Para el Maule, el pronóstico no anuncia un verano especialmente lluvioso. Según la misma fuente, las lluvias estarían en lo normal o algo por debajo, y las temperaturas máximas también. Las mínimas serían más altas que lo habitual, sobre todo en el norte de la región. Pero eso es un promedio de tres meses: Meteorología aclara que no descarta olas de calor.",
-   "Patricio González, académico de la Universidad de Talca, pone el acento en esos días extremos. Según recoge Agryd, calcula que entre San Fernando y Talca cayeron cerca de 650 milímetros de lluvia, menos que los 900 a 1.100 de los episodios de 1982 y 1997. También advierte que algunos días de verano podrían superar los 36 o 37 grados en zonas rurales, con riesgo de golpes de sol en la fruta y falta de agua para los cultivos.",
-   "El golpe más visible está en la cereza, y el Maule es la región que más tiene: 32.801 hectáreas, el 42,2 % del país, según Odepa, la oficina de estudios del Ministerio de Agricultura. El gremio Frutas de Chile bajó en 30 % su estimación de exportaciones, hasta 92,7 millones de cajas, sobre todo por el clima. Pauta precisa que serían cerca de 18,6 % menos que la temporada anterior. Y Sergio Hernández, académico de la Universidad Santo Tomás de Curicó citado por VLN Radio, advierte que otros problemas en los huertos podrían hacerse visibles entre enero y marzo.",
-   "En clave de análisis, buena parte del daño ya ocurrió: las lluvias y el granizo de primavera llegaron con los árboles en flor. Hacia adelante conviene mirar tres cosas: el calor, el agua para riego y el trabajo de temporada. Y un año lluvioso no termina por sí solo con la sequía: en octubre, un especialista citado por Radio Aural calculaba que el Maule llevaba solo 9 % más de lluvia que lo normal."
-  ],
-  "fuentes": [
-   {
-    "t": "Emol, con el pronóstico de la Dirección Meteorológica (1 dic 2026)",
-    "url": "https://www.emol.com/noticias/Nacional/2026/12/01/1218706/verano-calor-pronostico-meteorologia-nino.html"
-   },
-   {
-    "t": "Agryd (23 nov 2026)",
-    "url": "https://agryd.cl/fenomeno-de-el-nino-lluvias-acumularon-650-mm-en-regiones-de-ohiggins-y-maule-muy-por-debajo-de-los-registros-de-eventos-anteriores/"
-   },
-   {
-    "t": "Odepa, ficha de la Región del Maule (abr 2026)",
-    "url": "https://bibliotecadigital.odepa.gob.cl/server/api/core/bitstreams/b9c868f6-3fd7-430e-98f5-cc596899d50c/content"
-   },
-   {
-    "t": "Pauta (2 dic 2026)",
-    "url": "https://www.pauta.cl/actualidad/2026/12/02/exportaciones-de-cerezas-reducen-en-un-30-la-estimacion-de-envios-para-la-temporada-2026-2027.html"
-   },
-   {
-    "t": "VLN Radio (17 nov 2026)",
-    "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/11/17/cerezos-manzanos-y-berries-en-alerta-pronostican-grave-merma-productiva-por-fenomeno-de-el-nino/"
-   },
-   {
-    "t": "Radio Aural (15 oct 2026)",
-    "url": "https://www.radioaural.com/region-del-maule/experto-advirtio-que-las-lluvias-acumuladas-no-ponen-fin-a-la-mega-sequia/15/10/2026/"
-   }
-  ],
-  "imagen": "frutas"
- },
- {
-  "id": "tregua-comercial-eeuu-china-chile",
-  "cat": "Economía y comercio exterior",
-  "fecha": "2026-12-24",
-  "titulo": "Tregua comercial entre Estados Unidos y China: qué significa para Chile",
-  "resumen": "El acuerdo evita una nueva subida de aranceles hasta el 10 de julio de 2027. La mitad de lo que Chile exporta va a esos dos países.",
-  "cuerpo": [
-   "Estados Unidos y China acordaron alargar seis meses su tregua comercial. Vencía el 10 de enero y ahora llega hasta el 10 de julio de 2027, según la agencia EFE. Donald Trump lo anunció el 23 de diciembre y China lo confirmó al día siguiente, informó Portavoz Noticias. La agencia AP explica que ambos países mantienen bajos los aranceles, que son impuestos a los productos importados, y relajan las trabas a la venta de materiales clave, como las tierras raras.",
-   "La tregua no cierra la disputa. BioBioChile informa que el Congreso estadounidense aprobó controles más duros a la exportación de chips para inteligencia artificial, y que China promete responder si la norma entra en vigor. Todavía falta la decisión de Trump. Washington dice que busca una relación equilibrada y recuperar industria propia. Pekín destaca que la prórroga da estabilidad al comercio.",
-   "¿Por qué importa en Chile? Porque la mitad de lo que el país vende al exterior va a esos dos mercados. Entre enero y septiembre de 2026, China compró el 33,1 % de las exportaciones y Estados Unidos el 17 %, según la Subrei, la oficina chilena de relaciones económicas internacionales. El cobre es el centro de esa relación: entre enero y noviembre fue el 53,3 % de todo lo exportado, según datos de la misma oficina que publicó Emol.",
-   "Para el Maule, el puente es la fruta. La región tiene el 42,2 % de la superficie de cerezos del país, según Odepa, y China recibió cerca del 87 % de las cerezas exportadas la temporada pasada, de acuerdo con Meteored. Este año el problema es más el clima que los aranceles: el gremio Frutas de Chile bajó en 30 % su estimación de envíos, informó BioBioChile.",
-   "En clave de análisis, la tregua reduce el riesgo de un frenazo en la industria china, que sería mala noticia para el cobre. Pero no asegura mejores precios. Tampoco cambia, por lo que se ha informado, los aranceles que pagan los productos chilenos, porque es un acuerdo entre otros dos países. Y deja una lección conocida: cuando dos compradores pesan tanto, una pelea entre ellos se siente aquí. Hay dos cosas que seguir: qué hace Trump con la ley de chips y qué pasa el 10 de julio."
-  ],
-  "fuentes": [
-   {
-    "t": "EFE, vía Infobae (23 dic 2026)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/23/estados-unidos-y-china-acuerdan-extender-seis-meses-la-tregua-comercial/"
-   },
-   {
-    "t": "AP, vía Proceso (23 dic 2026)",
-    "url": "https://www.proceso.com.mx/internacional/2026/12/23/eu-y-china-acuerdan-extender-su-tregua-comercial-dice-gobierno-de-trump-386002.html"
-   },
-   {
-    "t": "BioBioChile, la tregua (24 dic 2026)",
-    "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/estados-unidos-y-china-acuerdan-extender-por-otros-seis-meses-la-tregua-comercial.shtml"
-   },
-   {
-    "t": "Portavoz Noticias (24 dic 2026)",
-    "url": "https://www.portavoznoticias.cl/categoria/internacional/estados-unidos-y-china-extienden-su-tregua-comercial-seis-meses"
-   },
-   {
-    "t": "Subrei, comercio exterior enero-septiembre (15 oct 2026)",
-    "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias/detalle-noticias/2026/10/15/record-de-exportaciones-impulsa-el-mayor-superavit-comercial-de-la-historia-de-chile"
-   },
-   {
-    "t": "Emol, exportaciones enero-noviembre (7 dic 2026)",
-    "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219355/exportaciones-chilenas-record-noviembre-2026.html"
-   },
-   {
-    "t": "Odepa, ficha de la Región del Maule (abr 2026)",
-    "url": "https://bibliotecadigital.odepa.gob.cl/server/api/core/bitstreams/b9c868f6-3fd7-430e-98f5-cc596899d50c/content"
-   },
-   {
-    "t": "Meteored, cerezas en China (nov 2026)",
-    "url": "https://www.meteored.cl/noticias/plantas/las-cerezas-chilenas-llegan-a-china-lluvias-y-altas-temperaturas-ponen-a-prueba-la-calidad-de-la-nueva-cosecha.html"
-   },
-   {
-    "t": "BioBioChile, estimación de cerezas (2 dic 2026)",
-    "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/02/golpe-del-clima-a-la-cereza-chilena-industria-baja-estimacion-de-exportaciones-en-temporada-2026-2027.shtml"
-   }
-  ],
-  "imagen": "contenedores"
- },
- {
-  "id": "ley-chips-eeuu-ue",
-  "cat": "Geopolítica y conflictos",
-  "fecha": "2026-12-23",
-  "titulo": "Los chips vuelven a tensar la relación entre Washington y Bruselas",
-  "resumen": "El Congreso de Estados Unidos aprobó nuevos controles a la exportación de semiconductores que alcanzarían también a sus aliados. La Comisión Europea pide replantearlos.",
-  "cuerpo": [
-   "La disputa por los semiconductores ya no enfrenta solo a Estados Unidos y China. Según Euronews, la presidenta de la Comisión Europea, Ursula von der Leyen, criticó una norma recién aprobada por el Congreso estadounidense, conocida como ley Match, que restringe la exportación de chips usados en inteligencia artificial.",
-   "El punto que molesta a Bruselas es el alcance de la ley. Euronews explica que sus controles son extraterritoriales, es decir, que también obligarían a empresas y gobiernos aliados de Washington. El texto salió adelante con amplia mayoría en las dos cámaras. La agencia EFE, en su resumen del 22 de diciembre publicado por Unitel, recoge que la Unión Europea lamentó la aprobación.",
-   "Hasta aquí los hechos. En clave de análisis, el caso muestra una tensión conocida en la política internacional: los controles tecnológicos funcionan mejor cuando los aliados participan, pero pierden apoyo cuando esos aliados los sienten impuestos. Quien defiende la ley puede sostener que, sin reglas comunes, los chips avanzados llegarían a sus rivales por terceros países. Quien la critica responde que una decisión unilateral daña la confianza y castiga a industrias amigas.",
-   "Para países como Chile, que no fabrican chips pero dependen de ellos, conviene seguir dos cosas: si la ley entra en vigor tal como fue aprobada y si Europa negocia excepciones o responde con medidas propias."
-  ],
-  "fuentes": [
-   {
-    "t": "Euronews, vía Yahoo Noticias (22 dic 2026)",
-    "url": "https://es-us.noticias.yahoo.com/euronews-noticias-22-diciembre-2026-170511801.html"
-   },
-   {
-    "t": "EFE, vía Unitel (22 dic 2026)",
-    "url": "https://unitel.bo/noticias/agencias/martes-22-de-diciembre-de-2026-0800-gmt-IH25664095"
-   }
-  ],
-  "imagen": "chips"
- },
- {
-  "id": "ipom-diciembre-2026",
-  "cat": "Economía y comercio exterior",
-  "fecha": "2026-12-23",
-  "titulo": "Chile cerraría 2026 con su economía en caída: qué dice el Banco Central",
-  "resumen": "El último informe del año proyecta una baja del PIB de 0,5 %, una inflación cercana al 5 % y una tasa de interés más alta.",
-  "cuerpo": [
-   "El Banco Central publicó el 16 de diciembre su Informe de Política Monetaria, el documento donde explica cómo ve la economía y qué espera hacia adelante. El dato central es que el PIB, la suma de todo lo que el país produce en un año, bajaría 0,5 % en 2026.",
-   "La minería explica buena parte del resultado: el organismo calcula que su actividad caería cerca de 7,5 % en el año. El resto de la economía crecería apenas 0,5 %. Radio Agricultura destaca que solo en el tercer trimestre la producción minera retrocedió 14,7 % frente al mismo período del año anterior.",
-   "Al mismo tiempo, los precios suben más rápido. La inflación anual llegó a 4,8 % en noviembre, sobre todo por los combustibles, y el Banco Central vincula esa presión con la prolongación del conflicto en Medio Oriente. La meta es 3 % y el informe no espera volver a ella antes de mediados de 2028.",
-   "Con ese panorama, el Consejo subió la tasa de interés de 4,5 % a 4,75 %, una decisión que El Dínamo describe como sorpresiva. Una tasa más alta encarece los créditos y enfría el consumo, lo que ayuda a frenar los precios.",
-   "Ahí está el dilema: una economía que cae pediría tasas más bajas, y una inflación que sube pide tasas más altas. Para una región agroexportadora como el Maule, el informe deja una pregunta práctica: un peso más débil mejora lo que se recibe por exportar, pero encarece el combustible, los fertilizantes y la maquinaria importada."
-  ],
-  "fuentes": [
-   {
-    "t": "Banco Central de Chile, nota de prensa del IPoM (16 dic 2026)",
-    "url": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
-   },
-   {
-    "t": "Banco Central de Chile, IPoM de diciembre de 2026",
-    "url": "https://www.bcentral.cl/areas/politica-monetaria/informe-de-politica-monetaria"
-   },
-   {
-    "t": "El Dínamo (16 dic 2026)",
-    "url": "https://www.eldinamo.cl/economia/2026/12/16/banco-central-asume-un-2026-en-recesion-y-reduce-crecimiento-para-el-proximo-ano/"
-   },
-   {
-    "t": "Radio Agricultura (16 dic 2026)",
-    "url": "https://www.radioagricultura.cl/noticias/nacional/banco-central-proyecta-caida-de-la-economia-chilena-en-2026-y-advierte-inflacion-de-hasta-5_20261216/"
-   }
-  ],
-  "imagen": "santiago"
- },
- {
-  "id": "science-ia-matematicas-2026",
-  "cat": "Tecnología e IA",
-  "fecha": "2026-12-23",
-  "titulo": "La revista Science elige a la IA en matemáticas como avance del año",
-  "resumen": "El reconocimiento apunta a demostraciones logradas con ayuda de inteligencia artificial. Los medios no coinciden en cuán cerradas están.",
-  "cuerpo": [
-   "La revista Science eligió como avance científico de 2026 el cambio que la inteligencia artificial está provocando en las matemáticas. El anuncio es del 17 de diciembre, según CGTN Español.",
-   "El caso más llamativo es la hipótesis de Riemann, un problema sobre cómo se reparten los números primos que lleva más de siglo y medio sin demostración aceptada. Aquí conviene leer con cuidado, porque las fuentes no dicen lo mismo. CGTN lo presenta como resuelto el 20 de noviembre. TechnoNoticias habla de una supuesta demostración. Potosí Noticias señala que el matemático Levent Alpöge aseguró haberlo demostrado con el modelo Claude, y menciona también avances que informó OpenAI.",
-   "La diferencia importa. En matemáticas un resultado se acepta cuando otros especialistas revisan cada paso, y ese proceso puede tomar meses o años. Anunciar una demostración y tenerla confirmada son dos momentos distintos.",
-   "Más allá de ese caso, el reconocimiento plantea preguntas que también interesan a la política científica: quién revisa demostraciones que una persona no alcanza a leer completas, quién firma los resultados y qué ocurre con los países y universidades que no tienen acceso a estos sistemas.",
-   "Nota de transparencia: este texto se preparó con ayuda de Claude, el modelo de Anthropic que se menciona en la noticia. CGTN es un medio estatal chino."
-  ],
-  "fuentes": [
-   {
-    "t": "CGTN Español (18 dic 2026)",
-    "url": "https://espanol.cgtn.com/2026/12/18/ARTI1797576024200537"
-   },
-   {
-    "t": "TechnoNoticias (18 dic 2026)",
-    "url": "https://technonoticias.com/2026/12/18/science-nombra-a-la-inteligencia-artificial-como-el-avance-cientifico-de-2026-por-su-impacto-en-las-matematicas/"
-   },
-   {
-    "t": "Potosí Noticias (19 dic 2026)",
-    "url": "https://potosinoticias.com/2026/12/19/inteligencia-artificial-revoluciona-las-matematicas-y-destaca-como-avance-cientifico-de-2026/"
-   }
-  ],
-  "imagen": "matematicas"
- }
+  {
+    "id": "contaminacion-rio-mapocho-que-se-sabe",
+    "imagen": "mapocho-providencia",
+    "cat": "Medio ambiente",
+    "tambien": [
+      "Chile"
+    ],
+    "fecha": "2026-12-25",
+    "titulo": "Contaminación del río Mapocho: qué se sabe, qué es falso y qué falta por aclarar",
+    "resumen": "Un mes después del primer derrame desde la mina Los Bronces, esto es lo confirmado sobre el agua potable, el riego y las sanciones.",
+    "cuerpo": [
+      "El río Mapocho, que cruza Santiago, recibió desde fines de noviembre descargas contaminadas que venían de la mina Los Bronces, de la empresa Anglo American. El Desconcierto relata que todo partió la madrugada del 25 de noviembre, cuando una falla eléctrica afectó las bombas de una planta. Un líquido ácido con metales pesados, según T13, llegó al estero San Francisco. Después hubo más episodios, el último conocido el 19 de diciembre. El medio Ciper, citado por El Desconcierto, contó al menos nueve descargas. The Clinic informó que el día 20 la empresa comunicó que las había detenido por completo.",
+      "La empresa apunta al clima. Según El Desconcierto, habla de un aumento extraordinario del agua por el deshielo, y de condiciones no vistas en 46 años de operación. T13 revisó esa idea y la calificó de imprecisa: el deshielo y El Niño influyeron, pero no fueron lo único. La Superintendencia del Medio Ambiente presentó tres cargos. El más grave es por entregar información incompleta y fuera de plazo; otro es por no cumplir medidas de prevención y por daño ambiental. Las multas podrían llegar a unos 13,8 millones de dólares, y un tribunal ambiental autorizó parar la mina por 10 días. Son cargos, no una condena: la empresa todavía puede presentar su defensa. La Fiscalía también investiga.",
+      "¿Es segura el agua de la llave en Santiago? La empresa sanitaria Aguas Andinas dice que sí, y que cumple la norma chilena. T13 calificó de falso que el agua de las casas esté contaminada, aunque se apoya en lo que declara la propia empresa. Seis de las ocho plantas de Aguas Andinas y su filial Aguas Cordillera ligadas al Mapocho se detuvieron por precaución, según El Desconcierto. T13 explica que Las Condes, Vitacura y Lo Barnechea reciben agua del río Maipo y de fuentes subterráneas. El gobernador Claudio Orrego descartó un racionamiento inminente, pero advirtió que los riesgos siguen.",
+      "Otra cosa es el agua del río. Una muestra tomada el 4 de diciembre en El Arrayán, en Lo Barnechea, tenía casi 94 veces el manganeso que permite la norma de riego. En Quinta Normal eran unas 72 veces. Son datos de un estudio encargado por el Gobierno de Santiago. El Desconcierto recoge la recomendación de tratar esa agua antes de regar. También aclara que esos resultados, por sí solos, no prueban que haya alimentos contaminados. T13 desmiente dos consejos que circulan: hervir el agua no elimina los metales, y lavar las verduras protege solo en parte.",
+      "Falta saber bastante. No están los resultados que explicarían la muerte de peces y aves, ni se sabe cuánto tiempo quedarán los metales en el fondo del río. Las notas consultadas tampoco traen una fecha para reabrir las plantas de agua. En clave de análisis, el caso deja una pregunta para otras regiones, como el Maule: qué controles hacen falta cuando un mismo río sirve para beber, regar y producir. Este texto usa información publicada hasta el 24 de diciembre. Las recomendaciones pueden cambiar, así que para decidir qué beber, regar o comer conviene revisar los avisos del Ministerio de Salud."
+    ],
+    "fuentes": [
+      {
+        "t": "T13, verificación de datos (24 dic 2026)",
+        "url": "https://www.t13.cl/noticia/nacional/derrame-rio-mapocho-verdad-no-emergencia-ambiental-afecta-santiago-23-12-2026"
+      },
+      {
+        "t": "The Clinic, cronología (21 dic 2026)",
+        "url": "https://www.theclinic.cl/2026/12/21/de-derrames-en-noviembre-a-la-primera-voceria-de-kast-la-cronologia-del-desastre-de-anglo-american-que-contamino-el-rio-mapocho/"
+      },
+      {
+        "t": "El Desconcierto (19 dic 2026)",
+        "url": "https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-todo-lo-que-necesitas-saber-lo-sucedido-los-bronces-anglo-american-n5465018"
+      }
+    ]
+  },
+  {
+    "id": "desempleo-maule-linares-curico-talca",
+    "imagen": "talca",
+    "cat": "Maule",
+    "tambien": [
+      "Chile",
+      "Economía y comercio exterior"
+    ],
+    "fecha": "2026-12-25",
+    "titulo": "Desempleo en el Maule llega a 10,9 %: cómo están Linares, Curicó y Talca",
+    "resumen": "Es la región donde más subió la desocupación en un año. Linares tiene la tasa más alta y Talca el mayor aumento.",
+    "cuerpo": [
+      "El Maule es la región de Chile donde más subió el desempleo en un año. La tasa llegó a 10,9 % entre agosto y octubre de 2026, según las cifras del Instituto Nacional de Estadísticas (INE) que publicó Diario El Centro. Son 3,3 puntos más que un año antes. El promedio del país es 10,0 %. VLN Radio detalla que el Maule tiene ahora la tercera tasa más alta, después de Ñuble y O'Higgins.",
+      "En personas, la región suma 60.221 desocupados, 18.025 más que un año atrás, informa VLN Radio. Y hay 16.657 personas menos trabajando. La cantidad de gente que trabaja o busca trabajo casi no cambió: creció 0,2 %. Eso indica que el alza viene sobre todo de empleos que se perdieron, y no de más personas que salieron a buscar.",
+      "Las tres provincias que aparecen en los informes superan el 10 %. Linares tiene la tasa más alta: 12,1 %. Le siguen Curicó, con 10,9 %, y Talca, con 10,1 %. Talca es la que más subió en un año, con 4 puntos. Linares subió 3,6 y Curicó, 2,2. VLN Radio advierte que las cifras por provincia se deben leer con cautela, por su margen de error. Las notas consultadas no traen el dato de Cauquenes.",
+      "El golpe no es parejo. Las mujeres perdieron 12.532 empleos y los hombres 4.125, según Diario El Centro. El desempleo femenino llegó a 13,1 % y el masculino a 9,2 %, de acuerdo con VLN Radio. La misma radio informa que la ocupación de las personas de 15 a 34 años cayó 10,9 %. Por rubro, el trabajo bajó 13,7 % en agricultura y pesca, y 19,5 % en alojamiento y servicio de comidas, según Diario Talca.",
+      "Hasta aquí los datos. En clave de análisis, conviene ser prudente, porque las notas consultadas no explican las causas. Como se compara con los mismos meses del año anterior, la temporada baja del campo no basta para explicar el alza. La informalidad bajó un poco, a 31,4 %, pero eso no es necesariamente una buena noticia: ocurre dentro de una caída general del empleo. Hacia adelante hay que mirar si la cosecha de verano recupera puestos, en un año difícil para la cereza: el gremio Frutas de Chile bajó en 30 % su estimación de exportaciones, según Pauta."
+    ],
+    "fuentes": [
+      {
+        "t": "Diario El Centro (27 nov 2026)",
+        "url": "https://www.diarioelcentro.cl/2026/11/27/maule-registra-la-mayor-alza-del-desempleo-en-chile-cifra-llega-al-109-y-afecta-al-empleo-femenino-y-agricola/"
+      },
+      {
+        "t": "VLN Radio (27 nov 2026)",
+        "url": "https://www.vlnradio.cl/noticias/economia/2026/11/27/desempleo-en-el-maule-sube-a-109-y-registra-el-mayor-aumento-anual-del-pais/"
+      },
+      {
+        "t": "Diario Talca (27 nov 2026)",
+        "url": "https://diariotalca.cl/alarma-por-aumento-de-la-tasa-de-desocupacion-en-el-maule-que-llego-al-109/"
+      },
+      {
+        "t": "Pauta, estimación de cerezas (2 dic 2026)",
+        "url": "https://www.pauta.cl/actualidad/2026/12/02/exportaciones-de-cerezas-reducen-en-un-30-la-estimacion-de-envios-para-la-temporada-2026-2027.html"
+      }
+    ]
+  },
+  {
+    "id": "el-nino-maule-verano-cerezas",
+    "cat": "Maule",
+    "tambien": [
+      "Chile",
+      "Medio ambiente",
+      "Economía y comercio exterior"
+    ],
+    "fecha": "2026-12-24",
+    "titulo": "El Niño en el Maule: qué se espera este verano y por qué golpea a las cerezas",
+    "resumen": "El pronóstico oficial no anuncia un verano muy lluvioso en la región, pero sí deja abierta la puerta a olas de calor. La cereza ya sintió el golpe en primavera.",
+    "cuerpo": [
+      "El Niño es un calentamiento del océano Pacífico que cambia las lluvias y las temperaturas en buena parte del mundo. La Dirección Meteorológica de Chile da por segura su presencia entre diciembre y febrero, y espera que siga hasta el otoño de 2027, según informó Emol.",
+      "Para el Maule, el pronóstico no anuncia un verano especialmente lluvioso. Según la misma fuente, las lluvias estarían en lo normal o algo por debajo, y las temperaturas máximas también. Las mínimas serían más altas que lo habitual, sobre todo en el norte de la región. Pero eso es un promedio de tres meses: Meteorología aclara que no descarta olas de calor.",
+      "Patricio González, académico de la Universidad de Talca, pone el acento en esos días extremos. Según recoge Agryd, calcula que entre San Fernando y Talca cayeron cerca de 650 milímetros de lluvia, menos que los 900 a 1.100 de los episodios de 1982 y 1997. También advierte que algunos días de verano podrían superar los 36 o 37 grados en zonas rurales, con riesgo de golpes de sol en la fruta y falta de agua para los cultivos.",
+      "El golpe más visible está en la cereza, y el Maule es la región que más tiene: 32.801 hectáreas, el 42,2 % del país, según Odepa, la oficina de estudios del Ministerio de Agricultura. El gremio Frutas de Chile bajó en 30 % su estimación de exportaciones, hasta 92,7 millones de cajas, sobre todo por el clima. Pauta precisa que serían cerca de 18,6 % menos que la temporada anterior. Y Sergio Hernández, académico de la Universidad Santo Tomás de Curicó citado por VLN Radio, advierte que otros problemas en los huertos podrían hacerse visibles entre enero y marzo.",
+      "En clave de análisis, buena parte del daño ya ocurrió: las lluvias y el granizo de primavera llegaron con los árboles en flor. Hacia adelante conviene mirar tres cosas: el calor, el agua para riego y el trabajo de temporada. Y un año lluvioso no termina por sí solo con la sequía: en octubre, un especialista citado por Radio Aural calculaba que el Maule llevaba solo 9 % más de lluvia que lo normal."
+    ],
+    "fuentes": [
+      {
+        "t": "Emol, con el pronóstico de la Dirección Meteorológica (1 dic 2026)",
+        "url": "https://www.emol.com/noticias/Nacional/2026/12/01/1218706/verano-calor-pronostico-meteorologia-nino.html"
+      },
+      {
+        "t": "Agryd (23 nov 2026)",
+        "url": "https://agryd.cl/fenomeno-de-el-nino-lluvias-acumularon-650-mm-en-regiones-de-ohiggins-y-maule-muy-por-debajo-de-los-registros-de-eventos-anteriores/"
+      },
+      {
+        "t": "Odepa, ficha de la Región del Maule (abr 2026)",
+        "url": "https://bibliotecadigital.odepa.gob.cl/server/api/core/bitstreams/b9c868f6-3fd7-430e-98f5-cc596899d50c/content"
+      },
+      {
+        "t": "Pauta (2 dic 2026)",
+        "url": "https://www.pauta.cl/actualidad/2026/12/02/exportaciones-de-cerezas-reducen-en-un-30-la-estimacion-de-envios-para-la-temporada-2026-2027.html"
+      },
+      {
+        "t": "VLN Radio (17 nov 2026)",
+        "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/11/17/cerezos-manzanos-y-berries-en-alerta-pronostican-grave-merma-productiva-por-fenomeno-de-el-nino/"
+      },
+      {
+        "t": "Radio Aural (15 oct 2026)",
+        "url": "https://www.radioaural.com/region-del-maule/experto-advirtio-que-las-lluvias-acumuladas-no-ponen-fin-a-la-mega-sequia/15/10/2026/"
+      }
+    ],
+    "imagen": "frutas"
+  },
+  {
+    "id": "tregua-comercial-eeuu-china-chile",
+    "cat": "Economía y comercio exterior",
+    "tambien": [
+      "Análisis internacional",
+      "Diplomacia y foros internacionales",
+      "Geopolítica y conflictos",
+      "Chile"
+    ],
+    "fecha": "2026-12-24",
+    "titulo": "Tregua comercial entre Estados Unidos y China: qué significa para Chile",
+    "resumen": "El acuerdo evita una nueva subida de aranceles hasta el 10 de julio de 2027. La mitad de lo que Chile exporta va a esos dos países.",
+    "cuerpo": [
+      "Estados Unidos y China acordaron alargar seis meses su tregua comercial. Vencía el 10 de enero y ahora llega hasta el 10 de julio de 2027, según la agencia EFE. Donald Trump lo anunció el 23 de diciembre y China lo confirmó al día siguiente, informó Portavoz Noticias. La agencia AP explica que ambos países mantienen bajos los aranceles, que son impuestos a los productos importados, y relajan las trabas a la venta de materiales clave, como las tierras raras.",
+      "La tregua no cierra la disputa. BioBioChile informa que el Congreso estadounidense aprobó controles más duros a la exportación de chips para inteligencia artificial, y que China promete responder si la norma entra en vigor. Todavía falta la decisión de Trump. Washington dice que busca una relación equilibrada y recuperar industria propia. Pekín destaca que la prórroga da estabilidad al comercio.",
+      "¿Por qué importa en Chile? Porque la mitad de lo que el país vende al exterior va a esos dos mercados. Entre enero y septiembre de 2026, China compró el 33,1 % de las exportaciones y Estados Unidos el 17 %, según la Subrei, la oficina chilena de relaciones económicas internacionales. El cobre es el centro de esa relación: entre enero y noviembre fue el 53,3 % de todo lo exportado, según datos de la misma oficina que publicó Emol.",
+      "Para el Maule, el puente es la fruta. La región tiene el 42,2 % de la superficie de cerezos del país, según Odepa, y China recibió cerca del 87 % de las cerezas exportadas la temporada pasada, de acuerdo con Meteored. Este año el problema es más el clima que los aranceles: el gremio Frutas de Chile bajó en 30 % su estimación de envíos, informó BioBioChile.",
+      "En clave de análisis, la tregua reduce el riesgo de un frenazo en la industria china, que sería mala noticia para el cobre. Pero no asegura mejores precios. Tampoco cambia, por lo que se ha informado, los aranceles que pagan los productos chilenos, porque es un acuerdo entre otros dos países. Y deja una lección conocida: cuando dos compradores pesan tanto, una pelea entre ellos se siente aquí. Hay dos cosas que seguir: qué hace Trump con la ley de chips y qué pasa el 10 de julio."
+    ],
+    "fuentes": [
+      {
+        "t": "EFE, vía Infobae (23 dic 2026)",
+        "url": "https://www.infobae.com/america/agencias/2026/12/23/estados-unidos-y-china-acuerdan-extender-seis-meses-la-tregua-comercial/"
+      },
+      {
+        "t": "AP, vía Proceso (23 dic 2026)",
+        "url": "https://www.proceso.com.mx/internacional/2026/12/23/eu-y-china-acuerdan-extender-su-tregua-comercial-dice-gobierno-de-trump-386002.html"
+      },
+      {
+        "t": "BioBioChile, la tregua (24 dic 2026)",
+        "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/estados-unidos-y-china-acuerdan-extender-por-otros-seis-meses-la-tregua-comercial.shtml"
+      },
+      {
+        "t": "Portavoz Noticias (24 dic 2026)",
+        "url": "https://www.portavoznoticias.cl/categoria/internacional/estados-unidos-y-china-extienden-su-tregua-comercial-seis-meses"
+      },
+      {
+        "t": "Subrei, comercio exterior enero-septiembre (15 oct 2026)",
+        "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias/detalle-noticias/2026/10/15/record-de-exportaciones-impulsa-el-mayor-superavit-comercial-de-la-historia-de-chile"
+      },
+      {
+        "t": "Emol, exportaciones enero-noviembre (7 dic 2026)",
+        "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219355/exportaciones-chilenas-record-noviembre-2026.html"
+      },
+      {
+        "t": "Odepa, ficha de la Región del Maule (abr 2026)",
+        "url": "https://bibliotecadigital.odepa.gob.cl/server/api/core/bitstreams/b9c868f6-3fd7-430e-98f5-cc596899d50c/content"
+      },
+      {
+        "t": "Meteored, cerezas en China (nov 2026)",
+        "url": "https://www.meteored.cl/noticias/plantas/las-cerezas-chilenas-llegan-a-china-lluvias-y-altas-temperaturas-ponen-a-prueba-la-calidad-de-la-nueva-cosecha.html"
+      },
+      {
+        "t": "BioBioChile, estimación de cerezas (2 dic 2026)",
+        "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/02/golpe-del-clima-a-la-cereza-chilena-industria-baja-estimacion-de-exportaciones-en-temporada-2026-2027.shtml"
+      }
+    ],
+    "imagen": "contenedores"
+  },
+  {
+    "id": "ley-chips-eeuu-ue",
+    "cat": "Geopolítica y conflictos",
+    "tambien": [
+      "Análisis internacional",
+      "Diplomacia y foros internacionales",
+      "Economía y comercio exterior",
+      "Tecnología e IA"
+    ],
+    "fecha": "2026-12-23",
+    "titulo": "Los chips vuelven a tensar la relación entre Washington y Bruselas",
+    "resumen": "El Congreso de Estados Unidos aprobó nuevos controles a la exportación de semiconductores que alcanzarían también a sus aliados. La Comisión Europea pide replantearlos.",
+    "cuerpo": [
+      "La disputa por los semiconductores ya no enfrenta solo a Estados Unidos y China. Según Euronews, la presidenta de la Comisión Europea, Ursula von der Leyen, criticó una norma recién aprobada por el Congreso estadounidense, conocida como ley Match, que restringe la exportación de chips usados en inteligencia artificial.",
+      "El punto que molesta a Bruselas es el alcance de la ley. Euronews explica que sus controles son extraterritoriales, es decir, que también obligarían a empresas y gobiernos aliados de Washington. El texto salió adelante con amplia mayoría en las dos cámaras. La agencia EFE, en su resumen del 22 de diciembre publicado por Unitel, recoge que la Unión Europea lamentó la aprobación.",
+      "Hasta aquí los hechos. En clave de análisis, el caso muestra una tensión conocida en la política internacional: los controles tecnológicos funcionan mejor cuando los aliados participan, pero pierden apoyo cuando esos aliados los sienten impuestos. Quien defiende la ley puede sostener que, sin reglas comunes, los chips avanzados llegarían a sus rivales por terceros países. Quien la critica responde que una decisión unilateral daña la confianza y castiga a industrias amigas.",
+      "Para países como Chile, que no fabrican chips pero dependen de ellos, conviene seguir dos cosas: si la ley entra en vigor tal como fue aprobada y si Europa negocia excepciones o responde con medidas propias."
+    ],
+    "fuentes": [
+      {
+        "t": "Euronews, vía Yahoo Noticias (22 dic 2026)",
+        "url": "https://es-us.noticias.yahoo.com/euronews-noticias-22-diciembre-2026-170511801.html"
+      },
+      {
+        "t": "EFE, vía Unitel (22 dic 2026)",
+        "url": "https://unitel.bo/noticias/agencias/martes-22-de-diciembre-de-2026-0800-gmt-IH25664095"
+      }
+    ],
+    "imagen": "chips"
+  },
+  {
+    "id": "ipom-diciembre-2026",
+    "cat": "Economía y comercio exterior",
+    "tambien": [
+      "Chile"
+    ],
+    "fecha": "2026-12-23",
+    "titulo": "Chile cerraría 2026 con su economía en caída: qué dice el Banco Central",
+    "resumen": "El último informe del año proyecta una baja del PIB de 0,5 %, una inflación cercana al 5 % y una tasa de interés más alta.",
+    "cuerpo": [
+      "El Banco Central publicó el 16 de diciembre su Informe de Política Monetaria, el documento donde explica cómo ve la economía y qué espera hacia adelante. El dato central es que el PIB, la suma de todo lo que el país produce en un año, bajaría 0,5 % en 2026.",
+      "La minería explica buena parte del resultado: el organismo calcula que su actividad caería cerca de 7,5 % en el año. El resto de la economía crecería apenas 0,5 %. Radio Agricultura destaca que solo en el tercer trimestre la producción minera retrocedió 14,7 % frente al mismo período del año anterior.",
+      "Al mismo tiempo, los precios suben más rápido. La inflación anual llegó a 4,8 % en noviembre, sobre todo por los combustibles, y el Banco Central vincula esa presión con la prolongación del conflicto en Medio Oriente. La meta es 3 % y el informe no espera volver a ella antes de mediados de 2028.",
+      "Con ese panorama, el Consejo subió la tasa de interés de 4,5 % a 4,75 %, una decisión que El Dínamo describe como sorpresiva. Una tasa más alta encarece los créditos y enfría el consumo, lo que ayuda a frenar los precios.",
+      "Ahí está el dilema: una economía que cae pediría tasas más bajas, y una inflación que sube pide tasas más altas. Para una región agroexportadora como el Maule, el informe deja una pregunta práctica: un peso más débil mejora lo que se recibe por exportar, pero encarece el combustible, los fertilizantes y la maquinaria importada."
+    ],
+    "fuentes": [
+      {
+        "t": "Banco Central de Chile, nota de prensa del IPoM (16 dic 2026)",
+        "url": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+      },
+      {
+        "t": "Banco Central de Chile, IPoM de diciembre de 2026",
+        "url": "https://www.bcentral.cl/areas/politica-monetaria/informe-de-politica-monetaria"
+      },
+      {
+        "t": "El Dínamo (16 dic 2026)",
+        "url": "https://www.eldinamo.cl/economia/2026/12/16/banco-central-asume-un-2026-en-recesion-y-reduce-crecimiento-para-el-proximo-ano/"
+      },
+      {
+        "t": "Radio Agricultura (16 dic 2026)",
+        "url": "https://www.radioagricultura.cl/noticias/nacional/banco-central-proyecta-caida-de-la-economia-chilena-en-2026-y-advierte-inflacion-de-hasta-5_20261216/"
+      }
+    ],
+    "imagen": "santiago"
+  },
+  {
+    "id": "science-ia-matematicas-2026",
+    "cat": "Tecnología e IA",
+    "fecha": "2026-12-23",
+    "titulo": "La revista Science elige a la IA en matemáticas como avance del año",
+    "resumen": "El reconocimiento apunta a demostraciones logradas con ayuda de inteligencia artificial. Los medios no coinciden en cuán cerradas están.",
+    "cuerpo": [
+      "La revista Science eligió como avance científico de 2026 el cambio que la inteligencia artificial está provocando en las matemáticas. El anuncio es del 17 de diciembre, según CGTN Español.",
+      "El caso más llamativo es la hipótesis de Riemann, un problema sobre cómo se reparten los números primos que lleva más de siglo y medio sin demostración aceptada. Aquí conviene leer con cuidado, porque las fuentes no dicen lo mismo. CGTN lo presenta como resuelto el 20 de noviembre. TechnoNoticias habla de una supuesta demostración. Potosí Noticias señala que el matemático Levent Alpöge aseguró haberlo demostrado con el modelo Claude, y menciona también avances que informó OpenAI.",
+      "La diferencia importa. En matemáticas un resultado se acepta cuando otros especialistas revisan cada paso, y ese proceso puede tomar meses o años. Anunciar una demostración y tenerla confirmada son dos momentos distintos.",
+      "Más allá de ese caso, el reconocimiento plantea preguntas que también interesan a la política científica: quién revisa demostraciones que una persona no alcanza a leer completas, quién firma los resultados y qué ocurre con los países y universidades que no tienen acceso a estos sistemas.",
+      "Nota de transparencia: este texto se preparó con ayuda de Claude, el modelo de Anthropic que se menciona en la noticia. CGTN es un medio estatal chino."
+    ],
+    "fuentes": [
+      {
+        "t": "CGTN Español (18 dic 2026)",
+        "url": "https://espanol.cgtn.com/2026/12/18/ARTI1797576024200537"
+      },
+      {
+        "t": "TechnoNoticias (18 dic 2026)",
+        "url": "https://technonoticias.com/2026/12/18/science-nombra-a-la-inteligencia-artificial-como-el-avance-cientifico-de-2026-por-su-impacto-en-las-matematicas/"
+      },
+      {
+        "t": "Potosí Noticias (19 dic 2026)",
+        "url": "https://potosinoticias.com/2026/12/19/inteligencia-artificial-revoluciona-las-matematicas-y-destaca-como-avance-cientifico-de-2026/"
+      }
+    ],
+    "imagen": "matematicas"
+  }
 ]
