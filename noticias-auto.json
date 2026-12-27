@@ -1,60 +1,130 @@
 {
- "actualizado": "2026-12-27T13:02:01.331Z",
+ "actualizado": "2026-12-27T16:45:34.361Z",
  "noticias": [
   {
-   "titulo": "Chantaje, idioma propio y bodas virtuales: ¿estamos ante el inminente despertar emocional de la IA?",
-   "url": "https://actualidad-rt.com/a-fondo/644836-chantaje-idioma-bodas-virtuales-despertar-emocional-ia",
+   "titulo": "La histórica yakuza está por extinguirse en Japón ante una nueva amenaza mucho más inquietante",
+   "url": "https://actualidad-rt.com/actualidad/644868-yakuza-extinguirse-japon-nueva-amenaza-inquientante",
    "medio": "RT en Español",
-   "fecha": "2026-12-27T12:53:09.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "Putin: \"Confío en el presidente Trump. Espero que él también confíe en mí\"",
-   "url": "https://actualidad-rt.com/actualidad/644850-putin-confio-presidente-trump-esperar-confiar",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T12:39:41.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "\"No somos adivinos ni profetas\": Lavrov comenta el futuro de las relaciones con Europa",
-   "url": "https://actualidad-rt.com/actualidad/644847-lavrov-rusia-no-renuncia-dialogo-occidente",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T12:21:27.000Z",
+   "fecha": "2026-12-27T16:35:05.000Z",
    "tema": "Internacional"
   },
   {
-   "titulo": "Muere la legendaria entrenadora rusa de patinaje artístico, Tatiana Tarásova",
-   "url": "https://actualidad-rt.com/actualidad/644852-muere-famosa-entrenadora-rusa-patinaje-artistico",
+   "titulo": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
+   "url": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
+   "medio": "France 24",
+   "fecha": "2026-12-27T16:30:31.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Serbia va a las urnas con candidato de la Lista de Estudiantes como favorito",
+   "url": "https://www.france24.com/es/video/20261227-serbia-va-a-las-urnas-con-candidato-de-la-lista-de-estudiantes-como-favorito",
+   "medio": "France 24",
+   "fecha": "2026-12-27T16:23:32.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "Piloto brasileño de MotoGP conduce ebrio y choca 6 autos en España",
+   "url": "https://actualidad-rt.com/actualidad/644874-piloto-motogp-conducir-ebrio-chocar-autos-espana",
    "medio": "RT en Español",
-   "fecha": "2026-12-27T12:15:04.000Z",
+   "fecha": "2026-12-27T16:21:18.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Israel retoma ataques contra Líbano y mata a jefe del Estado Mayor de Hezbolá",
+   "url": "https://www.france24.com/es/video/20261227-israel-retoma-ataques-contra-l%C3%ADbano-y-mata-a-jefe-del-estado-mayor-de-hezbol%C3%A1",
+   "medio": "France 24",
+   "fecha": "2026-12-27T16:17:41.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "\"Tolerancia cero\": Gadi Eisenkot endurece su postura frente a la violencia en Israel",
-   "url": "https://actualidad-rt.com/actualidad/644846-tolerancia-cero-gadi-eisenkot-violencia-israel",
+   "titulo": "\"Una forma de locura\": Irán carga contra Israel por bombardear el Líbano",
+   "url": "https://actualidad-rt.com/actualidad/644871-forma-locura-iran-carga-israel",
    "medio": "RT en Español",
-   "fecha": "2026-12-27T12:07:19.000Z",
+   "fecha": "2026-12-27T15:55:42.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "La ansiedad por el avance de la IA inspira la palabra del año en Japón",
-   "url": "https://actualidad-rt.com/actualidad/644845-ansiedad-avance-ia-inspira-palabra-ano-japon",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T12:00:52.000Z",
+   "titulo": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+   "url": "https://www.bbc.com/mundo/articles/ck2003991qd9o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-27T15:54:58.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "DW verifica: una selección de los bulos virales de 2026",
+   "url": "https://www.dw.com/es/dw-verifica-una-selecci%C3%B3n-de-los-bulos-virales-de-2026/a-80289942",
+   "medio": "DW Español",
+   "fecha": "2026-12-27T15:48:00.000Z",
    "tema": "Tecnología"
+  },
+  {
+   "titulo": "Alertan sobre las peligrosas bacterias que los soldados ucranianos llevan a Europa",
+   "url": "https://actualidad-rt.com/actualidad/644859-alertan-peligrosas-bacterias-soldados-ucranianos",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T15:23:12.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Harry Potter logra el mayor debut de HBO en el Reino Unido desde el final de 'Juego de tronos'",
+   "url": "https://actualidad-rt.com/actualidad/644861-harry-potter-logra-mayor-debut-hbo-juego-tronos",
+   "medio": "RT en Español",
+   "fecha": "2026-12-27T15:05:51.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Israel mata a un comandante militar de Hezbolá en un ataque en Líbano y Beirut denuncia una escalada",
+   "url": "https://www.france24.com/es/medio-oriente/20261227-israel-mata-a-un-comandante-militar-de-hezbol%C3%A1-en-un-ataque-en-l%C3%ADbano-y-beirut-denuncia-una-escalada",
+   "medio": "France 24",
+   "fecha": "2026-12-27T15:02:49.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "EE. UU. despliega una veintena de aviones cisterna en Florida en medio de la tensión con Cuba",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-27T14:45:37.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Netanyahu llama a mantener las protestas contra el Gobierno israelí, que promete tolerancia cero ante la violencia",
+   "url": "https://www.france24.com/es/medio-oriente/20261227-netanyahu-llama-a-mantener-las-protestas-contra-el-gobierno-israel%C3%AD-que-promete-tolerancia-cero-ante-la-violencia",
+   "medio": "France 24",
+   "fecha": "2026-12-27T14:37:08.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Ucrania confirma uso de misil FP-7 en ataque a fábrica rusa",
+   "url": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-f%C3%A1brica-rusa/a-80301086",
+   "medio": "DW Español",
+   "fecha": "2026-12-27T14:37:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+   "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-27T14:12:31.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
+   "url": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T14:10:20.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Serbia celebra elecciones presidenciales en medio de una transición política y con baja participación",
+   "url": "https://www.france24.com/es/europa/20261227-serbia-celebra-elecciones-presidenciales-en-medio-de-una-transici%C3%B3n-pol%C3%ADtica-y-con-baja-participaci%C3%B3n",
+   "medio": "France 24",
+   "fecha": "2026-12-27T13:32:03.000Z",
+   "tema": "Política"
   },
   {
    "titulo": "Presidente libanés denuncia “escalada peligrosa” tras ataque israelí",
    "url": "https://www.dw.com/es/presidente-liban%C3%A9s-denuncia-escalada-peligrosa-tras-ataque-israel%C3%AD/a-80300740",
    "medio": "DW Español",
    "fecha": "2026-12-27T11:57:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Le preguntan a Putin qué le susurró Trump al oído y esta es su respuesta",
-   "url": "https://actualidad-rt.com/actualidad/644844-le-preguntar-putin-le-susurrar-trump",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T11:42:04.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -191,13 +261,6 @@
    "tema": "Tecnología"
   },
   {
-   "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
-   "url": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:00.000Z",
-   "tema": "Economía"
-  },
-  {
    "titulo": "Polonia afirma que un posible dron ruso se estrelló en su territorio",
    "url": "https://www.dw.com/es/polonia-afirma-que-un-posible-dron-ruso-se-estrell%C3%B3-en-su-territorio/a-80299516",
    "medio": "DW Español",
@@ -247,13 +310,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Al menos once muertos dejan nuevos ataques israelíes en Gaza",
-   "url": "https://www.dw.com/es/al-menos-once-muertos-dejan-nuevos-ataques-israel%C3%ADes-en-gaza/a-80299512",
-   "medio": "DW Español",
-   "fecha": "2026-12-27T00:09:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Simpatizantes de Hezbolá retoman las protestas y bloquean la vía al aeropuerto de Beirut",
    "url": "https://www.france24.com/es/medio-oriente/20261226-simpatizantes-de-hezbol%C3%A1-retoman-las-protestas-y-bloquean-la-v%C3%ADa-al-aeropuerto-de-beirut",
    "medio": "France 24",
@@ -272,55 +328,6 @@
    "url": "https://www.france24.com/es/video/20261226-cuba-bajo-presi%C3%B3n-qu%C3%A9-significan-los-movimientos-militares-de-ee-uu",
    "medio": "France 24",
    "fecha": "2026-12-26T20:20:31.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "El fenómeno de El Niño golpea a Paraguay y Ecuador con fuertes lluvias",
-   "url": "https://www.france24.com/es/video/20261226-el-fen%C3%B3meno-de-el-ni%C3%B1o-golpea-a-paraguay-y-ecuador-con-fuertes-lluvias",
-   "medio": "France 24",
-   "fecha": "2026-12-26T20:19:47.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Polonia afirma que un dron ruso violó su espacio aéreo en medio de las tensiones entre la OTAN y Moscú",
-   "url": "https://www.france24.com/es/europa/20261226-polonia-afirma-que-un-dron-ruso-viol%C3%B3-su-espacio-a%C3%A9reo",
-   "medio": "France 24",
-   "fecha": "2026-12-26T19:56:06.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Guerra en Ucrania: Rusia ataca Kiev una hora después de que terminara la tregua navideña",
-   "url": "https://www.france24.com/es/video/20261226-guerra-en-ucrania-rusia-ataca-kiev-una-hora-despu%C3%A9s-de-que-terminara-la-tregua-navide%C3%B1a",
-   "medio": "France 24",
-   "fecha": "2026-12-26T19:24:56.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Tensión en Bangladesh por el posible regreso de Sheikh Hasina",
-   "url": "https://www.france24.com/es/video/20261226-tensi%C3%B3n-en-bangladesh-por-el-posible-regreso-de-sheikh-hasina",
-   "medio": "France 24",
-   "fecha": "2026-12-26T19:22:35.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Luto en Brasil: 14 adultos mayores fallecidos tras un incendio en una casa de retiro",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-luto-en-brasil-14-adultos-mayores-fallecidos-tras-un-incendio-en-una-casa-de-retiro",
-   "medio": "France 24",
-   "fecha": "2026-12-26T18:50:12.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "'Emily in Paris': ¿qué repercusiones económicas y culturales ha tenido para Francia?",
-   "url": "https://www.france24.com/es/programas/francia-en-foco/20261226-emily-in-paris-qu%C3%A9-repercusiones-econ%C3%B3micas-y-culturales-ha-tenido-para-francia",
-   "medio": "France 24",
-   "fecha": "2026-12-26T17:46:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos",
-   "url": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos",
-   "medio": "France 24",
-   "fecha": "2026-12-26T17:10:49.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -407,13 +414,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-24T21:30:13.000Z",
    "tema": "Ciencia"
-  },
-  {
-   "titulo": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
-   "url": "https://www.bbc.com/mundo/articles/cqz00m8npv77o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-24T12:28:58.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Derrame Los Bronces: Exdirectora del SEA explica sanciones y delitos ambientales | Sonar Informativo",
