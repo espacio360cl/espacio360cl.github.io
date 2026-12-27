@@ -1,17 +1,17 @@
 {
- "revisado": "2026-12-27T04:22:07.749Z",
+ "revisado": "2026-12-27T04:23:32.144Z",
  "fuentes": [
-  {
-   "medio": "BBC News Mundo",
-   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "ok": true,
-   "titulares": 31
-  },
   {
    "medio": "France 24",
    "url": "https://www.france24.com/es/rss",
    "ok": true,
    "titulares": 24
+  },
+  {
+   "medio": "BBC News Mundo",
+   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+   "ok": true,
+   "titulares": 31
   },
   {
    "medio": "El País",
@@ -20,10 +20,10 @@
    "titulares": 24
   },
   {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
    "ok": true,
-   "titulares": 38
+   "titulares": 11
   },
   {
    "medio": "El País",
@@ -38,10 +38,10 @@
    "titulares": 27
   },
   {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
    "ok": true,
-   "titulares": 11
+   "titulares": 38
   },
   {
    "medio": "El País",
