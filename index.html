@@ -93,19 +93,19 @@ section.entra{animation:entra .42s cubic-bezier(.2,.7,.2,1)}
 h2 a.abre{text-decoration:none}h2 a.abre:hover{color:var(--vt)}h2 a.abre::after{content:" ›";color:var(--vt);font-weight:700}
 body.vista h2 a.abre{pointer-events:none}body.vista h2 a.abre::after{content:none}
 @media(max-width:760px){header .wrap{height:auto;flex-wrap:wrap;padding-top:8px;gap:0 8px}header nav{order:3;flex:0 0 100%;scrollbar-width:none}header nav::-webkit-scrollbar{display:none}.marca{margin-right:auto}html{scroll-padding-top:116px}#radio{max-height:calc(100vh - 128px)!important}}
-/* Barra azul Shazam: logo y ojo blancos y pestañas con forma de teja (igual en diurno y oscuro) */
-header{background:linear-gradient(#0088ff,#0074ea);color:#fff;border-bottom:1px solid #082567}
+/* Barra azul Shazam: logo y ojo blancos y pestañas con forma de teja (azul en diurno, verde en oscuro); las tejas llegan al borde de abajo */
+header{--b1:light-dark(#0088ff,#4cbb17);--b2:light-dark(#0074ea,#41a612);--t1:light-dark(#0079ec,#33870f);--t2:light-dark(#0068d6,#2a730b);--to:light-dark(#0057b8,#205a07);--osc:light-dark(#082567,#101b22);background:linear-gradient(var(--b1),var(--b2));color:#fff;border-bottom:1px solid var(--osc)}
 .marca .lg::before{background:#fff;-webkit-mask-image:url(marca/logo-ojo-barra.svg);mask-image:url(marca/logo-ojo-barra.svg)}.marca .lg::after{background:#fff}
 header nav{align-self:stretch;gap:0;padding:0 2px}
-header nav a,header nav a[aria-current]{display:flex;align-items:center;flex:none;height:52px;padding:0 12px;margin-left:-1.5px;border:1.5px solid #ffffffb8;border-top:0;border-radius:0 0 17px 17px;background:linear-gradient(#0079ec,#0068d6);color:#fff;font-weight:700;box-shadow:none;white-space:nowrap}
-header nav a:hover{background:#0057b8;color:#fff}
-header nav a[aria-current]{background:#082567;color:#fff}
+header nav a,header nav a[aria-current]{display:flex;align-items:center;flex:none;height:64px;padding:0 12px;margin-left:-1.5px;border:1.5px solid #ffffffb8;border-top:0;border-radius:0 0 17px 17px;background:linear-gradient(var(--t1),var(--t2));color:#fff;font-weight:700;box-shadow:none;white-space:nowrap}
+header nav a:hover{background:var(--to);color:#fff}
+header nav a[aria-current]{background:var(--osc);color:#fff}
 header :focus-visible{outline:3px solid #fff;outline-offset:-3px}
-header #luz{border-color:#ffffffb8}header #luz button{color:#fff}header #luz button:hover{background:#ffffff2e;color:#fff}
+header #luz{border-color:#ffffffb8}header #luz button{color:light-dark(#fff,#0a1604)}header #luz button:hover{background:#ffffff2e;color:#fff}
 :root[data-theme] header #luz button:is([data-luz=light],[data-luz=dark]){border-color:#ffffffb8}
-:root[data-theme=light] header #luz [data-luz=light],:root[data-theme=dark] header #luz [data-luz=dark]{background:#fff;color:#082567}
-#mus{background:#fff;color:#082567}
-@media(max-width:760px){header nav{border-top:1.5px solid #ffffffb8}header nav a,header nav a[aria-current]{height:44px}header .wrap{padding-bottom:6px}}
+:root[data-theme=light] header #luz [data-luz=light],:root[data-theme=dark] header #luz [data-luz=dark]{background:#fff;color:var(--osc)}
+#mus{background:#fff;color:var(--osc)}
+@media(max-width:760px){header nav{border-top:1.5px solid #ffffffb8}header nav a,header nav a[aria-current]{height:44px}header .wrap{padding-bottom:0}header .marca{margin-bottom:6px}}
 </style>
 <header>
   <div class="wrap">
