@@ -38,6 +38,8 @@ window.RADIO = [
       // Incorporados el 25-12-2026: Queens of the Stone Age, Jack White, Los Jaivas, Aguaturbia,
       // All Them Witches, King Gizzard & The Lizard Wizard, Rival Sons (dos temas)
       ...temas(`eAOIpDUDGX4 ru5afNNSPeU D_Jjc7CGTug Ggh6zDcGSUk GBdL6hMKJYM lkZd2lBQb2c FvwaWD9PBqc WnEZzLSPNZY`),
+      // Incorporados el 27-12-2026: Shocking Blue (dos temas), Jefferson Airplane, The Beatles, Nirvana, Red Hot Chili Peppers
+      ...temas(`8LhkyyCvUHk y-eWMYe-ss8 a-C9pUGszsw A_MjCqQoLLA QECJ9pCyhns OM9uMJWtNww`),
     ],
   },
   {
