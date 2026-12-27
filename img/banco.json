@@ -918,5 +918,15 @@
   "licencia": "CC BY 2.0",
   "licUrl": "https://creativecommons.org/licenses/by/2.0",
   "fuente": "https://commons.wikimedia.org/wiki/File:Pointe_des_Almadies_-_Senegal.jpg"
+ },
+ "curico": {
+  "src": "img/curico.jpg",
+  "archivo": "Curico vom Cerro aus.JPG",
+  "alt": "Vista de Curicó desde el cerro Condell",
+  "temas": "Curicó, Maule, ciudad, arqueología, Tutuquén",
+  "autor": "Ludwig",
+  "licencia": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Curico_vom_Cerro_aus.JPG"
  }
 }
