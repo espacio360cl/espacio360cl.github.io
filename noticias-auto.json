@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T04:12:54.790Z",
+ "actualizado": "2026-12-27T04:13:40.424Z",
  "noticias": [
   {
    "titulo": "Exvocera de Zelenski: \"La industria siderúrgica de Ucrania prácticamente ha desaparecido\"",
@@ -49,13 +49,6 @@
    "medio": "RT en Español",
    "fecha": "2026-12-27T02:30:45.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Claudio Orrego, gobernador de Santiago, por los tóxicos en el río Mapocho: “El dolor de todos es que nos contaminaron el alma de la ciudad”",
-   "url": "https://elpais.com/chile/2026-12-27/claudio-orrego-gobernador-de-santiago-por-los-toxicos-en-el-rio-mapocho-el-dolor-de-todos-es-que-nos-contaminaron-el-alma-de-la-ciudad.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T02:00:00.000Z",
-   "tema": "Chile"
   },
   {
    "titulo": "Polonia afirma que un posible dron ruso se estrelló en su territorio",
@@ -336,6 +329,13 @@
    "medio": "El País",
    "fecha": "2026-12-26T09:30:00.000Z",
    "tema": "Internacional"
+  },
+  {
+   "titulo": "Una madre deportada, una hija en Florida y la amenaza de un ataque a Cuba",
+   "url": "https://elpais.com/us/migracion/2026-12-26/una-madre-deportada-una-hija-en-florida-y-la-amenaza-de-un-ataque-a-cuba.html",
+   "medio": "El País",
+   "fecha": "2026-12-26T09:30:00.000Z",
+   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
