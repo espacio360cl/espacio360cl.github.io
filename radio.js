@@ -35,12 +35,17 @@ window.RADIO = [
         TLSpj7q6_mM bpOSxM0rNPM VQH8ZTgna3Q pK7egZaT3hs ma9I9VBKPiw qU9mHegkTc4 6366dxFf-Os JnfyjwChuNU 8DyziWtkfBw
         yuFI5KSPAt4 Sb5aq5HcS1A 0J2QdDbelmY TOypSnKFHrE b8-tXG8KrWs GhCXAiNz9Jo cKyG1dRoDlA 7QU1nvuxaMA UroPqMsr3UU
         Pgum6OT_VH8 qI-95cTMeLM ShCRN3tFy80 gGdGFtwCNBE Qm5daqD4Xzo`),
+      // Incorporados el 25-12-2026: Queens of the Stone Age, Jack White, Los Jaivas, Aguaturbia,
+      // All Them Witches, King Gizzard & The Lizard Wizard, Rival Sons (dos temas)
+      ...temas(`eAOIpDUDGX4 ru5afNNSPeU D_Jjc7CGTug Ggh6zDcGSUk GBdL6hMKJYM lkZd2lBQb2c FvwaWD9PBqc WnEZzLSPNZY`),
     ],
   },
   {
     genero: "Electrónica",
     nota: "Techno, tech house, house y melódico",
     // Selección hecha a partir de las listas de YouTube de José: «tecno para estudiar», «work», «Music» y «Dance»
+    // Incorporados el 25-12-2026 (última línea): Boris Brejcha, ARTBAT (dos temas), Rafa Barrios, Boris Brejcha con Deniz Bul,
+    // The Chemical Brothers (remix de ARTBAT), Justice y Matteo Dentone
     temas: temas(`
       zwzyyquVXg4 pK4Vwz8hfCk w-C_6SeE4-w JX_i2So2E6w oee_1wpJeaE 2ESdD_6fltI kT6mc2vEp2M Mat6pN026kU TpKLA-sPA6s pPnWTZlJEgc
       HNkfAjBjqdI tf0jC8_rWA4 Gh__xf98RjY Q-WV9Fzq7y0 7XkUARNUP2I 2WjIITY-Kwo Qlbi-cNCqSE 488paN09KiE yYIJuFFJd7Q yCwzA8XNBrg
@@ -70,6 +75,7 @@ window.RADIO = [
       JuYc5vHwHwo 6ookgzRs67o itoFPTVz1f4 -YwHBnD3Ywg l4Kfsu1ozls THWeiq4z2Yw cTzplc9MoPU fdixQDPA2h0 -53sO8FqDhw CcLFabO9tqg
       1myVmc3mNtU O9ojWHG_hVw diHRG5ZQ9Oo m-aybxqwypQ 3spTjCMUBTc LpSBF6C5OGw K2lFQymILdQ fjX258XsDFM YjEZxIBt088 9QnELHa_2B0
       Aqy68yIsNOI MTaKzlncYkU LO2RPDZkY88 XMCL7cEm8hA ucjs1b2e1mo V8isZ81iB-0 uijFA9Qy3RQ FdA52-Jy7MM Ov9RdQj3sS4 N783R0yXpC8
-      RvtnslshgOs lOAuAgJ-AOI z7q_XpiVLhY 5HbM_oVnTgc`),
+      RvtnslshgOs lOAuAgJ-AOI z7q_XpiVLhY 5HbM_oVnTgc
+      5pUqDIfrPaM 6_BdJlSq8Fw PpQbVaFpNRY 7EVu3eX747g tS1zHRkcQxg -XTVZCkIxNs JWxoRY7AFSw -0JWk5TQtMs`),
   },
 ];
