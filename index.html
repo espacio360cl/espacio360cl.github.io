@@ -373,9 +373,10 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 .mopc summary,.mas>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:8px;list-style:none}.mopc summary::-webkit-details-marker,.mas>summary::-webkit-details-marker{display:none}
 .mopc summary::before,.mas>summary::before{content:"+";font-size:24px;line-height:1;width:1em;text-align:center}.mopc[open] summary::before,.mas[open]>summary::before{content:"\2212"}
 .mopc summary{font-size:15px;color:var(--soft);padding:0 6px}.mopc .mctl{padding:4px 6px 8px}
-.pf{margin-top:16px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
-.pf .pfh{background:var(--c);color:var(--ct);display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 20px}.pf .pfh h3{font-size:clamp(28px,4vw,42px);line-height:1.05}.pf .pfh p{margin:4px 0 0;font-size:15px}
-.pf .cerrar{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:none;color:inherit;font-size:34px;line-height:1;cursor:pointer}
+.fpa{margin-top:16px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.fpa .pfh{background:var(--c);color:var(--ct);display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 20px}.fpa .pfh h3{font-size:clamp(28px,4vw,42px);line-height:1.05}.fpa .pfh p{margin:4px 0 0;font-size:15px}
+.fpa .cerrar{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:none;color:inherit;font-size:34px;line-height:1;cursor:pointer}
+#regs{padding:16px 20px;border-bottom:1px solid var(--line);min-height:340px}#fichaMu #regs h4{margin:0 0 2px}#regs .ayuda{margin:0 0 10px;font-size:15px}#regs #mapaReg{max-height:520px}#regs .rlist{max-height:250px}#fichaReg h5{margin-top:14px}
 .pfn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0;padding:14px 20px;border-bottom:1px solid var(--line)}.pfn dt{font-size:14px;color:var(--soft)}.pfn dd{margin:2px 0 0;font-weight:700;font-size:18px;overflow-wrap:anywhere}
 .pfg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;padding:18px 20px}.pfg h4{display:flex;align-items:center;gap:8px}#fichaMu .pfg h4{margin:0 0 4px}.pfg .ayuda{margin:0 0 12px;font-size:15px}
 .rubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
@@ -391,7 +392,7 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 .rk .n{color:var(--soft);font-variant-numeric:tabular-nums}.rk .q i{display:block;height:6px;border-radius:3px;margin-top:3px}.rk .w{font-weight:700;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
 .rk .yo button{background:color-mix(in oklab,var(--c) 18%,var(--card));font-weight:800}
 .mas{border-top:1px solid var(--line);padding:4px 20px}.mas[open]{padding-bottom:16px}
-@media(max-width:860px){.pfg{grid-template-columns:minmax(0,1fr)}.pfn{grid-template-columns:repeat(2,minmax(0,1fr))}.pf .pfh,.pfn,.pfg,.mas{padding-left:14px;padding-right:14px}}
+@media(max-width:860px){.pfg{grid-template-columns:minmax(0,1fr)}.pfn{grid-template-columns:repeat(2,minmax(0,1fr))}.fpa .pfh,#regs,.pfn,.pfg,.mas{padding-left:14px;padding-right:14px}}
 @media(max-width:520px){.rubs{grid-template-columns:repeat(2,minmax(0,1fr))}.mundo .lienzo{padding:8px}}
 .mgrid{columns:3 300px;column-gap:16px}.mgrid>.panel{break-inside:avoid;margin:0 0 16px;display:inline-block;width:100%}
 .mgrid{columns:3 300px;column-gap:16px}.mgrid>.panel{break-inside:avoid;margin:0 0 16px;display:inline-block;width:100%}
@@ -405,7 +406,7 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 .tend ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 24px}.tend li{display:flex;gap:10px}.tend li p{margin:0;font-size:16px}.tend li span{flex:none;font-size:15px;line-height:1.7;color:var(--soft)}.tend .sube span{color:light-dark(#3f8f26,#6fbf47)}.tend .baja span{color:light-dark(#c2543a,#e07f63)}
 .analisis{background:var(--tinte);color:light-dark(#16232a,#e8eef0);border-color:light-dark(#d3dfd6,#101b22)}.analisis .lead{color:inherit;margin-bottom:14px}.analisis .pie{color:light-dark(#44545c,#b9c7cd)}.fpais{margin:12px 0 14px}.fpais img{display:block;width:100%;height:auto;max-height:380px;aspect-ratio:21/9;object-fit:cover;border-radius:12px}.fpais figcaption{font-size:14px;color:light-dark(#44545c,#b9c7cd);margin-top:6px}.analisis a{color:var(--vl)}.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-bottom:12px}.agrid b{color:var(--vl)}.agrid p{margin:4px 0 0;font-size:15px}
 .rgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
-#mapaReg{width:100%;height:auto;max-height:640px;display:block}#mapaReg path{stroke:light-dark(#fff,#0c1418);stroke-width:.8;cursor:pointer}#mapaReg path:hover{opacity:.75}#mapaReg path.sel{stroke:var(--ink);stroke-width:2.4}
+#mapaReg{width:100%;height:auto;max-height:640px;display:block}#mapaReg path{stroke:light-dark(#fff,#0c1418);stroke-width:.8;cursor:pointer}#mapaReg path:hover{opacity:.75}#mapaReg path.sel{stroke:var(--ink);stroke-width:3.2;vector-effect:non-scaling-stroke}
 #fichaReg h5{font-size:28px;font-weight:800;margin:18px 0 2px;line-height:1.1}.sub2{margin:0 0 8px;color:var(--soft);font-size:15px}
 .rlist{max-height:320px;overflow-y:auto;padding-right:6px}
 @media(max-width:860px){.rgrid{grid-template-columns:minmax(0,1fr)}}
@@ -428,7 +429,7 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
     <div id="tab-mundo" class="mundo">
       <div class="lienzo">
         <svg id="mapaMu" role="group" aria-label="Mapa interactivo de todos los países del mundo"></svg>
-        <div id="leyendaMu" class="leyenda" hidden></div>
+        <div id="leyendaMu" class="leyenda"></div>
         <details class="mopc"><summary>Buscar un país, acercar o cambiar los colores</summary>
           <div class="mctl"><div><label class="sel" for="selPais">Buscar un país</label><select id="selPais"></select></div>
           <div class="modo" id="zonaMu" role="group" aria-label="Acercar a un continente"></div>

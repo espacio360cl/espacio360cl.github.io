@@ -18,7 +18,7 @@ const nombre = a => { if (PROPIO[a]) return PROPIO[a]; try { const n = DN && DN.
 
 // Destinos de las exportaciones de Chile (SUBREI, 2025, US$ millones y %)
 const DEST = Object.fromEntries([["CN", 38969, 35.4], ["US", 18371, 16.7], ["JP", 8580, 7.8], ["KR", 5015, 4.6], ["BR", 4894, 4.4], ["IN", 4069, 3.7], ["NL", 2174, 2.0], ["PE", 2174, 2.0], ["ES", 2097, 1.9], ["MX", 1963, 1.8]].map(([a, mm, p], i) => [a, { mm, p, pos: i + 1 }]));
-let D = {}, F = {}, T = {}, S = {}, sel = "", modo = "pais", pedido = 0, rubro = "", orden = "v", todo = false;
+let D = {}, F = {}, T = {}, S = {}, sel = "", modo = "pob", pedido = 0, rubro = "", orden = "v", todo = false;
 
 const dato = (a, k) => (D[a] || {})[k];
 const ult = (a, k) => { const v = dato(a, k); return !v ? null : Array.isArray(v[0]) ? [v.at(-1)[1], v.at(-1)[0]] : v; };
@@ -33,15 +33,15 @@ const PALETA = ["#a50044", "#ef0107", "#da291c", "#2a52be", "#0a5cff", "#4a90d9"
 const COLORES = "ubuqsjfjcfscaqlymddmtylnckngizhpcfnaixxpvdwqbybmwcfclpqwdthnoihyoiefveyftzoaczgkxbsoqlukkmokddjgthltwgkpimrkiuvuytgsrohrvuurxqerfuutzwwyjavnejtgeaqxwnazhonlynmwjcfnpbpgxvzdjssuswpskhrbbofyhalvmvhzbarvqregzctdqiwiseorbaxlkpgejiqdsmazcubeeixst";
 const colorDe = a => PALETA[COLORES.charCodeAt(porA[a]) - 97] || "#4a90d9";
 const tinta = h => { const [r, g, b] = [1, 3, 5].map(i => Math.pow(parseInt(h.slice(i, i + 2), 16) / 255, 2.2)); return .2126 * r + .7152 * g + .0722 * b > .3 ? "#101a20" : "#fff"; };
-const escala = c => [["#fff", 28], ["#fff", 58], ["#fff", 100], ["#000", 74], ["#000", 50]].map(([x, p]) => `color-mix(in oklab,${c} ${p}%,${x})`);
 
+// El mapamundi va en una sola escala: azul en modo diurno, verde en modo oscuro
+const RAMPA = ["light-dark(#d6e6fb,#dcefcf)", "light-dark(#9cc3f3,#a9d98a)", "light-dark(#5594e3,#6fbf47)", "light-dark(#1f5fc0,#3f8f26)", "light-dark(#123a7d,#1f5a16)"];
 const MODOS = {
-  pais: { t: "Un color por país" },
-  pob: { r: ["#d6e6fb", "#9cc3f3", "#5594e3", "#1f5fc0", "#123a7d"], t: "Población", v: a => (pob(a) || [])[0], c: [5e6, 2e7, 6e7, 2e8], f: x => num(x / 1e6) + " mill.", l: "Habitantes" },
-  pibpc: { r: ["#eadcf7", "#c9a6ea", "#9f68d3", "#7136ad", "#45197a"], t: "PIB por persona", v: a => (pibpc(a) || [])[0], c: [5000, 15000, 30000, 60000], f: x => "$" + num(x), l: "Dólares por habitante al año, ajustados por el costo de la vida" },
-  crec: { r: ["#fde3c8", "#fbbd82", "#f58f3a", "#d0640f", "#8a3d05"], t: "Crecimiento", v: crec5, c: [0, 2, 4, 6], f: x => num(x) + " %", l: "Crecimiento promedio anual del PIB en los últimos 5 años con dato" },
-  prod: { r: ["#fbd9e8", "#f3a0c5", "#dd5a97", "#ae1f62", "#6d1030"], t: "Productividad", v: a => (ult(a, "prod") || [])[0], c: [15000, 35000, 70000, 110000], f: x => "$" + num(x), l: "Lo que produce al año, en promedio, cada persona que trabaja (dólares comparables entre países)" },
-  chile: { r: ["#fcd5d0", "#f7a094", "#ec5c4a", "#c8231a", "#7d0f0c"], t: "Ventas de Chile", v: a => (DEST[a] || {}).p, c: [2, 4, 10, 20], f: x => num(x) + " %", l: "Parte de las exportaciones chilenas de 2025 que fue a cada país (10 principales destinos)" },
+  pob: { t: "Población", v: a => (pob(a) || [])[0], c: [5e6, 2e7, 6e7, 2e8], f: x => num(x / 1e6) + " mill.", l: "Habitantes" },
+  pibpc: { t: "PIB por persona", v: a => (pibpc(a) || [])[0], c: [5000, 15000, 30000, 60000], f: x => "$" + num(x), l: "Dólares por habitante al año, ajustados por el costo de la vida" },
+  crec: { t: "Crecimiento", v: crec5, c: [0, 2, 4, 6], f: x => num(x) + " %", l: "Crecimiento promedio anual del PIB en los últimos 5 años con dato" },
+  prod: { t: "Productividad", v: a => (ult(a, "prod") || [])[0], c: [15000, 35000, 70000, 110000], f: x => "$" + num(x), l: "Lo que produce al año, en promedio, cada persona que trabaja (dólares comparables entre países)" },
+  chile: { t: "Ventas de Chile", v: a => (DEST[a] || {}).p, c: [2, 4, 10, 20], f: x => num(x) + " %", l: "Parte de las exportaciones chilenas de 2025 que fue a cada país (10 principales destinos)" },
 };
 
 // ---------- rubros de la economía. v: cuánto produce (mundo/sectores.json); p: cuánto pesa en su economía
@@ -78,14 +78,13 @@ const SIN = "light-dark(#d4dadd,#2e4046)";
 function pintar() {
   const m = MODOS[modo];
   caminos.forEach((e, i) => {
-    const p = MU.paises[i], v = p.a && m.v ? m.v(p.a) : null;
-    const col = !p.a || p.a === "AQ" ? SIN : modo === "pais" ? colorDe(p.a) : modo === "chile" && p.a === "CL" ? "var(--fondo)" : v == null ? SIN : m.r[clase(v, m.c)];
+    const p = MU.paises[i], v = p.a ? m.v(p.a) : null;
+    const col = !p.a || p.a === "AQ" ? SIN : modo === "chile" && p.a === "CL" ? "var(--fondo)" : v == null ? SIN : RAMPA[clase(v, m.c)];
     e.style.fill = col; if (e._c) { e._c.style.fill = col; e._c.classList.toggle("sel", p.a === sel); }
     e.classList.toggle("sel", !!p.a && p.a === sel);
   });
   const s = sel && caminos[porA[sel]]; if (s) gP.append(s);
-  $("#leyendaMu").hidden = modo === "pais";
-  $("#leyendaMu").innerHTML = modo === "pais" ? "" : m.r.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "menos de " + m.f(m.c[0]) : i === 4 ? m.f(m.c[3]) + " o más" : m.f(m.c[i - 1]) + " a " + m.f(m.c[i])}</span>`).join("") + `<span><i style="background:${SIN}"></i>sin dato</span><span style="flex-basis:100%">${esc(m.l)}</span>`;
+  $("#leyendaMu").innerHTML = RAMPA.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "menos de " + m.f(m.c[0]) : i === 4 ? m.f(m.c[3]) + " o más" : m.f(m.c[i - 1]) + " a " + m.f(m.c[i])}</span>`).join("") + `<span><i style="background:${SIN}"></i>sin dato</span><span style="flex-basis:100%">${esc(m.l)}</span>`;
 }
 $("#modoMu").innerHTML = "<span>Colorear por:</span>" + Object.entries(MODOS).map(([k, m]) => `<button data-m="${k}" aria-pressed="${k === modo}">${m.t}</button>`).join("");
 $("#modoMu").addEventListener("click", e => { const b = e.target.closest("[data-m]"); if (!b) return; modo = b.dataset.m; document.querySelectorAll("#modoMu [data-m]").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); });
@@ -146,12 +145,13 @@ function ficha() {
     const pos = ranking(k, "v").findIndex(x => x[0] === a) + 1;
     return `<button class="rub" data-rub="${k}" aria-pressed="${k === rubro}">${icono(k)}<b>${R.t}</b><span class="cu">${q ? (q[0] < .05 ? "Casi 0" : num(q[0], 1) + " %") : R.f(v[0])}</span><small>${q ? "de su economía" : "al año"}${pos ? ` · n.° ${pos} del mundo` : ""}</small></button>`;
   }).join("");
-  $("#fichaMu").innerHTML = `<article class="pf" style="--c:${c};--ct:${tinta(c)}">
+  $("#fichaMu").innerHTML = `<article class="fpa" style="--c:${c};--ct:${tinta(c)}">
     <div class="pfh"><div><h3>${esc(nombre(a))}</h3><p>${[cap ? "Capital: " + esc(cap) : "", esc(p.c || "")].filter(Boolean).join(" · ")}</p></div><button class="cerrar" data-cerrar aria-label="Cerrar la ficha">&times;</button></div>
+    <div id="regs"></div>
     <dl class="pfn">${dn("Población", P && num(P[0]))}${dn("Economía (PIB)", con(a, "pib", usd))}${dn("PIB por persona", Q && "$ " + num(Q[0]))}${dn("Creció", cr && num(cr[0], 1) + ` % <span class="an">${cr[1]}</span>`)}</dl>
     <div class="pfg"><div>${tejas ? `<h4>De qué vive su economía</h4><p class="ayuda">Toca un rubro para ver el ranking de países.</p><div class="rubs">${tejas}</div>` : `<p class="ayuda">No hay datos por rubro para este territorio.</p>`}</div><div id="rank"></div></div>
     <details class="mas"${todo ? " open" : ""}><summary>Ver todos los datos de ${esc(nombre(a))}</summary><div id="detalle"></div></details></article>`;
-  rank();
+  rank(); regiones(a);
   const m = $("#fichaMu .mas"), abre = () => { if (m.open && !$("#detalle").childElementCount) detalle(); };
   m.addEventListener("toggle", () => { todo = m.open; abre(); }); abre();
 }
@@ -168,7 +168,7 @@ function rank() {
   const ol = caja.querySelector("ol"); if (vista.de === rubro + o) ol.scrollTop = vista.y; else vista.y = 0; vista.de = rubro + o;
   ol.addEventListener("scroll", () => vista.y = ol.scrollTop, { passive: true });
 }
-const PISTA = `<p class="ayuda pista">Toca un país para ver de qué vive su economía.</p>`;
+const PISTA = `<p class="ayuda pista">Toca un país para ver su mapa, sus regiones y de qué vive su economía.</p>`;
 function cerrar() { sel = ""; $("#selPais").value = ""; pintar(); $("#fichaMu").innerHTML = PISTA; }
 
 // ---------- todos los datos del país (se arman al abrir «Ver todos los datos»)
@@ -191,9 +191,7 @@ function detalle() {
   $("#detalle").innerHTML = `
     ${an ? `<div class="panel analisis"><h4>Hacia dónde va</h4>${fotoPais(an)}<p class="lead">${esc(an.resumen)}</p><div class="agrid">${(an.sectores || []).map(s => `<div><b>${esc(s.t)}</b><p>${esc(s.d)}</p></div>`).join("")}</div>${an.ciencia ? `<p><b>Ciencia y tecnología:</b> ${esc(an.ciencia)}</p>` : ""}${an.riesgos ? `<p><b>Riesgos:</b> ${esc(an.riesgos)}</p>` : ""}<p class="pie">Análisis del ${esc(new Date(an.fecha + "T12:00:00").toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" }))}. Fuentes: ${(an.fuentes || []).map(x => `<a href="${esc(enlace(x.url))}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join("; ")}.</p></div>` : ""}
     ${t.length ? `<div class="panel tend"><h4>Tendencias en los datos</h4><ul>${t.map(([s, x]) => `<li class="${s}"><span aria-label="${DICE[s]}" title="${DICE[s]}">${FLECHA[s]}</span><p>${x}</p></li>`).join("")}</ul><p class="pie">Calculadas con las series del Banco Mundial. Sirven para orientarse; no son una recomendación de inversión.</p></div>` : ""}
-    <div class="mgrid">${paneles.map(([h, c]) => `<section class="panel"><h4>${h}</h4>${c}</section>`).join("") || `<div class="panel"><p>No hay estadísticas internacionales disponibles para este territorio.</p></div>`}</div>
-    <div id="regs" class="panel"></div>`;
-  regiones(a);
+    <div class="mgrid">${paneles.map(([h, c]) => `<section class="panel"><h4>${h}</h4>${c}</section>`).join("") || `<div class="panel"><p>No hay estadísticas internacionales disponibles para este territorio.</p></div>`}</div>`;
 }
 $("#fichaMu").addEventListener("click", e => { const t = e.target;
   if (t.closest("[data-cerrar]")) return cerrar();
@@ -204,34 +202,51 @@ $("#fichaMu").addEventListener("click", e => { const t = e.target;
 $("#fichaMu").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("div[data-a],div[data-r]")) { e.preventDefault(); e.target.click(); } });
 
 // ---------- regiones del país
+// Un color por región; las vecinas (comparten borde o están cerca) no se repiten
+function colores(R) {
+  const V = {}, C = [], N = R.map(() => new Set()), K = [], uso = PALETA.map(() => 0);
+  const rgb = PALETA.map(h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16))), dist = (a, b) => Math.hypot(...rgb[a].map((v, i) => v - rgb[b][i])) / 442;
+  R.forEach((x, i) => {
+    const P = [...(x.d || "").matchAll(/(-?[\d.]+),(-?[\d.]+)/g)]; let sx = 0, sy = 0;
+    for (const [, p, q] of P) { sx += +p; sy += +q; (V[Math.round(p) + "," + Math.round(q)] ||= new Set()).add(i); }
+    C[i] = P.length ? [sx / P.length, sy / P.length] : [0, 0];
+  });
+  for (const g of Object.values(V)) if (g.size > 1) for (const i of g) for (const j of g) if (i !== j) N[i].add(j);
+  R.forEach((x, i) => {
+    const cerca = K.map((_, j) => j).sort((p, q) => Math.hypot(C[p][0] - C[i][0], C[p][1] - C[i][1]) - Math.hypot(C[q][0] - C[i][0], C[q][1] - C[i][1])).slice(0, 4), v = [...N[i]].filter(j => j < i);
+    let mejor = 0, nota = -Infinity;
+    PALETA.forEach((_, c) => { const n = 3 * Math.min(.4, ...v.map(j => dist(c, K[j]))) + Math.min(.35, ...cerca.map(j => dist(c, K[j]))) - .06 * uso[c]; if (n > nota) { nota = n; mejor = c; } });
+    K[i] = mejor; uso[mejor]++;
+  });
+  return K.map(c => PALETA[c]);
+}
 async function regiones(a) {
   const yo = ++pedido, caja = $("#regs"); caja.innerHTML = `<h4>Regiones</h4><p class="ayuda">Cargando el mapa…</p>`;
   const [g, r] = await Promise.all([traer(`mundo/geo/${a}.json`), traer(`mundo/reg/${a}.json`)]);
   if (yo !== pedido || !caja.isConnected) return;
   if (!g || !g.r.length) { caja.innerHTML = `<h4>Regiones</h4><p class="ayuda">Este territorio no tiene divisiones internas en la fuente del mapa.</p>`; return; }
   const R = g.r.map(x => ({ ...x, ...((r || {})[x.q] || {}) })), conP = R.filter(x => x.p).sort((x, y) => y.p - x.p), tot = conP.reduce((s, x) => s + x.p, 0);
-  const cortes = conP.length > 4 ? [.2, .4, .6, .8].map(q => conP[conP.length - 1 - Math.floor(conP.length * q)].p) : [];
-  const E5 = escala(colorDe(a)), col = x => !x.p || !cortes.length ? E5[1] : E5[clase(x.p, cortes)];
-  let s = R.indexOf(conP[0] || R[0]);
-  caja.innerHTML = `<h4>Las ${R.length} divisiones de ${esc(nombre(a))}</h4><p class="ayuda">Toca una en el mapa o búscala en la lista.${conP.length ? " Más oscuro, más población. El año de cada dato puede variar entre regiones." : ""}</p>
-    <div class="rgrid"><div><svg id="mapaReg" viewBox="0 0 ${g.w} ${g.h}" role="img" aria-label="Mapa de las divisiones de ${esc(nombre(a))}">${R.map((x, i) => x.d ? `<path d="${x.d}" data-r="${i}" style="fill:${col(x)}"><title>${esc(x.n)}</title></path>` : "").join("")}</svg></div>
-    <div><label class="sel" for="selReg">Buscar una región</label><select id="selReg">${R.map((x, i) => `<option value="${i}">${esc(x.n)}</option>`).join("")}</select><div id="fichaReg"></div>
-    ${conP.length > 1 ? `<p class="gt">Ordenadas por población</p><div class="rlist">${conP.slice(0, 60).map(x => `<div class="fila btn-fila" role="button" tabindex="0" data-r="${R.indexOf(x)}"><span>${esc(x.n)}</span><span class="bar"><i style="width:${(58 * x.p / conP[0].p).toFixed(1)}%;background:${col(x)}"></i><em>${num(x.p)}</em></span></div>`).join("")}</div>` : ""}</div></div>`;
+  const tono = colores(R), col = x => tono[R.indexOf(x)];
+  let s = -1;
+  caja.innerHTML = `<h4>Mapa de ${esc(nombre(a))}: ${R.length === 1 ? "una división" : `sus ${R.length} divisiones`}</h4><p class="ayuda">Toca una en el mapa o búscala en la lista.</p>
+    <div class="rgrid"><div><svg id="mapaReg" viewBox="0 0 ${g.w} ${g.h}" role="group" aria-label="Mapa de las divisiones de ${esc(nombre(a))}">${R.map((x, i) => x.d ? `<path d="${x.d}" data-r="${i}" style="fill:${tono[i]}"><title>${esc(x.n)}</title></path>` : "").join("")}</svg></div>
+    <div><label class="sel" for="selReg">Buscar una región</label><select id="selReg"><option value="">Elige una</option>${R.map((x, i) => `<option value="${i}">${esc(x.n)}</option>`).join("")}</select><div id="fichaReg" aria-live="polite"></div>
+    ${conP.length > 1 ? `<p class="gt">Ordenadas por población</p><div class="rlist">${conP.map(x => `<div class="fila btn-fila" role="button" tabindex="0" data-r="${R.indexOf(x)}"><span>${esc(x.n)}</span><span class="bar"><i style="width:${(58 * x.p / conP[0].p).toFixed(1)}%;background:${col(x)}"></i><em>${num(x.p)}</em></span></div>`).join("")}</div>` : ""}</div></div>`;
   const ver = i => {
-    s = +i; const x = R[s];
+    s = i === "" ? -1 : +i; const x = R[s];
     caja.querySelectorAll("#mapaReg path").forEach(p => p.classList.toggle("sel", +p.dataset.r === s)); const q = caja.querySelector(`#mapaReg path[data-r="${s}"]`); if (q) q.parentNode.append(q);
-    $("#selReg").value = s;
+    $("#selReg").value = i;
+    if (!x) { $("#fichaReg").innerHTML = ""; return; }
     const lugar = x.p ? conP.indexOf(x) + 1 : 0;
     $("#fichaReg").innerHTML = `<h5>${esc(x.n)}</h5><p class="sub2">${[x.t, x.l && x.l !== x.n ? "nombre local: " + x.l : ""].filter(Boolean).map(esc).join(" · ")}</p><dl class="dl">${fila("Población", x.p ? `${num(x.p)}${x.f ? ` <span class="an">${x.f}</span>` : ""}` : "", lugar ? `Lugar ${lugar} de ${conP.length} en el país${tot && conP.length === R.length ? `, ${num(100 * x.p / tot, 1)} % del total` : ""}` : "") + fila("Superficie", x.a ? num(x.a, x.a < 100 ? 1 : 0) + " km²" : "") + fila("Densidad", x.p && x.a ? num(x.p / x.a, 1) + " hab/km²" : "") + fila("Capital", x.c && x.c !== x.n ? esc(x.c) : "") + fila("Desarrollo humano", x.h ? `${num(x.h, 3)}${x.hf ? ` <span class="an">${x.hf}</span>` : ""}` : "", "De 0 a 1: resume salud, educación e ingresos")}</dl>${!x.p && !x.a ? `<p class="ayuda">Todavía no hay datos para esta división en la fuente.</p>` : ""}${x.q ? `<p class="pie"><a href="https://www.wikidata.org/wiki/${esc(x.q)}" target="_blank" rel="noopener">Ver la fuente en Wikidata</a></p>` : ""}`;
   };
   caja.onclick = e => { const p = e.target.closest("[data-r]"); if (p) ver(p.dataset.r); };
   $("#selReg").addEventListener("change", e => ver(e.target.value));
-  ver(s);
 }
 function elegir(a) {
   sel = a; $("#selPais").value = a; pintar(); ficha();
   // La ficha queda a la vista sin perder el mapa
-  const y = $("#fichaMu").getBoundingClientRect().top, tope = innerHeight * .5;
+  const y = $("#fichaMu").getBoundingClientRect().top, tope = innerHeight * .34;
   if (y > tope || y < 60) scrollBy({ top: y > tope ? y - tope : y - 90, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
 }
 
