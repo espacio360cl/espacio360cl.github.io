@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-28T12:49:53.441Z",
+ "actualizado": "2026-12-28T12:56:58.663Z",
  "noticias": [
+  {
+   "titulo": "Uruguay expresa su \"firme rechazo a la acción militar unilateral\" de EE.UU. contra Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645017-uruguay-expresa-firme-rechazo-accion-cuba-eeuu",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T12:53:35.000Z",
+   "tema": "Internacional"
+  },
   {
    "titulo": "Ataque de EE UU a Cuba, en vivo | Díaz-Canel, presidente de Cuba: “Ha sido un ataque limitado, pero totalmente injustificado”",
    "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
@@ -21,6 +28,13 @@
    "medio": "El País",
    "fecha": "2026-12-28T12:28:47.000Z",
    "tema": "Economía"
+  },
+  {
+   "titulo": "¿Es creíble presentar a Cuba como una amenaza militar para EE. UU.?",
+   "url": "https://www.france24.com/es/video/20261228-es-cre%C3%ADble-presentar-a-cuba-como-una-amenaza-militar-para-ee-uu",
+   "medio": "France 24",
+   "fecha": "2026-12-28T12:27:54.000Z",
+   "tema": "Internacional"
   },
   {
    "titulo": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
@@ -175,13 +189,6 @@
    "medio": "RT en Español",
    "fecha": "2026-12-28T11:34:10.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "\"Pretexto totalmente calumnioso y falso\": Díaz-Canel responde a declaración de Trump sobre el motivo del ataque",
-   "url": "https://actualidad-rt.com/actualidad/644986-pretexto-totalmente-calumnioso-falso-diaz-canel",
-   "medio": "RT en Español",
-   "fecha": "2026-12-28T11:32:40.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
@@ -398,13 +405,6 @@
    "url": "https://www.france24.com/es/video/20261227-hezbol%C3%A1-promete-ataques-m%C3%A1s-all%C3%A1-de-l%C3%ADbano-tras-asesinato-por-parte-de-israel-de-abu-issa",
    "medio": "France 24",
    "fecha": "2026-12-27T23:10:02.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "¿Sería legal un ataque militar de Estados Unidos contra Cuba?",
-   "url": "https://www.france24.com/es/video/20261227-ser%C3%ADa-legal-un-ataque-militar-de-estados-unidos-contra-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-27T23:09:14.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
