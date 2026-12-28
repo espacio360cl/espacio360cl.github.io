@@ -16,3 +16,5 @@ Desde el 27-12-2026 el símbolo de grados va dentro del iris. `grado-en-el-parpa
 Desde el 27-12-2026 (tarde) el logo oficial une nombre y ojo: `marca/logo-diurno.svg` y `marca/logo-oscuro.svg`. `ojo-y-nombre-separados/` guarda la versión anterior; el ojo solo sigue como ícono de la app.
 
 `marca/logo-barra.svg`: versión para la barra de la página, letras y ojo blancos sobre azul #0088ff. `marca/logo-barra-zafiro.svg` guarda la versión con el ojo zafiro (#082567).
+
+Desde el 28-12-2026 el ícono (app y navegador) es el ojo blanco con el 360 encima, sobre #0572ff. `icono-ojo-azul/` guarda el anterior.

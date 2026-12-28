@@ -1,6 +1,6 @@
 // Permite instalar Espacio 360 como app y abrirla sin internet.
 // Siempre busca primero la versión nueva; usa la guardada solo si no hay conexión.
-const C = "espacio360-1";
+const C = "espacio360-2";
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(["./", "marca/icono.svg"])).catch(() => {})); });
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {
