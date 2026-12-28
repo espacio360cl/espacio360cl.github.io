@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-28T12:28:06.197Z",
+ "actualizado": "2026-12-28T12:49:53.441Z",
  "noticias": [
+  {
+   "titulo": "Ataque de EE UU a Cuba, en vivo | Díaz-Canel, presidente de Cuba: “Ha sido un ataque limitado, pero totalmente injustificado”",
+   "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T12:47:16.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "América Latina, dividida por el ataque a Cuba: Argentina lo defiende, Brasil y México lo condenan",
+   "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T12:36:05.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Ocho de cada 10 euros del turismo español en el extranjero se quedan en Europa",
+   "url": "https://elpais.com/economia/2026-12-28/ocho-de-cada-10-euros-del-turismo-espanol-en-el-extranjero-se-quedan-en-europa.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T12:28:47.000Z",
+   "tema": "Economía"
+  },
   {
    "titulo": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana",
@@ -9,10 +30,10 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Ataque de EE UU a Cuba, en vivo | Díaz-Canel, presidente de Cuba: “Ha sido un ataque limitado, pero totalmente injustificado”",
-   "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+   "titulo": "Amanece en La Habana entre el miedo a una invasión y el deseo de cambio",
+   "url": "https://elpais.com/internacional/2026-12-28/amanece-en-la-habana-entre-el-miedo-a-una-invasion-y-el-deseo-de-cambio.html",
    "medio": "El País",
-   "fecha": "2026-12-28T12:23:41.000Z",
+   "fecha": "2026-12-28T12:24:28.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -41,7 +62,7 @@
    "url": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html",
    "medio": "El País",
    "fecha": "2026-12-28T12:13:06.000Z",
-   "tema": "Geopolítica y conflictos"
+   "tema": "Internacional"
   },
   {
    "titulo": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
@@ -86,11 +107,11 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Foto familiar de la invasión a Cuba",
-   "url": "https://elpais.com/opinion/2026-12-28/foto-familiar-de-la-invasion-a-cuba.html",
+   "titulo": "Foto familiar del ataque a Cuba",
+   "url": "https://elpais.com/opinion/2026-12-28/foto-familiar-del-ataque-a-cuba.html",
    "medio": "El País",
    "fecha": "2026-12-28T11:59:52.000Z",
-   "tema": "Geopolítica y conflictos"
+   "tema": "Internacional"
   },
   {
    "titulo": "El ataque de Estados Unidos a Cuba llega con las empresas españolas en retirada de la isla",
@@ -149,13 +170,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "López Obrador reaparece para advertir a Trump: “No cometa el error de ordenar la invasión a Cuba”",
-   "url": "https://elpais.com/mexico/2026-12-28/lopez-obrador-reaparece-para-advertir-a-trump-no-cometa-el-error-de-ordenar-la-invasion-a-cuba.html",
-   "medio": "El País",
-   "fecha": "2026-12-28T11:40:57.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "MINUTO A MINUTO: EE.UU. lanza un ataque aéreo contra Cuba y desata ola de condenas",
    "url": "https://actualidad-rt.com/actualidad/644975-minuto-eeuu-lanza-ataque-%D1%81uba-desata-ola-condenas",
    "medio": "RT en Español",
@@ -188,7 +202,7 @@
    "url": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
    "medio": "El País",
    "fecha": "2026-12-28T10:52:15.000Z",
-   "tema": "Geopolítica y conflictos"
+   "tema": "Internacional"
   },
   {
    "titulo": "Cómo nació la histórica rivalidad entre EE.UU. y Cuba",
@@ -203,20 +217,6 @@
    "medio": "El País",
    "fecha": "2026-12-28T10:37:18.000Z",
    "tema": "Economía"
-  },
-  {
-   "titulo": "Atarse al mástil en 2027",
-   "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-28/atarse-al-mastil-en-2027.html",
-   "medio": "El País",
-   "fecha": "2026-12-28T10:01:30.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia, por comercio ilegal de chips",
-   "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
-   "medio": "El País",
-   "fecha": "2026-12-28T09:32:33.000Z",
-   "tema": "Tecnología"
   },
   {
    "titulo": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
