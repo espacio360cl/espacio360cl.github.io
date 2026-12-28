@@ -151,9 +151,10 @@ header #luz{border-color:#ffffffb8}header #luz button{color:light-dark(#fff,#0a1
 .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
 .marca b,.hero h1{white-space:nowrap;color:light-dark(#0b2a6f,#fff)}
 header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
-.hero .lg{width:100%;max-width:640px;margin:0 0 26px}
-.sello{width:100%;max-width:640px}
-@media(max-width:860px){.sello{margin:0 auto}#lema{text-align:center}}
+/* Portada: letrero con el logo blanco sobre #0572ff, a medio camino entre el azul de la barra (#0088ff) y el del ojo (#0a5cff). En oscuro queda el logo verde sin fondo. */
+.hero .lg{width:100%;margin:0}.hero .lg::before{background:light-dark(#fff,#4cbb17)}.hero .lg::after{background:#fff}
+.sello{width:100%;max-width:680px;margin:0 0 24px;padding:clamp(18px,2.4vw,34px) clamp(16px,2vw,30px);border-radius:18px;background:light-dark(#0572ff,transparent)}
+@media(max-width:860px){.sello{margin:0 auto 20px}#lema{text-align:center}}
 #lema{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:14px 0 12px;color:light-dark(#22333b,#e6eef1);max-width:30ch}
 .hero p.intro{font-family:var(--serif);font-size:17px;color:light-dark(#3d4e56,#c9d6db);max-width:52ch;margin:0 0 24px}
 .acciones{display:flex;flex-wrap:wrap;gap:10px}
@@ -193,7 +194,7 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .vin .vc{height:40px;flex:none;gap:12px;font-size:16px}.tiempo .vc{flex:1;gap:14px}.tiempo .vc svg{width:62px;height:50px}
 .tiempo .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}.tiempo b{margin:0}.fecha .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}.fecha b{font-size:26px;text-shadow:2px 2px 0 #064f4d}
 .santo{margin-top:3px;padding:0 7px;height:24px;background:#fff;border:2px solid;border-color:#7b7b7b #fff #fff #7b7b7b;color:#c00000;font:400 19px/20px VT323,"MS Sans Serif",Tahoma,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.santo em{font-style:normal;color:#333}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"vi" "tx" "in" "fo";grid-template-rows:none}#vinetas{gap:8px}.vin .vc{padding:0 6px;gap:6px;font-size:14px}.tiempo .vc{gap:6px}.tiempo .vc svg{width:50px;height:41px}.tiempo b{font-size:18px}.fecha b{font-size:22px}.vin i{font-size:10px}}@media(max-width:480px){.santo{font-size:17px;padding:0 4px}}@media(max-width:1240px){.santo em{display:none}}@media(min-width:861px){.hero>div:first-child{align-self:start;padding-top:clamp(20px,4vw,52px)}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"vi" "tx" "in" "fo";grid-template-rows:none}#vinetas{gap:8px}.vin .vc{padding:0 6px;gap:6px;font-size:14px}.tiempo .vc{gap:6px}.tiempo .vc svg{width:50px;height:41px}.tiempo b{font-size:18px}.fecha b{font-size:22px}.vin i{font-size:10px}}@media(max-width:480px){.santo{font-size:17px;padding:0 4px}}@media(max-width:1240px){.santo em{display:none}}@media(min-width:861px){.hero>div:first-child{align-self:start}}
 #instalarNota{font-weight:700;margin:12px 0 0}
 </style>
 <section id="inicio">
