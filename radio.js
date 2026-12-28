@@ -40,6 +40,8 @@ window.RADIO = [
       ...temas(`eAOIpDUDGX4 ru5afNNSPeU D_Jjc7CGTug Ggh6zDcGSUk GBdL6hMKJYM lkZd2lBQb2c FvwaWD9PBqc WnEZzLSPNZY`),
       // Incorporados el 27-12-2026: Shocking Blue (dos temas), Jefferson Airplane, The Beatles, Nirvana, Red Hot Chili Peppers
       ...temas(`8LhkyyCvUHk y-eWMYe-ss8 a-C9pUGszsw A_MjCqQoLLA QECJ9pCyhns OM9uMJWtNww`),
+      // Incorporados el 28-12-2026: The Doors, Pink Floyd, Led Zeppelin
+      ...temas(`exs6GO2bvjE 7jMlFXouPk8 sSPt7a25R4A`),
     ],
   },
   {
