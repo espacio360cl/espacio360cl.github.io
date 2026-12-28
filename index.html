@@ -23,7 +23,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Montserrat:wght@800&family=Pixelify+Sans:wght@500;700&family=Press+Start+2P&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Montserrat:wght@800&family=Pixelify+Sans:wght@500;700&family=Press+Start+2P&family=VT323&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <script src="modo.js"></script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1418);--ink:light-dark(#16232a,#e8eef0);--soft:light-dark(#56656d,#9fb0b8);--line:light-dark(#dfe5e8,#2e4046);--card:light-dark(#ffffff,#15222a);--fondo:#16252c;--fondo2:#101b22;--verde:light-dark(#1c3f8f,#39542c);--acento:light-dark(#0a5cff,#4cbb17);--tinta-acento:light-dark(#fff,#122028);--vt:light-dark(#0a4fdc,#4cbb17);--vl:light-dark(#0a4fdc,#a3d65c);--tx:light-dark(#16232a,#fff);--tinte:light-dark(#f2f5fa,#101b22);--sans:"Archivo",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif}
@@ -146,10 +146,7 @@ header #luz{border-color:#ffffffb8}header #luz button{color:light-dark(#fff,#0a1
 </header>
 
 <style>
-#inicio{background:light-dark(#fff,#16252c);border-bottom:1px solid light-dark(#dfe5e8,transparent);color:var(--tx);padding:clamp(36px,6vw,72px) 0;position:relative;overflow:hidden}
-#franja{position:relative;z-index:1;margin-top:calc(-1*clamp(20px,4vw,48px));margin-bottom:clamp(18px,2.6vw,32px)}
-#franja a{display:flex;justify-content:space-between;align-items:center;gap:22px;min-height:44px;overflow-x:auto;scrollbar-width:none;text-decoration:none;font-size:14px;white-space:nowrap;border-bottom:1px solid light-dark(#dfe5e8,#ffffff1f)}
-#franja a::-webkit-scrollbar{display:none}#franja span{flex:none;color:light-dark(#56656d,#b9c7cd)}#franja b{color:var(--tx);margin-left:4px;font-variant-numeric:tabular-nums}#franja a:hover b{color:var(--vt)}
+#inicio{background:light-dark(#fff,#16252c);border-bottom:1px solid light-dark(#dfe5e8,transparent);color:var(--tx);padding:clamp(22px,2.6vw,34px) 0 clamp(36px,5vw,64px);position:relative;overflow:hidden}
 #inicio::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,light-dark(transparent,#00000033));pointer-events:none}
 .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
 .marca b,.hero h1{white-space:nowrap;color:light-dark(#0b2a6f,#fff)}
@@ -169,9 +166,18 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .portada .tx{display:block;padding:20px 22px 22px}.portada .cat{display:block;font-size:14px;font-weight:700;color:var(--vt);margin-bottom:8px}
 .portada h2{font-size:clamp(24px,2.6vw,32px);line-height:1.15}
 .portada p{font-family:var(--serif);font-size:16px;color:light-dark(#44545c,#c9d6db);margin:10px 0 0}
+/* Cuadro de indicadores de la portada: cada uno lleva a su ficha y a sus noticias en Datos */
+#cuadro{grid-area:in;align-self:start;background:linear-gradient(160deg,#0f3a94,#0a2463);border:1px solid light-dark(#0a2463,#3b6fd6);border-radius:18px;padding:12px;color:#fff}
+.ctit{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:32px;padding:0 6px 8px;color:#fff!important;text-decoration:none;font-weight:800;font-size:17px}.ctit span{font-size:14px;font-weight:600;color:#bcd6ff}.ctit:hover span{text-decoration:underline}
+.cind{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.cind a{display:block;min-height:62px;padding:8px 10px;border-radius:11px;background:#ffffff14;border:1px solid #8fb8ff40;color:#fff;text-decoration:none;font-size:14px;line-height:1.25}.cind a:hover{background:#1f6bff;border-color:#bcd6ff}
+.cind span{display:block;color:#cfe1ff}.cind a:hover span{color:#fff}.cind b{display:block;font-size:clamp(15px,1.45vw,19px);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cind svg{display:block;width:100%;height:18px;margin-top:4px}.cind polyline{fill:none;stroke:#7fd0ff;stroke-width:1.8}
+#cuadro :focus-visible,#indic :focus-visible{outline:3px solid #fff;outline-offset:1px}
+@media(max-width:480px){.cind{gap:6px}.cind a{padding:7px 8px;font-size:13px}.cind b{font-size:14px}}
 /* Viñetas de temperatura y fecha (vinetas.js) */
-.hero{grid-template-areas:"tx vi" "tx fo";grid-template-rows:auto 1fr;row-gap:20px}.hero>div:first-child{grid-area:tx}.portada{grid-area:fo;align-self:start}
-#vinetas{grid-area:vi;justify-self:end;display:flex;gap:12px;font-family:"Pixelify Sans",var(--sans);line-height:1.05}
+.hero{grid-template-areas:"vi in" "tx in" "tx fo";grid-template-rows:auto auto 1fr;row-gap:20px}.hero>div:first-child{grid-area:tx}.portada{grid-area:fo;align-self:start}
+#vinetas{grid-area:vi;justify-self:start;align-self:start;display:flex;gap:12px;font-family:"Pixelify Sans",var(--sans);line-height:1.05}
 .vin{min-width:176px;background:#c6c6c6;color:#111;padding:3px;border:2px solid;border-color:#fff #3a3a3a #3a3a3a #fff;outline:1px solid #111}
 .vin .vt{background:linear-gradient(90deg,#000a8a,#1a86d8);color:#fff;font-size:15px;font-weight:700;padding:4px 7px}
 .vin .elige{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 3px 2px 7px}.vin .elige span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.3}
@@ -181,11 +187,16 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .tiempo .vc{background:linear-gradient(#58c4ff 55%,#a9e4ff 55% 78%,#7fd06a 78%);color:#0a2140}.tiempo.gris .vc{background:linear-gradient(#aab6c6 55%,#c6cfdb 55% 78%,#7d9c79 78%)}.tiempo.noche .vc{background:linear-gradient(#1a2360 55%,#2c3a86 55% 78%,#24523f 78%);color:#fff}
 .tiempo .vc svg{width:70px;height:58px;flex:none;animation:brinca 1.6s steps(2) infinite}@keyframes brinca{50%{transform:translateY(-3px)}}
 .vin b,.vin i{font-family:"Press Start 2P",monospace;font-weight:400;font-style:normal}.vin i{font-size:12px}.tiempo b{display:block;font-size:22px;margin:3px 0 6px}.fecha .vc{background:#0a8f8b;color:#fff}.fecha b{font-size:34px;color:#ffe45c;text-shadow:3px 3px 0 #064f4d}.fecha span{line-height:1.35}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"vi" "tx" "fo";grid-template-rows:none}#vinetas{justify-self:stretch;gap:8px}.vin{flex:1;min-width:0;width:auto}.vin .vt{min-height:28px;line-height:20px}.vin .vc{padding:0 6px;gap:6px}.tiempo .vc svg{width:58px;height:48px}.vin .vc{font-size:14px}.tiempo b{font-size:19px}.fecha b{font-size:28px}}
+/* estiradas y delgadas, sobre el logo */
+#vinetas{justify-self:stretch}.vin,.tiempo{flex:1 1 0;width:auto;min-width:0;display:flex;flex-direction:column}
+.vin .vt{padding:1px 7px;min-height:24px;line-height:22px}.vin .elige{padding:0 3px 0 7px}.elige u{width:20px;height:18px}
+.vin .vc{height:40px;flex:none;gap:12px;font-size:16px}.tiempo .vc{flex:1;gap:14px}.tiempo .vc svg{width:62px;height:50px}
+.tiempo .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}.tiempo b{margin:0}.fecha .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}.fecha b{font-size:26px;text-shadow:2px 2px 0 #064f4d}
+.santo{margin-top:3px;padding:0 7px;height:24px;background:#fff;border:2px solid;border-color:#7b7b7b #fff #fff #7b7b7b;color:#c00000;font:400 19px/20px VT323,"MS Sans Serif",Tahoma,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.santo em{font-style:normal;color:#333}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"vi" "tx" "in" "fo";grid-template-rows:none}#vinetas{gap:8px}.vin .vc{padding:0 6px;gap:6px;font-size:14px}.tiempo .vc{gap:6px}.tiempo .vc svg{width:50px;height:41px}.tiempo b{font-size:18px}.fecha b{font-size:22px}.vin i{font-size:10px}}@media(max-width:480px){.santo{font-size:17px;padding:0 4px}}@media(max-width:1240px){.santo em{display:none}}@media(min-width:861px){.hero>div:first-child{align-self:start;padding-top:clamp(20px,4vw,52px)}}
 #instalarNota{font-weight:700;margin:12px 0 0}
 </style>
 <section id="inicio">
-  <div class="wrap" id="franja" hidden></div>
   <div class="wrap hero">
     <div>
       <div class="sello"><h1 class="lg"><span>Espacio 360</span></h1></div>
@@ -202,6 +213,7 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
       </ul>
     </div>
     <div id="vinetas" hidden></div>
+    <div id="cuadro" hidden></div>
     <a class="portada" id="portada" href="articulos/" hidden></a>
   </div>
 </section>
@@ -438,7 +450,17 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 .orden{display:flex;gap:8px;margin-bottom:10px}
 .orden button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
 .orden button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-#indic{margin-top:18px}
+#indic{margin-top:18px;scroll-margin-top:96px;background:linear-gradient(165deg,#0f3a94,#0a2463);border-color:light-dark(#0a2463,#3b6fd6);color:#fff}
+#indic .ayuda,#indic .ind h4{color:#cfe1ff}
+#indic .icard{display:block;width:100%;text-align:left;font:inherit;color:#fff;background:#ffffff14;border-color:#8fb8ff40;cursor:pointer}#indic .icard:hover{background:#ffffff24}
+#indic .icard[aria-pressed=true]{background:#1f5fe0;border-color:#fff}#indic .icard div{color:inherit}#indic .icard:not([aria-pressed=true]) :is(.u,.f){color:#cfe1ff}
+#indic .icard svg polyline{stroke:#7fd0ff}#indic .icard[aria-pressed=true] svg polyline{stroke:#fff}
+.incab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin:26px 0 12px;scroll-margin-top:96px}.incab h3{margin:0}
+.incab button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #bcd6ff;background:transparent;color:#fff;font-weight:700;cursor:pointer}.incab button:hover{background:#ffffff24}
+#indNot{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+#indNot a{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:start;padding:12px;border-radius:12px;background:#fff;color:#16232a;text-decoration:none}#indNot a:hover{background:#e6efff}
+#indNot img{width:96px;height:72px;object-fit:cover;border-radius:8px;display:block}#indNot small{display:block;font-size:13px;font-weight:700;color:#0b4fd0}#indNot b{display:block;font-size:16px;line-height:1.25;margin:3px 0 5px}#indNot i{font-style:normal;font-size:13px;color:#56656d}
+#indNot p{grid-column:1/-1;margin:0;color:#cfe1ff}
 .ind{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}
 .ind h4{grid-column:1/-1;margin:12px 0 0;font-size:15px;color:var(--soft);font-weight:700}
 .icard{border:1px solid var(--line);border-radius:12px;padding:14px}
@@ -476,8 +498,10 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
       <h3>Indicadores al día</h3>
       <p class="ayuda" id="indAyuda"></p>
       <div class="ind" id="indGrid"></div>
+      <div class="incab"><h3 id="indNotT">Noticias sobre los indicadores</h3><button id="indTodas" hidden>Ver todas</button></div>
+      <div id="indNot" aria-live="polite"></div>
     </div>
-    <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por comuna); Biblioteca del Congreso Nacional, reportes comunales con datos del Censo 2024 (ruralidad y población nacida fuera de Chile). La superficie es aproximada, calculada a partir de los límites comunales del mapa. Los indicadores al día provienen de la API pública de <a href="https://mindicador.cl/" target="_blank" rel="noopener">mindicador.cl</a>, que replica las cifras del Banco Central, el INE, el SII y Cochilco. La temperatura de la portada viene de <a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a> (CC BY 4.0).</p>
+    <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por comuna); Biblioteca del Congreso Nacional, reportes comunales con datos del Censo 2024 (ruralidad y población nacida fuera de Chile). La superficie es aproximada, calculada a partir de los límites comunales del mapa. Los indicadores al día provienen de la API pública de <a href="https://mindicador.cl/" target="_blank" rel="noopener">mindicador.cl</a>, que replica las cifras del Banco Central, el INE, el SII y Cochilco. El yuan y el yen son los valores del Banco Central de Chile, a través de <a href="https://frankfurter.dev/" target="_blank" rel="noopener">Frankfurter</a>. La temperatura de la portada viene de <a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a> (CC BY 4.0).</p>
   </div>
 </section>
 
@@ -809,6 +833,7 @@ Promise.all([traer("noticias.json"), AUTO ? traer("noticias-auto.json") : null])
   TIT = [...a, ...ok(auto && auto.noticias).filter(n => !ya.has(n.url))];
   actT = (auto && auto.actualizado) || "";
   titulares();
+  if (typeof indNoticias === "function") indNoticias();
 });
 addEventListener("claude:export", e => e.detail.setRows("#tira", TIT.map(n => ({ "Titular": n.titulo, "Medio": n.medio, "Fecha": n.fecha, "Tema": n.tema, "Comentario": n.nota || "", "Enlace": n.url }))));
 
@@ -1032,30 +1057,57 @@ function linea(v) {
 function indicadores(d) {
   const l = (d && Array.isArray(d.indicadores)) ? d.indicadores.filter(x => x && x.nombre) : [];
   if (!l.length) {
-    $("#indAyuda").textContent = "Dólar, euro, UF, UTM, cobre, IPC, Imacec y desocupación nacional: los valores aparecerán aquí en la próxima actualización.";
+    $("#indAyuda").textContent = "Dólar, euro, yuan, yen, UF, UTM, cobre, IPC, Imacec y desocupación nacional: los valores aparecerán aquí en la próxima actualización.";
     $("#indGrid").innerHTML = "";
-    $("#franja").hidden = true;
+    $("#cuadro").hidden = true;
     return;
   }
   const f = String(d.actualizado || "").slice(0, 10);
   $("#indAyuda").textContent = `Revisado el ${fecha(f)}. Cada indicador muestra el período al que corresponde su último dato.`;
-  // Tira pequeña de la portada: lleva a esta sección. Deja fuera los datos con más de seis meses.
+  // Cuadro de la portada. Deja fuera los datos con más de seis meses.
   const MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
   const viejo = x => { const m = /([a-z]+) de (\d{4})$/.exec(x.ultimo_periodo || ""); return !m || MES.indexOf(m[1]) < 0 || (+f.slice(0, 4) * 12 + +f.slice(5, 7) - 1) - (+m[2] * 12 + MES.indexOf(m[1])) > 6; };
   const corto = { "Dólar observado": "Dólar", "Desocupación nacional": "Desempleo" };
   const t = l.filter(x => !viejo(x));
-  $("#franja").innerHTML = `<a href="#indic" aria-label="Indicadores al día: ver el detalle">` + t.map(x => {
+  $("#cuadro").innerHTML = `<a class="ctit" href="#indic">Indicadores al día<span>Ver detalle y noticias ›</span></a><div class="cind">` + t.map(x => {
     const v = x.valor_texto || num(x.ultimo_valor, 1), u = x.unidad || "";
-    return `<span>${esc(corto[x.nombre] || x.nombre)} <b>${u.startsWith("%") ? esc(v) + " %" : u.startsWith("dólares") ? "US$ " + esc(v) : "$" + esc(v)}</b></span>`;
-  }).join("") + `</a>`;
-  $("#franja").hidden = !t.length;
+    return `<a href="#indic" data-ind="${esc(x.nombre)}"><span>${esc(corto[x.nombre] || x.nombre)}</span><b>${u.startsWith("%") ? esc(v) + " %" : u.startsWith("dólares") ? "US$ " + esc(v) : "$" + esc(v)}</b>${linea(x.forma).replace("0 0 100 30", "0 -1 100 32")}</a>`;
+  }).join("") + `</div>`;
+  $("#cuadro").hidden = !t.length;
   let grupo = "";
   $("#indGrid").innerHTML = l.map(x => {
     const cab = x.grupo !== grupo ? `<h4>${esc(grupo = x.grupo)}</h4>` : "";
     const val = x.valor_texto || num(x.ultimo_valor, 1);
-    return cab + `<div class="icard"><div class="n">${esc(x.nombre)}</div><div class="v">${esc(val)}</div><div class="u">${esc(x.unidad || "")}</div>${linea(x.forma)}<div class="f">${esc(x.ultimo_periodo || "")} · ${esc(x.fuente || "")}</div></div>`;
+    return cab + `<button class="icard" aria-pressed="false" data-ind="${esc(x.nombre)}"><div class="n">${esc(x.nombre)}</div><div class="v">${esc(val)}</div><div class="u">${esc(x.unidad || "")}</div>${linea(x.forma)}<div class="f">${esc(x.ultimo_periodo || "")} · ${esc(x.fuente || "")}</div></button>`;
   }).join("");
+  indNoticias();
 }
+// Noticias de cada indicador: artículos propios y titulares ya publicados que hablan de ese tema.
+const BC = "banco central|ipom|política monetaria", IND_TEMA = {
+  "Dólar observado": "dólar|tipo de cambio|peso chileno|arancel|" + BC, "Euro": "\\beuros?\\b|zona euro|banco central europeo", "Yuan": "yuan|china.*(arancel|comercio|comercial|econom)|(arancel|comercio|comercial|econom).*china", "Yen": "\\byen(es)?\\b|japón.*(presupuesto|econom)|banco de japón",
+  "UF": "inflación|\\bUF\\b|\\bIPC\\b|" + BC, "UTM": "inflación|\\bUTM\\b|\\bIPC\\b|" + BC, "IPC": "inflación|\\bIPC\\b|" + BC, "Cobre": "cobre|codelco|cochilco",
+  "Imacec": "imacec|recesión|\\bPIB\\b|econom[íi]a.*(chile|caída)|chile.*econom|" + BC, "Desocupación nacional": "desempleo|desocupación|\\bempleos?\\b",
+};
+let indSel = "";
+function indNoticias() {
+  const re = new RegExp(indSel ? IND_TEMA[indSel] || indSel : Object.values(IND_TEMA).join("|"), "i");
+  const de = x => re.test(x.titulo) || (x.cuerpo && re.test(x.resumen || ""));
+  const l = [...PUB.filter(de).map(p => ({ ...p, propio: true })), ...TIT.filter(n => (n.autor || !AUTO || /econom|chile/i.test(n.tema)) && de(n))]
+    .sort((a, b) => String(b.fecha).slice(0, 10).localeCompare(String(a.fecha).slice(0, 10))).slice(0, 9);
+  $("#indNotT").textContent = indSel ? "Noticias sobre: " + indSel : "Noticias sobre los indicadores";
+  $("#indTodas").hidden = !indSel;
+  $$("#indGrid .icard").forEach(b => b.setAttribute("aria-pressed", b.dataset.ind === indSel));
+  $("#indNot").innerHTML = l.length ? l.map(x => {
+    const f = fotoDe(x), im = f ? `<img src="${esc(f.src)}" alt="" width="96" height="72" loading="lazy" decoding="async">` : "<span></span>";
+    return x.propio ? `<a data-id="${esc(x.id)}" href="articulos/${esc(x.id)}.html">${im}<span><small>Artículo propio</small><b>${esc(x.titulo)}</b><i>${esc(fecha(x.fecha))}</i></span></a>`
+      : `<a href="${esc(seguro(x.url))}" target="_blank" rel="noopener">${im}<span><small>${esc(x.medio)} ↗</small><b>${esc(x.titulo)}</b><i>${esc(fecha(String(x.fecha).slice(0, 10)))}</i></span></a>`;
+  }).join("") : `<p>Todavía no hay noticias sobre este indicador. Toca «Ver todas» para leer las de los demás.</p>`;
+}
+document.addEventListener("click", e => {
+  const c = e.target.closest("#cuadro a, #indGrid .icard, #indTodas"); if (!c) return;
+  const n = c.dataset.ind || ""; indSel = c.matches(".icard") && n === indSel ? "" : n; indNoticias();
+  if (c.matches(".icard")) $(".incab").scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}, true);
 indicadores(null);
 fetch("datos/indicadores.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(indicadores);
 
@@ -1223,6 +1275,7 @@ canales();
 <script src="mundo.js"></script>
 <script src="vistas.js"></script>
 <script src="disenar.js"></script>
+<script src="santoral.js"></script>
 <script src="vinetas.js"></script>
 <script src="app.js"></script>
 </body>

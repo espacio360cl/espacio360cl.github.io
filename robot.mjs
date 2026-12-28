@@ -140,6 +140,8 @@ async function noticias() {
 const IND = [
   ["dolar", "Monedas y reajustes", "Dólar observado", "pesos", 2, "dia", "Banco Central"],
   ["euro", "Monedas y reajustes", "Euro", "pesos", 2, "dia", "Banco Central"],
+  ["CNY", "Monedas y reajustes", "Yuan", "pesos", 2, "dia", "Banco Central"],
+  ["JPY", "Monedas y reajustes", "Yen", "pesos", 2, "dia", "Banco Central"],
   ["uf", "Monedas y reajustes", "UF", "pesos", 2, "dia", "Banco Central"],
   ["utm", "Monedas y reajustes", "UTM", "pesos", 0, "mes", "SII"],
   ["libra_cobre", "Economía", "Cobre", "dólares por libra", 2, "dia", "Cochilco"],
@@ -147,9 +149,15 @@ const IND = [
   ["imacec", "Economía", "Imacec", "% de variación en 12 meses", 1, "mes", "Banco Central"],
   ["tasa_desempleo", "Economía", "Desocupación nacional", "% de la fuerza de trabajo", 1, "mes", "INE"],
 ];
+// Yuan y yen no están en mindicador.cl: se leen los valores del Banco Central de Chile a través de Frankfurter (gratis, sin clave).
+async function moneda(cod) {
+  const desde = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10);
+  const l = JSON.parse(await pedir(`https://api.frankfurter.dev/v2/rates?base=${cod}&quotes=CLP&providers=bcch&from=${desde}`));
+  return { serie: l.map(x => ({ fecha: x.date + "T15:00:00.000Z", valor: x.rate })) };
+}
 async function indicadores() {
   const out = [], previo = (await json("datos/indicadores.json", {})).indicadores || [];
-  const series = await Promise.all(IND.map(([cod]) => pedir("https://mindicador.cl/api/" + cod).then(JSON.parse).catch(e => e)));
+  const series = await Promise.all(IND.map(([cod]) => (/^[A-Z]{3}$/.test(cod) ? moneda(cod) : pedir("https://mindicador.cl/api/" + cod).then(JSON.parse)).catch(e => e)));
   for (const [n, [cod, grupo, nombre, unidad, dec, per, fuente]] of IND.entries()) {
     try {
       if (series[n] instanceof Error) throw series[n];

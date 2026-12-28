@@ -73,6 +73,50 @@
   },
   {
    "grupo": "Monedas y reajustes",
+   "nombre": "Yuan",
+   "unidad": "pesos",
+   "fuente": "Banco Central",
+   "ultimo_valor": 151.56,
+   "valor_texto": "151,56",
+   "ultimo_periodo": "24 de diciembre de 2026",
+   "forma": [
+    153.4,
+    154.05,
+    154.26,
+    153.86,
+    152.66,
+    150.3,
+    150.86,
+    151.13,
+    149.87,
+    150.63,
+    151.56
+   ]
+  },
+  {
+   "grupo": "Monedas y reajustes",
+   "nombre": "Yen",
+   "unidad": "pesos",
+   "fuente": "Banco Central",
+   "ultimo_valor": 6.29,
+   "valor_texto": "6,29",
+   "ultimo_periodo": "24 de diciembre de 2026",
+   "forma": [
+    6.35,
+    6.37,
+    6.39,
+    6.37,
+    6.33,
+    6.22,
+    6.27,
+    6.27,
+    6.22,
+    6.25,
+    6.29
+   ]
+  },
+  {
+   "grupo": "Monedas y reajustes",
    "nombre": "UF",
    "unidad": "pesos",
    "fuente": "Banco Central",

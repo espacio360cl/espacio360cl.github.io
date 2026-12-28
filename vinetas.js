@@ -1,4 +1,4 @@
-// Viñetas de la portada: temperatura (en la comuna que elija cada persona; parte en Longaví) y fecha, con estética de computador antiguo.
+// Viñetas de la portada: temperatura (en la comuna que elija cada persona; parte en Longaví) y fecha con el santoral (santoral.js), con estética de computador antiguo.
 // El tiempo viene de MET Norway (api.met.no, licencia CC BY 4.0) y se consulta como máximo cada 30 minutos.
 {
   const D = {
@@ -43,7 +43,8 @@
   let tiempo; // undefined: buscando; null: no se pudo consultar
   function pinta() {
     const h = new Date();
-    const f = `<div class="vin fecha"><div class="vt">${May(parte({ weekday: "long" }, h))}</div><div class="vc"><b>${parte({ day: "numeric" }, h)}</b><span>${May(parte({ month: "long" }, h))}<br><i>${parte({ year: "numeric" }, h)}</i></span></div></div>`;
+    const santo = ((window.SANTORAL || [])[parte({ month: "numeric" }, h) - 1] || [])[parte({ day: "numeric" }, h) - 1] || "";
+    const f = `<div class="vin fecha"><div class="vt">${May(parte({ weekday: "long" }, h))}</div><div class="vc"><b>${parte({ day: "numeric" }, h)}</b><span>${May(parte({ month: "long" }, h))}<i>${parte({ year: "numeric" }, h)}</i></span></div>${santo ? `<div class="santo" title="Santoral: ${santo}"><em>Santoral: </em>${santo}</div>` : ""}</div>`;
     const [d, fondo, texto] = tiempo ? tipo(tiempo.s) : ["nube", "gris", tiempo === null ? "Sin datos" : "Buscando…"];
     const t = `<div class="vin tiempo ${fondo}" title="Datos: MET Norway"><div class="vt elige"><span>${ciudad.n}</span><u aria-hidden="true"><svg viewBox="0 0 7 4" shape-rendering="crispEdges"><path d="M0 0h7v1H0zM1 1h5v1H1zM2 2h3v1H2zM3 3h1v1H3z"/></svg></u><select aria-label="Elegir ciudad para ver el tiempo">${CIUDADES.map(c => `<option${c === ciudad ? " selected" : ""}>${c.n}</option>`).join("")}</select></div><div class="vc">${dibujo(d)}<span aria-live="polite"><b>${tiempo ? Math.round(tiempo.t) : "--"}°</b>${texto}</span></div></div>`;
     if (document.activeElement && document.activeElement.closest("#vinetas")) { const x = document.createElement("div"); x.innerHTML = t; const v = caja.querySelector(".tiempo"), w = x.firstChild; v.className = w.className; v.querySelector(".elige span").textContent = ciudad.n; v.querySelector(".vc").replaceWith(w.querySelector(".vc")); return; }
