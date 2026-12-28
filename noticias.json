@@ -1,5 +1,62 @@
 [
  {
+  "titulo": "Presidente libanés denuncia “escalada peligrosa” tras ataque israelí",
+  "url": "https://www.dw.com/es/presidente-liban%C3%A9s-denuncia-escalada-peligrosa-tras-ataque-israel%C3%AD/a-80300740",
+  "medio": "DW Español",
+  "fecha": "2026-12-27T11:57:00.000Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "defensa-aerea"
+ },
+ {
+  "titulo": "Putin espera que se logre la paz con Ucrania y \"cuanto antes, mejor\"",
+  "url": "https://actualidad-rt.com/actualidad/644843-putin-espera-alcance-paz-ucrania",
+  "medio": "RT en Español",
+  "fecha": "2026-12-27T10:39:13.000Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "kremlin"
+ },
+ {
+  "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+  "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-27T09:21:42.000Z",
+  "tema": "Internacional",
+  "imagen": "armada-eeuu"
+ },
+ {
+  "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+  "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+  "medio": "El País",
+  "fecha": "2026-12-27T04:45:00.000Z",
+  "tema": "Tecnología",
+  "imagen": "chips"
+ },
+ {
+  "titulo": "Serbia vota en unas presidenciales marcadas por el impulso estudiantil",
+  "url": "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil",
+  "medio": "France 24",
+  "fecha": "2026-12-27T01:31:39.000Z",
+  "tema": "Política",
+  "imagen": "elecciones",
+  "video": true
+ },
+ {
+  "titulo": "Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos",
+  "url": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos",
+  "medio": "France 24",
+  "fecha": "2026-12-26T17:10:49.000Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "ucrania"
+ },
+ {
+  "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
+  "url": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-26T17:01:53.000Z",
+  "tema": "Ciencia",
+  "imagen": "amazonia"
+ },
+ {
   "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
   "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o",
   "medio": "BBC News Mundo",
@@ -265,37 +322,5 @@
   "tema": "Tecnología",
   "video": true,
   "imagen": "servidores"
- },
- {
-  "titulo": "Kuwait activa sus defensas aéreas después de que Irán reivindicara un ataque contra una base aérea",
-  "url": "https://es-us.noticias.yahoo.com/noticias-22-diciembre-2026-ma%C3%B1ana-060042557.html",
-  "medio": "Yahoo Noticias",
-  "fecha": "2026-12-22T06:00:42Z",
-  "tema": "Geopolítica y conflictos",
-  "imagen": "defensa-aerea"
- },
- {
-  "titulo": "Revista Science nombra impacto transformador de IA en matemáticas como Avance del Año 2026",
-  "url": "https://espanol.cgtn.com/2026/12/18/ARTI1797576024200537",
-  "medio": "CGTN Español",
-  "fecha": "2026-12-18T06:39:00Z",
-  "tema": "Ciencia",
-  "imagen": "codigo"
- },
- {
-  "titulo": "Banco Central asume un 2026 en recesión y reduce crecimiento para el próximo año",
-  "url": "https://www.eldinamo.cl/economia/2026/12/16/banco-central-asume-un-2026-en-recesion-y-reduce-crecimiento-para-el-proximo-ano/",
-  "medio": "El Dínamo",
-  "fecha": "2026-12-16",
-  "tema": "Economía",
-  "imagen": "pesos-chile"
- },
- {
-  "titulo": "Banco Central publica el Informe de Política Monetaria (IPoM) de diciembre de 2026",
-  "url": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026",
-  "medio": "Banco Central de Chile",
-  "fecha": "2026-12-16",
-  "tema": "Chile",
-  "imagen": "banco-central-chile"
  }
 ]

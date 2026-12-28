@@ -233,5 +233,45 @@
     "url": "https://www.trendforce.com/news/2026/01/22/news-vietnam-breaks-ground-on-first-domestic-chip-plant-reportedly-aims-trial-production-by-2027/"
    }
   ]
+ },
+ "AU": {
+  "titulo": "Australia: los minerales rinden más, pero la economía se frena",
+  "fecha": "2026-12-27",
+  "imagen": "mina-rajo",
+  "resumen": "La OCDE espera que Australia crezca 2 % en 2026 y solo 1,3 % en 2027. Como Chile, vende cobre y litio al mundo, y este año sus exportaciones de minerales y energía suben. Pero la energía cara y las tasas altas golpean a las familias.",
+  "sectores": [
+   {
+    "d": "El gobierno proyecta exportar 430.000 millones de dólares australianos entre julio de 2026 y junio de 2027. El año anterior fueron 403.000 millones. El hierro va primero, con 103.000 millones; el cobre suma 17.000 y el litio 12.900. Son datos oficiales que publicó la consultora The Edge.",
+    "t": "Minerales y energía"
+   },
+   {
+    "d": "El Estado creó una reserva estratégica con 1.000 millones de dólares australianos. Parte con antimonio, galio y tierras raras, que se usan en tecnología y defensa. El dato es del Departamento de Industria, fuente estatal.",
+    "t": "Minerales críticos"
+   },
+   {
+    "d": "La OCDE señala que la inversión ligada a la inteligencia artificial seguirá sosteniendo la actividad, mientras otras áreas se enfrían.",
+    "t": "Inteligencia artificial"
+   }
+  ],
+  "ciencia": "En junio de 2026, la empresa PsiQuantum empezó a construir en Queensland un computador cuántico de gran escala. El Estado australiano y el gobierno de Queensland comprometieron 940 millones de dólares australianos. La empresa dice que será el primero del mundo en su tipo. The Next Web advierte que nadie ha demostrado todavía un equipo así a escala comercial, y que no hay fecha para que funcione completo.",
+  "riesgos": "La OCDE advierte que tasas más altas o un El Niño prolongado harían más profundo el frenazo de 2027, y espera que el desempleo supere con claridad el 5 % en la segunda mitad de ese año. Además, parte del alza de las exportaciones viene de la energía cara por los problemas en el estrecho de Ormuz. El propio gobierno la considera pasajera: para el año siguiente proyecta una baja, a 397.000 millones, según The Edge.",
+  "fuentes": [
+   {
+    "t": "OCDE, panorama económico de Australia (dic 2026)",
+    "url": "https://www.oecd.org/en/topics/sub-issues/economic-surveys/Australia-Economic-Snapshot.html"
+   },
+   {
+    "t": "The Edge, con el informe trimestral del gobierno australiano (21 dic 2026)",
+    "url": "https://edgeconsultancykw.com/australia-resources-energy-quarterly-december-2026-export-forecast-aud-430-billion/"
+   },
+   {
+    "t": "Departamento de Industria de Australia, reserva de minerales críticos",
+    "url": "https://www.industry.gov.au/mining-oil-and-gas/minerals/critical-minerals/critical-minerals-strategic-reserve"
+   },
+   {
+    "t": "The Next Web, PsiQuantum (17 jun 2026)",
+    "url": "https://thenextweb.com/news/psiquantum-aupsiquantum-australia-groundbreaking-quantum-computerstralia-groundbreaking-quantum-computer"
+   }
+  ]
  }
 }
