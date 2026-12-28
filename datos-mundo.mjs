@@ -6,6 +6,7 @@
 //  Para forzar una actualización: node datos-mundo.mjs --ya
 // =====================================================================
 import { readFile, writeFile, mkdir, readdir } from "node:fs/promises";
+await import("./datos-sectores.mjs").catch(e => console.log("✗ rubros", e.message)); // rankings por rubro
 const json = async (f, d) => { try { return JSON.parse(await readFile(f, "utf8")); } catch { return d; } };
 const previo = await json("mundo/datos.json", null);
 const dias = previo ? (Date.now() - Date.parse(previo.actualizado)) / 864e5 : 999;
