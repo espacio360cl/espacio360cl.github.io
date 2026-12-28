@@ -70,6 +70,7 @@ $("#zonaMu").addEventListener("click", e => {
 svg.addEventListener("click", e => { const p = e.target.closest("[data-a]"); if (p && p.dataset.a) elegir(p.dataset.a); });
 const lista = Object.keys(porA).filter(a => a !== "AQ").sort((x, y) => nombre(x).localeCompare(nombre(y), "es"));
 $("#selPais").innerHTML = lista.map(a => `<option value="${a}">${esc(nombre(a))}</option>`).join("");
+$("#selPais").value = sel;
 $("#selPais").addEventListener("change", e => elegir(e.target.value));
 
 // ---------- gráficos pequeños
@@ -169,9 +170,11 @@ async function iniciar() {
   // XC, XS y XJ son grupos de países en el Banco Mundial, no los territorios de este mapa
   D = (d && d.paises) || {}; ["XC", "XS", "XJ"].forEach(a => delete D[a]); F = f || {}; T = t || {};
   if (d) $("#actMu").textContent = "Datos del Banco Mundial y Wikidata revisados el " + new Date(d.actualizado).toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" }) + ".";
-  elegir(sel);
+  // La ficha aparece al tocar un país; así el mapa del Maule queda justo debajo del mundo
+  pintar(); $("#fichaMu").innerHTML = "";
 }
 document.querySelector('[data-tab="mundo"]').addEventListener("click", iniciar);
+new IntersectionObserver((e, o) => { if (e.some(x => x.isIntersecting)) { o.disconnect(); iniciar(); } }, { rootMargin: "400px" }).observe($("#mapaMu"));
 window.abrirPais = a => { document.querySelector('[data-tab="mundo"]').click(); iniciar().then(() => elegir(a)); };
 { const a = (new URLSearchParams(location.search).get("pais") || "").toUpperCase(); if (porA[a] != null) window.abrirPais(a); } // enlace directo: ?pais=IN#mapas
 addEventListener("claude:export", e => cargado && e.detail.setRows("#mapaMu", lista.map(a => ({ "País": nombre(a), "Población": (pob(a) || [])[0] ?? "", "PIB por persona": (pibpc(a) || [])[0] ?? "", "Crecimiento 5 años (%)": crec5(a) ?? "" }))));

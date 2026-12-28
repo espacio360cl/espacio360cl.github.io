@@ -113,6 +113,7 @@ header #luz{border-color:#ffffffb8}header #luz button{color:light-dark(#fff,#0a1
     <nav class="scroll" aria-label="Secciones">
       <a href="#titulares">Titulares</a>
       <a href="#articulos">Artículos</a>
+      <a href="#maule">Maule</a>
       <a href="#mapas">Mapas</a>
       <a href="#datos">Datos</a>
       <a href="#podcast">Podcast</a>
@@ -193,7 +194,7 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .vin .vt{padding:1px 7px;min-height:24px;line-height:22px}.vin .elige{padding:0 3px 0 7px}.elige u{width:20px;height:18px}
 .vin .vc{height:40px;flex:none;gap:12px;font-size:16px}.tiempo .vc{flex:1;gap:14px}.tiempo .vc svg{width:62px;height:50px}
 .tiempo .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}.tiempo b{margin:0}.fecha .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}.fecha b{font-size:26px;text-shadow:2px 2px 0 #064f4d}
-.santo{padding:0 10px 3px;height:25px;background:#05423f;border:2px solid;border-width:0 2px 2px;border-color:#7b7b7b #fff #fff #7b7b7b;color:#ff6f66;font:400 19px/20px VT323,"MS Sans Serif",Tahoma,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.santo em{font-style:normal;color:#cfe9e6}.fecha .vc{background:#05423f;border-bottom:0}.fecha b{text-shadow:2px 2px 0 #021f1e!important}
+.santo{padding:0 10px 3px;height:25px;background:#0a8f8b;border:2px solid;border-width:0 2px 2px;border-color:#7b7b7b #fff #fff #7b7b7b;color:#fff;text-shadow:1px 1px 0 #064f4d;font:400 19px/20px VT323,"MS Sans Serif",Tahoma,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.santo em{font-style:normal}.fecha .vc{border-bottom:0}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"vi" "tx" "in" "fo";grid-template-rows:none}#vinetas{gap:8px}.vin .vc{padding:0 6px;gap:6px;font-size:14px}.tiempo .vc{gap:6px}.tiempo .vc svg{width:50px;height:41px}.tiempo b{font-size:18px}.fecha b{font-size:22px}.vin i{font-size:10px}}@media(max-width:480px){.santo{font-size:17px;padding:0 4px}}@media(max-width:1240px){.santo em{display:none}}@media(min-width:861px){.hero>div:first-child{align-self:start}}
 #instalarNota{font-weight:700;margin:12px 0 0}
 </style>
@@ -295,11 +296,32 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 </section>
 
 <style>
+#maule{background:light-dark(#eef4ff,#13210f)}
+#maule .sub{font-family:var(--serif);color:var(--soft);max-width:62ch;margin:12px 0 0;font-size:17px}
+#maule h3.gr{font-size:21px;margin:28px 0 12px}
+.mlista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.mlista .art h3{font-size:20px}.mlista .art p{font-size:15px}
+#mMapa{margin-top:24px;background:var(--acento);color:var(--tinta-acento)}
+</style>
+<section id="maule">
+  <div class="wrap">
+    <p class="kicker">Nuestra región</p>
+    <h2>Noticias del Maule</h2>
+    <p class="sub">Lo que pasa en las provincias de Curicó, Talca, Linares y Cauquenes: artículos propios y titulares de medios de la región.</p>
+    <div id="mTitCaja" hidden><h3 class="gr">Titulares de medios de la región</h3><div class="mlista" id="mTit"></div></div>
+    <h3 class="gr">Artículos propios</h3>
+    <div class="mlista" id="mArt"></div>
+    <button class="btn" id="mMapa">Ver el mapa del Maule</button>
+  </div>
+</section>
+
+<style>
 #mapas{background:light-dark(#eef1f2,#101b21)}
 .tabs{display:flex;gap:6px;margin:22px 0 18px}
 .tabs button{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:700}
 .tabs button[aria-selected=true]{background:var(--fondo);color:#fff;border-color:var(--fondo)}
 .tabs button small{font-weight:500;opacity:.75;margin-left:4px}
+#mapaMauleT{font-size:clamp(26px,3.2vw,36px);margin:38px 0 14px}
 .mapa{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start}
 .lienzo{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
 #mapa{width:100%;height:auto;display:block}
@@ -373,28 +395,23 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
 <section id="mapas">
   <div class="wrap">
     <p class="kicker">Mapas interactivos</p>
-    <h2>Del Maule al mundo</h2>
+    <h2>Del mundo al Maule</h2>
     <div class="tabs" role="tablist" aria-label="Escala del mapa">
-      <button role="tab" aria-selected="true" data-tab="maule">Maule</button>
+      <button role="tab" aria-selected="true" data-tab="mundo">Mundo</button>
       <button role="tab" aria-selected="false" data-tab="chile">Chile</button>
-      <button role="tab" aria-selected="false" data-tab="mundo">Mundo</button>
+      <button role="tab" aria-selected="false" data-tab="maule">Maule</button>
     </div>
-    <div id="tab-maule" class="mapa">
+    <div id="tab-mundo" class="mundo">
+      <p class="lead">Toca un país para ver su población, su economía, con quién comercia, qué recursos tiene, cómo evoluciona su productividad y qué hace en ciencia. Más abajo aparecen todas sus regiones.</p>
       <div class="lienzo">
-        <svg id="mapa" role="img" aria-label="Mapa interactivo de las comunas del Maule"></svg>
-        <div class="modo" role="group" aria-label="Colorear el mapa por">
-          <span>Colorear por:</span>
-          <button aria-pressed="true" data-modo="p">Provincia</button>
-          <button aria-pressed="false" data-modo="d">Distrito electoral</button>
-          <button aria-pressed="false" data-modo="n">Habitantes por km²</button>
-        </div>
-        <div id="leyenda" hidden></div>
+        <div class="mctl"><div><label class="sel" for="selPais">Buscar un país</label><select id="selPais"></select></div>
+          <div class="modo" id="modoMu" role="group" aria-label="Colorear el mapa del mundo por"></div>
+          <div class="modo" id="zonaMu" role="group" aria-label="Acercar a un continente"></div></div>
+        <svg id="mapaMu" role="img" aria-label="Mapa interactivo de todos los países del mundo"></svg>
+        <div id="leyendaMu" class="leyenda"></div>
       </div>
-      <div>
-        <label class="sel" for="selComuna">Buscar una comuna</label>
-        <select id="selComuna"></select>
-        <div id="ficha" style="margin-top:14px"></div>
-      </div>
+      <div id="fichaMu" aria-live="polite"></div>
+      <p class="fuentes"><span id="actMu"></span> Fuentes: <a href="https://data.worldbank.org/" target="_blank" rel="noopener">Banco Mundial, Indicadores del desarrollo mundial</a> (población, economía, productividad y ciencia); CIA World Factbook, vía el archivo público <a href="https://github.com/factbook/factbook.json" target="_blank" rel="noopener">factbook.json</a> (socios comerciales, productos y recursos naturales); <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (población, superficie y capital de las regiones, con la fecha de cada dato); SUBREI, <a href="https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/fichas/informe-comercial_enero_diciembre_2025.pdf" target="_blank" rel="noopener">Informe Comercial 2025</a> (exportaciones de Chile). Límites: Natural Earth; son referenciales y no implican una posición de este sitio sobre territorios en disputa.</p>
     </div>
     <div id="tab-chile" class="mapa chile" hidden>
       <div class="lienzo cl">
@@ -416,17 +433,23 @@ label.sel{display:block;font-size:15px;color:var(--soft);margin-bottom:6px}
         <p class="fuentes">Fuentes: INE, Censo de Población y Vivienda 2024 (población por región); límites regionales de la Biblioteca del Congreso Nacional. La superficie es aproximada, calculada a partir de esos límites, y considera solo el territorio continental (el mapa no dibuja Rapa Nui ni el archipiélago Juan Fernández).</p>
       </div>
     </div>
-    <div id="tab-mundo" class="mundo" hidden>
-      <p class="lead">Toca un país para ver su población, su economía, con quién comercia, qué recursos tiene, cómo evoluciona su productividad y qué hace en ciencia. Más abajo aparecen todas sus regiones.</p>
+    <h3 id="mapaMauleT">Mapa del Maule</h3>
+    <div id="tab-maule" class="mapa">
       <div class="lienzo">
-        <div class="mctl"><div><label class="sel" for="selPais">Buscar un país</label><select id="selPais"></select></div>
-          <div class="modo" id="modoMu" role="group" aria-label="Colorear el mapa del mundo por"></div>
-          <div class="modo" id="zonaMu" role="group" aria-label="Acercar a un continente"></div></div>
-        <svg id="mapaMu" role="img" aria-label="Mapa interactivo de todos los países del mundo"></svg>
-        <div id="leyendaMu" class="leyenda"></div>
+        <svg id="mapa" role="img" aria-label="Mapa interactivo de las comunas del Maule"></svg>
+        <div class="modo" role="group" aria-label="Colorear el mapa por">
+          <span>Colorear por:</span>
+          <button aria-pressed="true" data-modo="p">Provincia</button>
+          <button aria-pressed="false" data-modo="d">Distrito electoral</button>
+          <button aria-pressed="false" data-modo="n">Habitantes por km²</button>
+        </div>
+        <div id="leyenda" hidden></div>
       </div>
-      <div id="fichaMu" aria-live="polite"></div>
-      <p class="fuentes"><span id="actMu"></span> Fuentes: <a href="https://data.worldbank.org/" target="_blank" rel="noopener">Banco Mundial, Indicadores del desarrollo mundial</a> (población, economía, productividad y ciencia); CIA World Factbook, vía el archivo público <a href="https://github.com/factbook/factbook.json" target="_blank" rel="noopener">factbook.json</a> (socios comerciales, productos y recursos naturales); <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (población, superficie y capital de las regiones, con la fecha de cada dato); SUBREI, <a href="https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/fichas/informe-comercial_enero_diciembre_2025.pdf" target="_blank" rel="noopener">Informe Comercial 2025</a> (exportaciones de Chile). Límites: Natural Earth; son referenciales y no implican una posición de este sitio sobre territorios en disputa.</p>
+      <div>
+        <label class="sel" for="selComuna">Buscar una comuna</label>
+        <select id="selComuna"></select>
+        <div id="ficha" style="margin-top:14px"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -835,8 +858,20 @@ Promise.all([traer("noticias.json"), AUTO ? traer("noticias-auto.json") : null])
   actT = (auto && auto.actualizado) || "";
   titulares();
   if (typeof indNoticias === "function") indNoticias();
+  maule();
 });
 addEventListener("claude:export", e => e.detail.setRows("#tira", TIT.map(n => ({ "Titular": n.titulo, "Medio": n.medio, "Fecha": n.fecha, "Tema": n.tema, "Comentario": n.nota || "", "Enlace": n.url }))));
+
+// ---------- Maule: artículos de esa categoría y titulares de la región
+const DEL_MAULE = /maule|maulin|talca(?!huano)|curic[óo]|linares|cauquenes|longav[íi]|parral|san clemente|san javier|colb[úu]n|panimávida|villa alegre|yerbas buenas/i;
+function maule() {
+  const arts = PUB.filter(p => [p.cat, ...(p.tambien || [])].includes("Maule"));
+  $("#mArt").innerHTML = arts.map(p => `<a class="art" data-id="${esc(p.id)}" href="articulos/${esc(p.id)}.html">${figura(p)}<h3>${esc(p.titulo)}</h3><p>${esc(p.resumen)}</p><time datetime="${esc(p.fecha)}">${esc(fecha(p.fecha))}</time></a>`).join("");
+  const tit = TIT.filter(n => n.tema === "Maule" || DEL_MAULE.test(n.titulo)).slice(0, 12);
+  $("#mTitCaja").hidden = !tit.length;
+  $("#mTit").innerHTML = tit.map(n => `<a class="art" href="${esc(seguro(n.url))}" target="_blank" rel="noopener">${figura(n)}<span class="cat">${esc(n.medio)} &#8599;</span><h3>${esc(n.titulo)}</h3><time>${esc(cuando(n.fecha))}</time></a>`).join("");
+}
+$("#mMapa").addEventListener("click", () => { $('[data-tab="maule"]').click(); window.abrirVista("mapas"); });
 
 // ---------- Publicaciones
 let filtro = "Todas", deTema = null; // deTema: categorías que reúne un tema del podcast (config.js, temasCategorias)
@@ -877,7 +912,7 @@ function leer(id) {
   if (window.contarVisita) contarVisita(`/articulos/${p.id}.html`, p.titulo);
 }
 const alLector = b => e => { const x = b ? b : e.target.closest(".art"); if (!x || e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); leer(x.dataset.id); };
-$("#pubs").addEventListener("click", alLector()); $("#portada").addEventListener("click", alLector($("#portada")));
+$("#pubs").addEventListener("click", alLector()); $("#mArt").addEventListener("click", alLector()); maule(); $("#portada").addEventListener("click", alLector($("#portada")));
 $("#lComp").addEventListener("click", e => { const b = e.target.closest("button"); if (b) navigator.clipboard.writeText(b.dataset.u).then(() => { b.textContent = "Enlace copiado"; }).catch(() => { b.textContent = b.dataset.u; }); });
 $("#cerrar").addEventListener("click", () => lector.close ? lector.close() : lector.removeAttribute("open"));
 lector.addEventListener("click", e => { if (e.target === lector) lector.close(); });
@@ -887,7 +922,7 @@ traer("publicaciones.json").then(l => {
   const ids = new Set(PUB.map(p => p.id));
   PUB.push(...l.filter(p => p && p.id && p.titulo && !ids.has(p.id)));
   PUB.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
-  grid();
+  grid(); maule();
 });
 traer("img/banco.json").then(b => {
   if (!b) return;
@@ -960,7 +995,7 @@ if (M) {
   }));
   $("#leyenda").innerHTML = RAMPA.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "menos de " + CORTES[0] : i === RAMPA.length - 1 ? "más de " + CORTES[i - 1] : CORTES[i - 1] + " a " + CORTES[i]}</span>`).join("") + `<span style="flex-basis:100%">habitantes por km²</span>`;
   elegir(sel);
-  window.elegirComuna = n => { const i = M.comunas.findIndex(c => c.n === n); if (i >= 0) { elegir(i); window.abrirVista ? window.abrirVista("mapas") : document.getElementById("mapas").scrollIntoView(); } };
+  window.elegirComuna = n => { const i = M.comunas.findIndex(c => c.n === n); if (i >= 0) { elegir(i); $('[data-tab="maule"]').click(); window.abrirVista ? window.abrirVista("mapas") : document.getElementById("mapas").scrollIntoView(); } };
 
   // ---------- Datos del Maule: cifras y barras
   const R = CEN.region || {};
@@ -995,7 +1030,8 @@ if (M) {
 }
 $$(".tabs button").forEach(b => b.addEventListener("click", () => {
   $$(".tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
-  ["maule", "chile", "mundo"].forEach(t => $("#tab-" + t).hidden = t !== b.dataset.tab);
+  const t = b.dataset.tab; // con «Mundo» se ve también el Maule, más abajo
+  $("#tab-mundo").hidden = t !== "mundo"; $("#tab-chile").hidden = t !== "chile"; $("#tab-maule").hidden = t === "chile"; $("#mapaMauleT").hidden = t !== "mundo";
 }));
 
 // ---------- Mapa de Chile por regiones (Censo 2024)

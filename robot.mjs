@@ -19,12 +19,15 @@ const FUENTES = [
   { medio: "El País", url: EP + "section/ciencia/portada", tema: "Ciencia" },
   { medio: "El País", url: EP + "section/tecnologia/portada", tema: "Tecnología" },
   { medio: "El País", url: EP + "section/chile/portada" },
+  // Medios de la Región del Maule: sus titulares llevan el tema «Maule»
+  { medio: "Diario Talca", url: "https://diariotalca.cl/feed/", tema: "Maule", fijo: true },
+  { medio: "VLN Radio", url: "https://www.vlnradio.cl/noticias/nacional/region-del-maule/feed/", tema: "Maule", fijo: true },
   { medio: "Sonar FM", url: "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA", video: true },
 ];
 
 const DIAS_MAX = 4;      // antigüedad máxima de un titular
 const POR_MEDIO = 14;    // titulares por medio, para que ninguno domine
-const TOTAL = 60;
+const TOTAL = 80;
 
 // Palabras que indican el tema. Gana el tema con más coincidencias.
 const TEMAS = {
@@ -85,6 +88,7 @@ export function leerFeed(xml, f) {
 }
 
 export function clasificar(titulo, pistas, f = {}) {
+  if (f.fijo) return f.tema;
   let mejor = "", max = 0;
   for (const [t, re] of Object.entries(TEMAS)) {
     const p = ((titulo.match(re) || []).length * 2 + (pistas.match(re) || []).length) * PESO[t] + (f.tema === t ? 4 : 0);
@@ -98,7 +102,7 @@ const clave = t => t.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "").sl
 export function ordenar(lista, ahora = Date.now()) {
   const vistos = new Set(), cuenta = {}, urls = new Set();
   return lista
-    .filter(n => n.tema && !FUERA_L.test(n.titulo) && !/\bVIDEO\b/.test(n.titulo) && !RUTA_FUERA.test(n.url))
+    .filter(n => n.tema && !FUERA_L.test(n.titulo) && !(n.tema === "Maule" && /el tiempo|tiempo hoy|pron[oó]stico|as[ií] estar[aá]/i.test(n.titulo)) && !/\bVIDEO\b/.test(n.titulo) && !RUTA_FUERA.test(n.url))
     .filter(n => { const e = ahora - Date.parse(n.fecha); return e < DIAS_MAX * 864e5 && e > -36e5; })
     .sort((a, b) => b.fecha.localeCompare(a.fecha))
     .filter(n => { const k = clave(n.titulo); if (vistos.has(k) || urls.has(n.url)) return false; vistos.add(k); urls.add(n.url); return true; })
