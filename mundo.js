@@ -28,10 +28,11 @@ const pob = a => ult(a, "pob") || base(a, "pob");
 const pibpc = a => ult(a, "pibpc") || base(a, "pibpc");
 const crec5 = a => { const s = dato(a, "crec"); return s && s.length >= 5 ? media(s.slice(-5)) : null; };
 
-// Un color propio por país: los vecinos nunca se parecen (una letra por país, en el orden de mapa-mundo.js)
-const PALETA = ["#a50044", "#ef0107", "#da291c", "#2a52be", "#0a5cff", "#4a90d9", "#7cc4ea", "#1fb5ac", "#1f6b3a", "#8ccf5f", "#f5c518", "#d99a1c", "#f47b20", "#f9a866", "#7a4a2b", "#b98354", "#6a35a8", "#b69be0", "#d6248f", "#f07fb4", "#6d1030", "#0f9d73", "#1b2f6b", "#f0695a", "#146a7a", "#4cbb17"];
-const COLORES = "ubuqsjfjcfscaqlymddmtylnckngizhpcfnaixxpvdwqbybmwcfclpqwdthnoihyoiefveyftzoaczgkxbsoqlukkmokddjgthltwgkpimrkiuvuytgsrohrvuurxqerfuutzwwyjavnejtgeaqxwnazhonlynmwjcfnpbpgxvzdjssuswpskhrbbofyhalvmvhzbarvqregzctdqiwiseorbaxlkpgejiqdsmazcubeeixst";
-const colorDe = a => PALETA[COLORES.charCodeAt(porA[a]) - 97] || "#4a90d9";
+// Un color propio por país, distinto del de sus vecinos (una letra por país, en el orden de mapa-mundo.js).
+// Las regiones se pintan en tonos de ese color.
+const PALETA = ["#a50044", "#ef0107", "#da291c", "#2a52be", "#0a5cff", "#4a90d9", "#7cc4ea", "#1fb5ac", "#1f6b3a", "#8ccf5f", "#f5c518", "#d99a1c", "#f47b20", "#f9a866", "#7a4a2b", "#b98354", "#6a35a8", "#b69be0", "#d6248f", "#f07fb4", "#6d1030", "#0f9d73", "#1b2f6b", "#f0695a", "#146a7a", "#4cbb17", "#1f9d4d", "#6cb4e4", "#d52b1e", "#a01535", "#f2c200", "#6aa82e", "#a987d8", "#2a62c4", "#f58220"];
+const COLORES = "DZKJgQQChLIDCVPODJRKTRPZSDPMYGSWJUMRNKYFVHRWDXOBKMPFZSLYIXECITVANEHSPBCHDPEFTGABUdSGQXEYAKOVBYJNMMDYVTRHMGZVUIYORXOBAPXRWHCTJEXEGLUFJWZTDVGBZEOQiIZFSHCDKAFBKWCIEQIUJQNQGIPUUTSUWfVOZGMIRNYAUZHSKEMCHWcNWLBGUWHQOFaAXeDNSUJRVTNSQLLAFLFbYEAWKJIBF", LETRAS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
+const colorDe = a => PALETA[LETRAS.indexOf(COLORES[porA[a]])] || "#4a90d9";
 const tinta = h => { const [r, g, b] = [1, 3, 5].map(i => Math.pow(parseInt(h.slice(i, i + 2), 16) / 255, 2.2)); return .2126 * r + .7152 * g + .0722 * b > .3 ? "#101a20" : "#fff"; };
 
 // El mapamundi va en una sola escala: azul en modo diurno, verde en modo oscuro
@@ -202,34 +203,26 @@ $("#fichaMu").addEventListener("click", e => { const t = e.target;
 $("#fichaMu").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("div[data-a],div[data-r]")) { e.preventDefault(); e.target.click(); } });
 
 // ---------- regiones del país
-// Un color por región; las vecinas (comparten borde o están cerca) no se repiten
-function colores(R) {
-  const V = {}, C = [], N = R.map(() => new Set()), K = [], uso = PALETA.map(() => 0);
-  const rgb = PALETA.map(h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16))), dist = (a, b) => Math.hypot(...rgb[a].map((v, i) => v - rgb[b][i])) / 442;
-  R.forEach((x, i) => {
-    const P = [...(x.d || "").matchAll(/(-?[\d.]+),(-?[\d.]+)/g)]; let sx = 0, sy = 0;
-    for (const [, p, q] of P) { sx += +p; sy += +q; (V[Math.round(p) + "," + Math.round(q)] ||= new Set()).add(i); }
-    C[i] = P.length ? [sx / P.length, sy / P.length] : [0, 0];
-  });
-  for (const g of Object.values(V)) if (g.size > 1) for (const i of g) for (const j of g) if (i !== j) N[i].add(j);
-  R.forEach((x, i) => {
-    const cerca = K.map((_, j) => j).sort((p, q) => Math.hypot(C[p][0] - C[i][0], C[p][1] - C[i][1]) - Math.hypot(C[q][0] - C[i][0], C[q][1] - C[i][1])).slice(0, 4), v = [...N[i]].filter(j => j < i);
-    let mejor = 0, nota = -Infinity;
-    PALETA.forEach((_, c) => { const n = 3 * Math.min(.4, ...v.map(j => dist(c, K[j]))) + Math.min(.35, ...cerca.map(j => dist(c, K[j]))) - .06 * uso[c]; if (n > nota) { nota = n; mejor = c; } });
-    K[i] = mejor; uso[mejor]++;
-  });
-  return K.map(c => PALETA[c]);
+// Tonos de un mismo color, del más claro (0) al más oscuro (1)
+function tono(c, t) { return `light-dark(${mezcla(c, t)},${mezcla(c, t * (parseInt(c.slice(1, 3), 16) + 3 * parseInt(c.slice(3, 5), 16) + parseInt(c.slice(5), 16) / 2 < 480 ? .5 : .74))})`; } // en modo oscuro no llega a los tonos que se pierden en el fondo
+function mezcla(c, t) {
+  const [r, g, b] = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), lum = (.2126 * r + .7152 * g + .0722 * b) / 255;
+  if (t < .5) return `color-mix(in oklab,${c} ${Math.round(24 + 152 * t)}%,#fff)`;
+  const fondo = r > 200 && g > 90 && b < 80 ? "#6b3200" : "#000", fin = fondo !== "#000" ? 25 : lum < .2 ? 68 : 48; // amarillos y naranjos van hacia el café, no al negro
+  return `color-mix(in oklab,${c} ${Math.round(100 - (100 - fin) * (t - .5) * 2)}%,${fondo})`;
 }
 async function regiones(a) {
   const yo = ++pedido, caja = $("#regs"); caja.innerHTML = `<h4>Regiones</h4><p class="ayuda">Cargando el mapa…</p>`;
   const [g, r] = await Promise.all([traer(`mundo/geo/${a}.json`), traer(`mundo/reg/${a}.json`)]);
   if (yo !== pedido || !caja.isConnected) return;
   if (!g || !g.r.length) { caja.innerHTML = `<h4>Regiones</h4><p class="ayuda">Este territorio no tiene divisiones internas en la fuente del mapa.</p>`; return; }
-  const R = g.r.map(x => ({ ...x, ...((r || {})[x.q] || {}) })), conP = R.filter(x => x.p).sort((x, y) => y.p - x.p), tot = conP.reduce((s, x) => s + x.p, 0);
-  const tono = colores(R), col = x => tono[R.indexOf(x)];
+  const R = g.r.map(x => ({ ...x, ...((r || {})[x.q] || {}) })), uno = x => R.find(y => y.q && y.q === x.q) || x, grupo = x => x.q ? R.filter(y => y.q === x.q).length : 1, conP = R.filter(x => x.p && uno(x) === x).sort((x, y) => y.p - x.p) /* si la fuente da un mismo dato a varias divisiones, cuenta una vez */, tot = conP.reduce((s, x) => s + x.p, 0);
+  // Más oscuro, más población. Si faltan muchos datos, los tonos se reparten para distinguir las regiones
+  const conDato = conP.length > 1 && R.filter(x => x.p).length >= R.length * .6, base = colorDe(a);
+  const T1 = R.map((x, i) => R.length === 1 ? .5 : conDato ? (x.p ? 1 - conP.indexOf(uno(x)) / (conP.length - 1) : 0) : (i * .618) % 1), pinta = T1.map(t => tono(base, t)), col = x => pinta[R.indexOf(x)];
   let s = -1;
-  caja.innerHTML = `<h4>Mapa de ${esc(nombre(a))}: ${R.length === 1 ? "una división" : `sus ${R.length} divisiones`}</h4><p class="ayuda">Toca una en el mapa o búscala en la lista.</p>
-    <div class="rgrid"><div><svg id="mapaReg" viewBox="0 0 ${g.w} ${g.h}" role="group" aria-label="Mapa de las divisiones de ${esc(nombre(a))}">${R.map((x, i) => x.d ? `<path d="${x.d}" data-r="${i}" style="fill:${tono[i]}"><title>${esc(x.n)}</title></path>` : "").join("")}</svg></div>
+  caja.innerHTML = `<h4>Mapa de ${esc(nombre(a))}: ${R.length === 1 ? "una división" : `sus ${R.length} divisiones`}</h4><p class="ayuda">Toca una en el mapa o búscala en la lista.${conDato ? " Más oscuro, más población." : ""}</p>
+    <div class="rgrid"><div><svg id="mapaReg" viewBox="0 0 ${g.w} ${g.h}" role="group" aria-label="Mapa de las divisiones de ${esc(nombre(a))}">${R.map((x, i) => x.d ? `<path d="${x.d}" data-r="${i}" style="fill:${pinta[i]}"><title>${esc(x.n)}</title></path>` : "").join("")}</svg></div>
     <div><label class="sel" for="selReg">Buscar una región</label><select id="selReg"><option value="">Elige una</option>${R.map((x, i) => `<option value="${i}">${esc(x.n)}</option>`).join("")}</select><div id="fichaReg" aria-live="polite"></div>
     ${conP.length > 1 ? `<p class="gt">Ordenadas por población</p><div class="rlist">${conP.map(x => `<div class="fila btn-fila" role="button" tabindex="0" data-r="${R.indexOf(x)}"><span>${esc(x.n)}</span><span class="bar"><i style="width:${(58 * x.p / conP[0].p).toFixed(1)}%;background:${col(x)}"></i><em>${num(x.p)}</em></span></div>`).join("")}</div>` : ""}</div></div>`;
   const ver = i => {
@@ -237,8 +230,8 @@ async function regiones(a) {
     caja.querySelectorAll("#mapaReg path").forEach(p => p.classList.toggle("sel", +p.dataset.r === s)); const q = caja.querySelector(`#mapaReg path[data-r="${s}"]`); if (q) q.parentNode.append(q);
     $("#selReg").value = i;
     if (!x) { $("#fichaReg").innerHTML = ""; return; }
-    const lugar = x.p ? conP.indexOf(x) + 1 : 0;
-    $("#fichaReg").innerHTML = `<h5>${esc(x.n)}</h5><p class="sub2">${[x.t, x.l && x.l !== x.n ? "nombre local: " + x.l : ""].filter(Boolean).map(esc).join(" · ")}</p><dl class="dl">${fila("Población", x.p ? `${num(x.p)}${x.f ? ` <span class="an">${x.f}</span>` : ""}` : "", lugar ? `Lugar ${lugar} de ${conP.length} en el país${tot && conP.length === R.length ? `, ${num(100 * x.p / tot, 1)} % del total` : ""}` : "") + fila("Superficie", x.a ? num(x.a, x.a < 100 ? 1 : 0) + " km²" : "") + fila("Densidad", x.p && x.a ? num(x.p / x.a, 1) + " hab/km²" : "") + fila("Capital", x.c && x.c !== x.n ? esc(x.c) : "") + fila("Desarrollo humano", x.h ? `${num(x.h, 3)}${x.hf ? ` <span class="an">${x.hf}</span>` : ""}` : "", "De 0 a 1: resume salud, educación e ingresos")}</dl>${!x.p && !x.a ? `<p class="ayuda">Todavía no hay datos para esta división en la fuente.</p>` : ""}${x.q ? `<p class="pie"><a href="https://www.wikidata.org/wiki/${esc(x.q)}" target="_blank" rel="noopener">Ver la fuente en Wikidata</a></p>` : ""}`;
+    const lugar = x.p && grupo(x) === 1 ? conP.indexOf(x) + 1 : 0;
+    $("#fichaReg").innerHTML = `<h5>${esc(x.n)}</h5><p class="sub2">${[x.t, x.l && x.l !== x.n ? "nombre local: " + x.l : ""].filter(Boolean).map(esc).join(" · ")}</p><dl class="dl">${fila("Población", x.p ? `${num(x.p)}${x.f ? ` <span class="an">${x.f}</span>` : ""}` : "", lugar ? `Lugar ${lugar} de ${conP.length} en el país${tot && conP.length === R.length ? `, ${num(100 * x.p / tot, 1)} % del total` : ""}` : "") + fila("Superficie", x.a ? num(x.a, x.a < 100 ? 1 : 0) + " km²" : "") + fila("Densidad", x.p && x.a ? num(x.p / x.a, 1) + " hab/km²" : "") + fila("Capital", x.c && x.c !== x.n ? esc(x.c) : "") + fila("Desarrollo humano", x.h ? `${num(x.h, 3)}${x.hf ? ` <span class="an">${x.hf}</span>` : ""}` : "", "De 0 a 1: resume salud, educación e ingresos")}</dl>${grupo(x) > 1 && (x.p || x.a) ? `<p class="ayuda">La fuente entrega un solo dato para ${grupo(x)} divisiones de este mapa, así que puede no corresponder exactamente a esta.</p>` : ""}${!x.p && !x.a ? `<p class="ayuda">Todavía no hay datos para esta división en la fuente.</p>` : ""}${x.q ? `<p class="pie"><a href="https://www.wikidata.org/wiki/${esc(x.q)}" target="_blank" rel="noopener">Ver la fuente en Wikidata</a></p>` : ""}`;
   };
   caja.onclick = e => { const p = e.target.closest("[data-r]"); if (p) ver(p.dataset.r); };
   $("#selReg").addEventListener("change", e => ver(e.target.value));
