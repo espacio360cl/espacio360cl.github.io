@@ -1,26 +1,320 @@
 {
- "actualizado": "2026-12-28T04:17:05.996Z",
+ "actualizado": "2026-12-28T12:28:06.197Z",
  "noticias": [
   {
-   "titulo": "El CEO de Microsoft da 5 lecciones del Renacimiento para que la IA no derive en un futuro inquietante",
-   "url": "https://actualidad-rt.com/actualidad/644918-ceo-microsoft-da-5-lecciones-renacimiento",
-   "medio": "RT en Español",
-   "fecha": "2026-12-28T03:36:55.000Z",
-   "tema": "Tecnología"
+   "titulo": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana",
+   "medio": "France 24",
+   "fecha": "2026-12-28T12:25:03.000Z",
+   "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Nuevo golpe al Gobierno de Japón: dimite el ministro de Educación en medio del escándalo político",
-   "url": "https://actualidad-rt.com/actualidad/644922-nuevo-golpe-gobierno-japon-dimite-ministro-educacion",
+   "titulo": "Ataque de EE UU a Cuba, en vivo | Díaz-Canel, presidente de Cuba: “Ha sido un ataque limitado, pero totalmente injustificado”",
+   "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T12:23:41.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "\"Se veía el humo y la parte naranja oscura, como la candela\": los testimonios de los cubanos que presenciaron el ataque de EE.UU.",
+   "url": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-28T12:21:32.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Sheinbaum: \"Demandamos respeto irrestricto a la soberanía y la integridad territorial de Cuba\"",
+   "url": "https://actualidad-rt.com/actualidad/645002-sheinbaum-ataque-eeuu-cuba-fuerza-derecho",
    "medio": "RT en Español",
-   "fecha": "2026-12-28T02:59:33.000Z",
+   "fecha": "2026-12-28T12:18:22.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "\"Cuba es un país pacífico que no representa amenaza para nadie\": Duma Estatal rusa, tras el ataque de EE.UU.",
+   "url": "https://actualidad-rt.com/actualidad/644999-cuba-pais-pacifico-representa-amenaza",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T12:16:30.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El exilio cubano en Miami celebra el ataque: “Que se vaya ya la dictadura”",
+   "url": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T12:13:06.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
+   "url": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T12:09:22.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Cuba se moviliza contra el ataque \"injustificado y artero\" de EE.UU.",
+   "url": "https://actualidad-rt.com/actualidad/644997-cuba-moviliza-injustificado-artero-ataque-eeuu",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T12:08:55.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El Gobierno de Cuba condena el ataque de Estados Unidos: “¡Patria o muerte!\"",
+   "url": "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T12:08:33.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+   "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T12:06:18.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Al menos 34 muertos en Bangladés en una ola de violencia previa al fallido regreso de la ex primera ministra Hasina",
+   "url": "https://elpais.com/planeta-futuro/2026-12-28/varios-muertos-en-banglades-en-una-ola-de-violencia-previa-al-fallido-regreso-de-la-ex-primera-ministra-hasina.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T12:04:21.000Z",
    "tema": "Política"
   },
   {
-   "titulo": "Graves errores, falta de personal y sin plan de respaldo: así entró EE.UU. a la ofensiva con Irán",
-   "url": "https://actualidad-rt.com/actualidad/644914-graves-errores-falta-personal-plan-respaldo-eeuu-iran",
+   "titulo": "Japón ejecuta a autor de masacre que acabó con la vida de 19 personas con discapacidad",
+   "url": "https://actualidad-rt.com/actualidad/644958-pais-asiatico-ejecuta-condenados-muerte",
    "medio": "RT en Español",
-   "fecha": "2026-12-28T02:52:18.000Z",
+   "fecha": "2026-12-28T12:01:32.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Foto familiar de la invasión a Cuba",
+   "url": "https://elpais.com/opinion/2026-12-28/foto-familiar-de-la-invasion-a-cuba.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T11:59:52.000Z",
    "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El ataque de Estados Unidos a Cuba llega con las empresas españolas en retirada de la isla",
+   "url": "https://elpais.com/economia/2026-12-28/el-ataque-de-estados-unidos-a-cuba-llega-con-las-empresas-espanolas-en-retirada-de-la-isla.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T11:59:26.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Todo lo que se sabe sobre el ataque de EE.UU. contra Cuba",
+   "url": "https://actualidad-rt.com/actualidad/644973-todo-que-sabe-ataque-eeuu-cuba",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T11:57:38.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "En vivo: Macron afirma que el ataque de EE. UU. contra Cuba violó el derecho internacional y pide moderación a Washington",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-28T11:51:39.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Brasil repudia \"en los más vehementes términos\" el ataque de EE.UU. a Cuba",
+   "url": "https://actualidad-rt.com/actualidad/644992-brasil-repudiar-ataque-eeuu-cuba",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T11:50:23.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Miguel Díaz-Canel dice que el ataque de EE.UU. a Cuba ha sido un \"golpe limitado\" que dejó un herido",
+   "url": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-28T11:49:11.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "\"EE.UU. representa una grave amenaza para la paz\": lrán saca una conclusión del ataque a Cuba",
+   "url": "https://actualidad-rt.com/actualidad/644972-canciller-irani-advierte-grave-amenaza",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T11:46:08.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
+   "url": "https://www.bbc.com/mundo/articles/cmdxxn7lp7wno",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-28T11:45:45.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Las imágenes del supuesto armamento y drones que EE UU dice haber destruido en el ataque en Cuba",
+   "url": "https://elpais.com/us/2026-12-28/las-imagenes-del-supuesto-armamento-y-drones-que-ee-uu-dice-haber-destruido-en-el-ataque-en-cuba.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T11:41:51.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "López Obrador reaparece para advertir a Trump: “No cometa el error de ordenar la invasión a Cuba”",
+   "url": "https://elpais.com/mexico/2026-12-28/lopez-obrador-reaparece-para-advertir-a-trump-no-cometa-el-error-de-ordenar-la-invasion-a-cuba.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T11:40:57.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "MINUTO A MINUTO: EE.UU. lanza un ataque aéreo contra Cuba y desata ola de condenas",
+   "url": "https://actualidad-rt.com/actualidad/644975-minuto-eeuu-lanza-ataque-%D1%81uba-desata-ola-condenas",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T11:34:10.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "\"Pretexto totalmente calumnioso y falso\": Díaz-Canel responde a declaración de Trump sobre el motivo del ataque",
+   "url": "https://actualidad-rt.com/actualidad/644986-pretexto-totalmente-calumnioso-falso-diaz-canel",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T11:32:40.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
+   "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-28T11:31:27.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Así fue como Donald Trump anunció el \"ataque de precisión\" contra Cuba",
+   "url": "https://www.france24.com/es/video/20261228-as%C3%AD-fue-como-donald-trump-anunci%C3%B3-el-ataque-de-precisi%C3%B3n-contra-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-28T10:52:42.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "La Habana se despierta tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
+   "url": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T10:52:15.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Cómo nació la histórica rivalidad entre EE.UU. y Cuba",
+   "url": "https://www.bbc.com/mundo/articles/cq6q15rdrqeo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-28T10:42:04.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Retrasos en la alta velocidad entre Madrid y Andalucía por una “incidencia en la infraestructura” ya solucionada",
+   "url": "https://elpais.com/economia/2026-12-28/retrasos-en-la-alta-velocidad-entre-madrid-y-andalucia-por-una-incidencia-en-la-infraestructura-ya-solucionada.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T10:37:18.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Atarse al mástil en 2027",
+   "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-28/atarse-al-mastil-en-2027.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T10:01:30.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia, por comercio ilegal de chips",
+   "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
+   "medio": "El País",
+   "fecha": "2026-12-28T09:32:33.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
+   "url": "https://www.bbc.com/mundo/articles/cqvggez55kj3o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-28T09:18:12.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Reportan explosiones en La Habana tras anuncio de \"ataque de precisión\" de EE. UU.",
+   "url": "https://www.france24.com/es/video/20261228-reportan-explosiones-en-la-habana-tras-anuncio-de-ataque-de-precisi%C3%B3n-de-ee-uu",
+   "medio": "France 24",
+   "fecha": "2026-12-28T09:16:31.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Carabineros Maule realizó segundo traslado exitoso a Santiago vía aérea de paciente ACV",
+   "url": "https://diariotalca.cl/carabineros-maule-realizo-segundo-traslado-exitoso-a-santiago-via-aerea-de-paciente-acv/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-28T09:05:18.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "ALERTA ONCOLÓGICA: NO HAY DOS LECTURAS, SINO CUATRO por Luis Castillo",
+   "url": "https://diariotalca.cl/alerta-oncologica-no-hay-dos-lecturas-sino-cuatro-por-luis-castillo/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-28T09:00:51.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "REPORTAJE Talca 2026: un año de avances que fortalecen la calidad de vida de sus vecinos",
+   "url": "https://diariotalca.cl/reportaje-talca-2026-un-ano-de-avances-que-fortalecen-la-calidad-de-vida-de-sus-vecinos/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-28T09:00:44.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Absuelto imputado haitiano acusado de homicidio que llevaba casi un año en prisión",
+   "url": "https://diariotalca.cl/absuelto-imputado-haitiano-acusado-de-homicidio-que-llevaba-casi-un-ano-en-prision/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-28T09:00:38.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Teatro Regional del Maule cierra 2026 con más de 90 mil participantes",
+   "url": "https://diariotalca.cl/teatro-regional-del-maule-cierra-2026-con-mas-de-90-mil-participantes/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-28T09:00:23.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "UNA VEJEZ CON MAYOR TRANQUILIDAD por Juan Eduardo Prieto",
+   "url": "https://diariotalca.cl/una-vejez-con-mayor-tranquilidad-por-juan-eduardo-prieto/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-28T09:00:23.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Más allá del puntaje PAES: Claves y tendencias para enfrentar el ingreso a la educación superior",
+   "url": "https://diariotalca.cl/mas-alla-del-puntaje-paes-claves-y-tendencias-para-enfrentar-el-ingreso-a-la-educacion-superior/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-28T09:00:19.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Lamentan dos víctimas fatales asociadas a riesgos por turismo en la precordillera",
+   "url": "https://diariotalca.cl/lamentan-dos-victimas-fatales-asociadas-a-riesgos-por-turismo-en-la-precordillera/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-28T09:00:12.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Preocupa que el 2026 termine con alza en contagios de virus respiratorios",
+   "url": "https://diariotalca.cl/preocupa-que-el-2026-termine-con-alza-en-contagios-de-virus-respiratorios/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-28T09:00:06.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Trump asegura que EE. UU. lanzó un \"ataque de precisión\" contra La Habana, Cuba",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-trump-asegura-que-ee-uu-lanz%C3%B3-un-ataque-de-precisi%C3%B3n-contra-la-habana-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-28T08:14:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "\"Quieren traumatizar a una generación\": los iraníes denuncian la escalada de torturas y ejecuciones",
+   "url": "https://www.bbc.com/mundo/articles/c6vggd2gydndo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-28T04:56:02.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Japón ejecuta al autor de una de las mayores matanzas en el país",
+   "url": "https://www.dw.com/es/jap%C3%B3n-ejecuta-al-autor-de-una-de-las-mayores-matanzas-en-el-pa%C3%ADs/a-80302570",
+   "medio": "DW Español",
+   "fecha": "2026-12-28T04:29:00.000Z",
+   "tema": "Internacional"
   },
   {
    "titulo": "Trump dice que la Fed es el \"mayor\" enemigo de Estados Unidos",
@@ -121,95 +415,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia",
-   "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T22:36:07.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Trump dice que no firmará la ley que restringe la exportación de chips, pero tampoco impedirá que entre en vigor",
-   "url": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T22:15:19.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
-   "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T21:47:58.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "\"Tenemos la oportunidad de liberar a Cuba\": Trump a 'Fox' en plena tensión con La Habana",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-27T21:37:41.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Estados Unidos moviliza más de 20 aeronaves cerca de Cuba y aumenta la tensión en el Caribe",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe",
-   "medio": "France 24",
-   "fecha": "2026-12-27T21:18:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Trump anuncia una prohibición de transferencias de dinero a Somalia en una nueva ofensiva contra inmigrantes de ese país",
-   "url": "https://elpais.com/us/migracion/2026-12-27/trump-anuncia-una-prohibicion-de-transferencias-de-dinero-a-somalia-en-una-nueva-ofensiva-contra-inmigrantes-de-ese-pais.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T20:23:43.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Al menos 21 muertos en Camerún en estampida previa a un concierto",
    "url": "https://www.dw.com/es/al-menos-21-muertos-en-camer%C3%BAn-en-estampida-previa-a-un-concierto/a-80301962",
    "medio": "DW Español",
    "fecha": "2026-12-27T19:30:00.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "El nuevo mapa de la amenaza terrorista en Francia: nihilismo, ultraderecha o misoginia",
-   "url": "https://elpais.com/internacional/2026-12-27/el-nuevo-mapa-de-la-amenaza-terrorista-en-francia-nihilismo-ultraderecha-o-misoginia.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T19:06:55.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Tercer sábado de violentas manifestaciones en Israel contra el Gobierno de Eisenkot",
-   "url": "https://www.france24.com/es/video/20261227-tercer-s%C3%A1bado-de-violentas-manifestaciones-en-israel-contra-el-gobierno-de-eisenkot",
-   "medio": "France 24",
-   "fecha": "2026-12-27T19:06:22.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Informe desde Tokio: Japón aprueba presupuesto récord para defensa",
-   "url": "https://www.france24.com/es/video/20261227-informe-desde-tokio-jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-para-defensa",
-   "medio": "France 24",
-   "fecha": "2026-12-27T19:03:35.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "¿Qué implican los nuevos ataques de Israel contra Líbano bajo el nuevo Gobierno de Eisenkot?",
-   "url": "https://www.france24.com/es/video/20261227-qu%C3%A9-implican-los-nuevos-ataques-de-israel-contra-l%C3%ADbano-bajo-el-nuevo-gobierno-de-eisenkot",
-   "medio": "France 24",
-   "fecha": "2026-12-27T18:54:26.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
-   "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T18:33:43.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Crecen las voces de rechazo a una intervención militar de Estados Unidos en Cuba",
-   "url": "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T18:18:03.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
@@ -254,150 +464,10 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
-   "url": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T14:10:20.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Presidente libanés denuncia “escalada peligrosa” tras ataque israelí",
-   "url": "https://www.dw.com/es/presidente-liban%C3%A9s-denuncia-escalada-peligrosa-tras-ataque-israel%C3%AD/a-80300740",
-   "medio": "DW Español",
-   "fecha": "2026-12-27T11:57:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Indonesia desmiente que vaya a recibir sistema antimisiles de Turquía",
-   "url": "https://www.dw.com/es/indonesia-desmiente-que-vaya-a-recibir-sistema-antimisiles-de-turqu%C3%ADa/a-80300697",
-   "medio": "DW Español",
-   "fecha": "2026-12-27T10:52:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
    "url": "https://www.bbc.com/mundo/articles/crlyy30n5zyvo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-27T10:47:53.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Un ‘tsunami azul’ gracias a los latinos",
-   "url": "https://elpais.com/us/2026-12-27/un-tsunami-azul-gracias-a-los-latinos.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T09:30:00.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Primíparos, influenciadores y títulos falsos: culmina el primer semestre de un Congreso que prioriza el espectáculo en redes frente al debate",
-   "url": "https://elpais.com/america-colombia/2026-12-27/primiparos-influenciadores-y-titulos-falsos-culmina-el-primer-semestre-de-un-congreso-que-prioriza-el-espectaculo-en-redes-frente-al-debate.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T09:30:00.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Mauricio Cárdenas: “Colombia tiene que negociar un préstamo con el FMI ”",
-   "url": "https://elpais.com/america-colombia/2026-12-27/mauricio-cardenas-colombia-tiene-que-negociar-un-prestamo-con-el-fmi.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T09:30:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-27T09:21:42.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Senapred Maule decretó Alerta Temprana preventiva por riesgo de incendios forestales",
-   "url": "https://diariotalca.cl/senapred-maule-decreto-alerta-temprana-preventiva-por-riesgo-de-incendios-forestales/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:05:35.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Anuncian inversión de $2. 368 millones para obra de desarrollo urbano en Maule",
-   "url": "https://diariotalca.cl/anuncian-inversion-de-2-368-millones-para-obra-de-desarrollo-urbano-en-maule/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:00:57.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Claudio Suarez: “Estoy encantado escribiendo novela negra”",
-   "url": "https://diariotalca.cl/claudio-suarez-estoy-encantado-escribiendo-novela-negra/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:00:50.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Impulsan la nacionalización de deportistas extranjeros que quieran representar a Chile",
-   "url": "https://diariotalca.cl/impulsan-la-nacionalizacion-de-deportistas-extranjeros-que-quieran-representar-a-chile/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:00:49.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "A la cárcel chofer que en estado de ebriedad provocó accidente donde murió un gendarme",
-   "url": "https://diariotalca.cl/a-la-carcel-chofer-que-en-estado-de-ebriedad-provoco-accidente-donde-murio-un-gendarme/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:00:48.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "200 mil familias maulinas recibirán el Bono Extraordinario de Apoyo a la Niñez:",
-   "url": "https://diariotalca.cl/200-mil-familias-maulinas-recibiran-el-bono-extraordinario-de-apoyo-a-la-ninez/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:00:44.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "DIEZ AÑOS OBSERVANDO EL MERCADO LABORAL PARA APORTAR AL FUTURO DEL MAULE por Irma Carrasco",
-   "url": "https://diariotalca.cl/diez-anos-observando-el-mercado-laboral-para-aportar-al-futuro-del-maule-por-irma-carrasco/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:00:31.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Declaración pública CIEAM–DOCSE de la UCM ante la crisis ambiental de la cuenca del río Mapocho",
-   "url": "https://diariotalca.cl/declaracion-publica-cieam-docse-de-la-ucm-ante-la-crisis-ambiental-de-la-cuenca-del-rio-mapocho/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:00:25.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Senderista falleció en Bullileo mientras rescatan a jóvenes en un islote en el río Maule",
-   "url": "https://diariotalca.cl/senderista-fallecio-en-bullileo-mientras-rescatan-a-jovenes-en-un-islote-en-el-rio-maule/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:00:10.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "MOP lanzó su Plan Sectorial para la Gestión del Riesgo de Desastres 2026-2030",
-   "url": "https://diariotalca.cl/mop-lanzo-su-plan-sectorial-para-la-gestion-del-riesgo-de-desastres-2026-2030/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-27T09:00:08.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Israel pugna por cambiar de rumbo",
-   "url": "https://elpais.com/internacional/2026-12-27/israel-pugna-por-cambiar-de-rumbo.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T07:37:38.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
-   "url": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:01.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
-   "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:01.000Z",
    "tema": "Internacional"
   },
   {
@@ -422,61 +492,11 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
-   "url": "https://www.bbc.com/mundo/articles/c65y178j7zx5o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-26T04:59:27.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-   "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-26T02:22:33.000Z",
-   "tema": "Tecnología"
-  },
-  {
    "titulo": "Festival Levitation por primera vez en Chile #SonarTech",
    "url": "https://www.youtube.com/shorts/32m80bU8MII",
    "medio": "Sonar FM",
    "fecha": "2026-12-25T15:05:10.000Z",
    "tema": "Chile",
-   "video": true
-  },
-  {
-   "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
-   "url": "https://www.bbc.com/mundo/articles/c39wzq97grnjo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-25T12:31:34.000Z",
-   "tema": "Ciencia"
-  },
-  {
-   "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
-   "url": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-25T12:03:36.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
-   "url": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-25T04:58:43.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\"",
-   "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-24T21:30:13.000Z",
-   "tema": "Ciencia"
-  },
-  {
-   "titulo": "Derrame Los Bronces: Exdirectora del SEA explica sanciones y delitos ambientales | Sonar Informativo",
-   "url": "https://www.youtube.com/watch?v=ZpfcgA52ArQ",
-   "medio": "Sonar FM",
-   "fecha": "2026-12-24T11:45:20.000Z",
-   "tema": "Medio ambiente",
    "video": true
   }
  ]
