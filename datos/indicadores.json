@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T23:09:58.270Z",
+ "actualizado": "2026-12-28T03:25:06.609Z",
  "indicadores": [
   {
    "grupo": "Monedas y reajustes",
@@ -80,6 +80,19 @@
    "valor_texto": "151,56",
    "ultimo_periodo": "24 de diciembre de 2026",
    "forma": [
+    150.71,
+    152.39,
+    152.62,
+    153.8,
+    156.61,
+    155.81,
+    155.33,
+    155.57,
+    154.83,
+    153.78,
+    154.03,
+    155.42,
+    154.23,
     153.4,
     154.05,
     154.26,
@@ -102,6 +115,19 @@
    "valor_texto": "6,29",
    "ultimo_periodo": "24 de diciembre de 2026",
    "forma": [
+    6.31,
+    6.41,
+    6.39,
+    6.44,
+    6.57,
+    6.52,
+    6.48,
+    6.48,
+    6.43,
+    6.37,
+    6.38,
+    6.45,
+    6.42,
     6.35,
     6.37,
     6.39,
@@ -190,11 +216,10 @@
    "nombre": "Cobre",
    "unidad": "dólares por libra",
    "fuente": "Cochilco",
-   "ultimo_valor": 5.39,
-   "valor_texto": "5,39",
-   "ultimo_periodo": "24 de diciembre de 2026",
+   "ultimo_valor": 5.37,
+   "valor_texto": "5,37",
+   "ultimo_periodo": "28 de diciembre de 2026",
    "forma": [
-    5.65,
     5.68,
     5.51,
     5.66,
@@ -217,7 +242,8 @@
     5.42,
     5.4,
     5.42,
-    5.39
+    5.39,
+    5.37
    ]
   },
   {

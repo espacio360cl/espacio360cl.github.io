@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-27T23:09:56.776Z",
+ "actualizado": "2026-12-28T03:25:00.913Z",
  "noticias": [
+  {
+   "titulo": "Nuevo golpe al Gobierno de Japón: dimite el ministro de Educación en medio del escándalo político",
+   "url": "https://actualidad-rt.com/actualidad/644922-nuevo-golpe-gobierno-japon-dimite-ministro-educacion",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T02:59:33.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Graves errores, falta de personal y sin plan de respaldo: así entró EE.UU. a la ofensiva con Irán",
+   "url": "https://actualidad-rt.com/actualidad/644914-graves-errores-falta-personal-plan-respaldo-eeuu-iran",
+   "medio": "RT en Español",
+   "fecha": "2026-12-28T02:52:18.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Trump dice que la Fed es el \"mayor\" enemigo de Estados Unidos",
+   "url": "https://www.dw.com/es/trump-dice-que-la-fed-es-el-mayor-enemigo-de-estados-unidos/a-80302560",
+   "medio": "DW Español",
+   "fecha": "2026-12-28T02:48:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Reportan tres explosiones en bastión de Hezbolá en capital de Líbano",
+   "url": "https://www.dw.com/es/reportan-tres-explosiones-en-basti%C3%B3n-de-hezbol%C3%A1-en-capital-de-l%C3%ADbano/a-80302469",
+   "medio": "DW Español",
+   "fecha": "2026-12-28T01:37:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Disturbios tras protesta contra gobierno en Israel dejan 100 detenidos",
+   "url": "https://www.dw.com/es/disturbios-tras-protesta-contra-gobierno-en-israel-dejan-100-detenidos/a-80302351",
+   "medio": "DW Español",
+   "fecha": "2026-12-28T00:32:00.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Trump dice que no firmará ley de control de chips que rechaza China",
+   "url": "https://www.dw.com/es/trump-dice-que-no-firmar%C3%A1-ley-de-control-de-chips-que-rechaza-china/a-80302350",
+   "medio": "DW Español",
+   "fecha": "2026-12-28T00:12:00.000Z",
+   "tema": "Internacional"
+  },
   {
    "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
    "url": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o",
@@ -14,13 +56,6 @@
    "medio": "El País",
    "fecha": "2026-12-27T22:36:07.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Díaz-Canel agradece las muestras de solidaridad internacional frente a las amenazas de agresión militar",
-   "url": "https://actualidad-rt.com/actualidad/644894-diaz-canel-agradece-muestras-solidaridad",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T22:22:32.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Trump dice que no firmará la ley que restringe la exportación de chips, pero tampoco impedirá que entre en vigor",
@@ -44,39 +79,11 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Trump rechaza una nueva ley que busca restringir las exportaciones de chips de IA a China",
-   "url": "https://actualidad-rt.com/actualidad/644898-trump-rechaza-ley-exportaciones-chips-china",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T21:35:51.000Z",
-   "tema": "Tecnología"
-  },
-  {
    "titulo": "Estados Unidos moviliza más de 20 aeronaves cerca de Cuba y aumenta la tensión en el Caribe",
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe",
    "medio": "France 24",
    "fecha": "2026-12-27T21:18:00.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Díaz-Canel: \"No queremos la guerra, pero no la tememos y defenderemos nuestra soberanía\"",
-   "url": "https://actualidad-rt.com/actualidad/644892-diaz-canel-queremos-guerra-tememos",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T21:14:51.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Trump comenta el ataque de Israel que eliminó al jefe del Estado Mayor de Hezbolá en el Líbano",
-   "url": "https://actualidad-rt.com/actualidad/644896-trump-comenta-ataque-israel-elimino",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T20:57:30.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Trump: Los iraníes son \"poco fiables\" en este momento",
-   "url": "https://actualidad-rt.com/actualidad/644897-trump-iranies-son-fiables",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T20:56:08.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Trump anuncia una prohibición de transferencias de dinero a Somalia en una nueva ofensiva contra inmigrantes de ese país",
@@ -93,18 +100,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "La advertencia de los hutíes a Riad tras sus 4 nuevos ataques contra objetivos sauditas",
-   "url": "https://actualidad-rt.com/actualidad/644890-advertencia-huties-riad",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T19:21:23.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Los hutíes anuncian los resultados de 4 nuevas operaciones contra objetivos estratégicos en Arabia Saudita",
-   "url": "https://actualidad-rt.com/actualidad/644889-huties-anuncian-resultados-4-nuevas-operaciones",
-   "medio": "RT en Español",
-   "fecha": "2026-12-27T19:19:05.000Z",
-   "tema": "Geopolítica y conflictos"
+   "titulo": "El nuevo mapa de la amenaza terrorista en Francia: nihilismo, ultraderecha o misoginia",
+   "url": "https://elpais.com/internacional/2026-12-27/el-nuevo-mapa-de-la-amenaza-terrorista-en-francia-nihilismo-ultraderecha-o-misoginia.html",
+   "medio": "El País",
+   "fecha": "2026-12-27T19:06:55.000Z",
+   "tema": "Internacional"
   },
   {
    "titulo": "Tercer sábado de violentas manifestaciones en Israel contra el Gobierno de Eisenkot",
@@ -261,13 +261,6 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Irán: las víctimas de las protestas siguen sin justicia",
-   "url": "https://www.dw.com/es/ir%C3%A1n-las-v%C3%ADctimas-de-las-protestas-siguen-sin-justicia/a-80299264",
-   "medio": "DW Español",
-   "fecha": "2026-12-27T09:44:00.000Z",
-   "tema": "Política"
-  },
-  {
    "titulo": "Un ‘tsunami azul’ gracias a los latinos",
    "url": "https://elpais.com/us/2026-12-27/un-tsunami-azul-gracias-a-los-latinos.html",
    "medio": "El País",
@@ -296,24 +289,10 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Fiscalía polaca confirma caída de dron ruso en el sureste del país",
-   "url": "https://www.dw.com/es/fiscal%C3%ADa-polaca-confirma-ca%C3%ADda-de-dron-ruso-en-el-sureste-del-pa%C3%ADs/a-80300425",
-   "medio": "DW Español",
-   "fecha": "2026-12-27T09:15:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Israel pugna por cambiar de rumbo",
    "url": "https://elpais.com/internacional/2026-12-27/israel-pugna-por-cambiar-de-rumbo.html",
    "medio": "El País",
    "fecha": "2026-12-27T07:37:38.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Hezbolá confirma muerte de un alto comandante en un ataque israelí",
-   "url": "https://www.dw.com/es/hezbol%C3%A1-confirma-muerte-de-un-alto-comandante-en-un-ataque-israel%C3%AD/a-80299562",
-   "medio": "DW Español",
-   "fecha": "2026-12-27T04:57:00.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -329,20 +308,6 @@
    "medio": "El País",
    "fecha": "2026-12-27T04:45:01.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
-   "url": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
-   "medio": "El País",
-   "fecha": "2026-12-27T04:45:01.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Polonia afirma que un posible dron ruso se estrelló en su territorio",
-   "url": "https://www.dw.com/es/polonia-afirma-que-un-posible-dron-ruso-se-estrell%C3%B3-en-su-territorio/a-80299516",
-   "medio": "DW Español",
-   "fecha": "2026-12-27T01:39:00.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Las opciones de Trump frente a Cuba: ¿retórica, mayor presión o intervención?",
@@ -421,6 +386,21 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-25T04:58:43.000Z",
    "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\"",
+   "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-24T21:30:13.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "Derrame Los Bronces: Exdirectora del SEA explica sanciones y delitos ambientales | Sonar Informativo",
+   "url": "https://www.youtube.com/watch?v=ZpfcgA52ArQ",
+   "medio": "Sonar FM",
+   "fecha": "2026-12-24T11:45:20.000Z",
+   "tema": "Medio ambiente",
+   "video": true
   }
  ]
 }
