@@ -1,11 +1,11 @@
 {
- "revisado": "2026-12-28T03:25:00.914Z",
+ "revisado": "2026-12-28T03:29:34.004Z",
  "fuentes": [
   {
    "medio": "France 24",
    "url": "https://www.france24.com/es/rss",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "titulares": 24
   },
   {
    "medio": "BBC News Mundo",
@@ -21,21 +21,9 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
-   "ok": true,
-   "titulares": 23
-  },
-  {
-   "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
    "ok": true,
    "titulares": 27
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
-   "ok": true,
-   "titulares": 96
   },
   {
    "medio": "El País",
@@ -52,8 +40,20 @@
   {
    "medio": "Sonar FM",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
    "ok": true,
-   "titulares": 15
+   "titulares": 23
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "ok": true,
+   "titulares": 96
   },
   {
    "medio": "RT en Español",
