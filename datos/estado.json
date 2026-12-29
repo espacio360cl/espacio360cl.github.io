@@ -1,12 +1,6 @@
 {
- "revisado": "2026-12-29T04:36:42.576Z",
+ "revisado": "2026-12-29T04:40:19.957Z",
  "fuentes": [
-  {
-   "medio": "France 24",
-   "url": "https://www.france24.com/es/rss",
-   "ok": true,
-   "titulares": 24
-  },
   {
    "medio": "BBC News Mundo",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
@@ -14,10 +8,16 @@
    "titulares": 33
   },
   {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+   "medio": "France 24",
+   "url": "https://www.france24.com/es/rss",
    "ok": true,
-   "titulares": 22
+   "titulares": 24
+  },
+  {
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "ok": true,
+   "titulares": 14
   },
   {
    "medio": "El País",
@@ -38,10 +38,16 @@
    "titulares": 27
   },
   {
-   "medio": "Sonar FM",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
-   "ok": false,
-   "error": "HTTP 503"
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+   "ok": true,
+   "titulares": 22
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "ok": true,
+   "titulares": 127
   },
   {
    "medio": "Diario Talca",
@@ -50,10 +56,10 @@
    "titulares": 10
   },
   {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
-   "ok": true,
-   "titulares": 14
+   "medio": "Sonar FM",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "medio": "RT en Español",
@@ -66,12 +72,6 @@
    "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/feed/",
    "ok": true,
    "titulares": 15
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
-   "ok": true,
-   "titulares": 127
   }
  ]
 }
