@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T04:40:19.956Z",
+ "actualizado": "2026-12-29T04:48:45.628Z",
  "noticias": [
   {
    "titulo": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
@@ -30,60 +30,74 @@
    "tema": "Economía"
   },
   {
-   "titulo": "La marca blanca se come el turrón de los fabricantes",
-   "url": "https://elpais.com/economia/negocios/2026-12-29/la-marca-blanca-se-come-el-turron-de-los-fabricantes.html",
+   "titulo": "Del “no iniciaré guerras” a bombardear países en tres continentes: el giro militar de Trump",
+   "url": "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html",
    "medio": "El País",
-   "fecha": "2026-12-29T04:30:00.000Z",
-   "tema": "Economía"
+   "fecha": "2026-12-29T04:30:01.000Z",
+   "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Las desinversiones marcan el paso en OHLA",
-   "url": "https://elpais.com/economia/negocios/2026-12-29/las-desinversiones-marcan-el-paso-en-ohla.html",
+   "titulo": "Marco Rubio se juega su futuro político y el de Cuba en la misma partida",
+   "url": "https://elpais.com/us/2026-12-29/marco-rubio-se-juega-su-futuro-politico-y-el-de-cuba-en-la-misma-partida.html",
    "medio": "El País",
-   "fecha": "2026-12-29T04:30:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "La cuarta manifestación por la contaminación en el río Mapocho acaba con incidentes y desmanes en Santiago",
-   "url": "https://elpais.com/chile/2026-12-29/la-cuarta-manifestacion-por-la-contaminacion-en-el-rio-mapocho-acaba-con-incidentes-y-desmanes-en-santiago.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:25:37.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "El consumo de luz para IA se dispara mientras el PP plantea derogar el decreto de centros de datos",
-   "url": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:15:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Las empresas no son responsables de las irregularidades por las llamadas comerciales realizadas por subcontratas",
-   "url": "https://cincodias.elpais.com/companias/2026-12-29/las-empresas-no-son-responsables-de-las-irregularidades-por-las-llamadas-comerciales-realizadas-por-subcontratas.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:15:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "El sector energético, en la encrucijada política",
-   "url": "https://cincodias.elpais.com/companias/2026-12-29/el-sector-energetico-en-la-encrucijada-politica.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:15:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "El ataque de EE UU a Cuba aleja el regreso de las hoteleras españolas con un impacto millonario",
-   "url": "https://elpais.com/economia/2026-12-29/el-ataque-de-ee-uu-a-cuba-aleja-el-regreso-de-las-hoteleras-espanolas-con-un-impacto-millonario.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:15:00.000Z",
+   "fecha": "2026-12-29T04:30:01.000Z",
    "tema": "Internacional"
   },
   {
-   "titulo": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
-   "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+   "titulo": "Cuba: ¿y ahora qué?",
+   "url": "https://elpais.com/opinion/2026-12-29/cuba-y-ahora-que.html",
    "medio": "El País",
-   "fecha": "2026-12-29T03:52:10.000Z",
+   "fecha": "2026-12-29T04:30:01.000Z",
    "tema": "Internacional"
+  },
+  {
+   "titulo": "Cuba: la invasión deseada y la negociación trunca",
+   "url": "https://elpais.com/opinion/2026-12-29/cuba-la-invasion-deseada-y-la-negociacion-trunca.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T04:30:01.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "La Oreja de Van Gogh: dentro de una gira que convirtió lo imposible en una hazaña",
+   "url": "https://elpais.com/cultura/2026-12-29/la-oreja-de-van-gogh-dentro-de-una-gira-que-convirtio-lo-imposible-en-una-hazana.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T04:30:01.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "El Santander y JP Morgan suman cinco años consecutivos al frente de la banca de inversión en España",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/el-santander-y-jp-morgan-suman-cinco-anos-consecutivos-al-frente-de-la-banca-de-inversion-en-espana.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T04:30:01.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Está sonando su canción",
+   "url": "https://elpais.com/opinion/2026-12-29/esta-sonando-su-cancion.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T04:30:01.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Falsa neutralidad",
+   "url": "https://elpais.com/opinion/2026-12-29/falsa-neutralidad.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T04:30:01.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "La risa que dan los ricos",
+   "url": "https://elpais.com/espana/madrid/2026-12-29/la-risa-que-dan-los-ricos.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T04:30:01.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Danny Boyle, cineasta: “Los jóvenes se alzarán contra los gigantes tecnológicos y nos librarán de esta pesadilla”",
+   "url": "https://elpais.com/cultura/cine/2026-12-29/danny-boyle-cineasta-los-jovenes-se-alzaran-contra-los-gigantes-tecnologicos-y-nos-libraran-de-esta-pesadilla.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T04:30:01.000Z",
+   "tema": "Tecnología"
   },
   {
    "titulo": "Zelenski redobla sus quejas ante EE.UU.: ¿qué pide esta vez?",
@@ -105,13 +119,6 @@
    "medio": "RT en Español",
    "fecha": "2026-12-29T02:37:39.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Miles de personas en La Habana se manifiestan en contra del ataque de EE UU: “Este suceso confirma que no desean ningún bien a la nación cubana”",
-   "url": "https://elpais.com/america/2026-12-29/miles-de-personas-en-la-habana-se-manifiestan-en-contra-del-ataque-de-ee-uu-este-suceso-confirma-que-no-desean-ningun-bien-a-la-nacion-cubana.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T02:19:54.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "EEUU destruye dron marítimo iraní sospechoso de colocar minas en Ormuz",
@@ -181,13 +188,6 @@
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-de-trump-a-cuba-viola-el-derecho-internacional",
    "medio": "France 24",
    "fecha": "2026-12-29T01:11:11.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "El presidente Abelardo de la Espriella pide investigar el uso de drones cubanos en Colombia",
-   "url": "https://elpais.com/america-colombia/2026-12-29/el-presidente-abelardo-de-la-espriella-pide-investigar-el-uso-de-drones-cubanos-en-colombia.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T00:55:05.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {

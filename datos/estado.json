@@ -1,12 +1,6 @@
 {
- "revisado": "2026-12-29T04:40:19.957Z",
+ "revisado": "2026-12-29T04:48:45.629Z",
  "fuentes": [
-  {
-   "medio": "BBC News Mundo",
-   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "ok": true,
-   "titulares": 33
-  },
   {
    "medio": "France 24",
    "url": "https://www.france24.com/es/rss",
@@ -14,16 +8,16 @@
    "titulares": 24
   },
   {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "medio": "BBC News Mundo",
+   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
    "ok": true,
-   "titulares": 14
+   "titulares": 33
   },
   {
    "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
    "ok": true,
-   "titulares": 20
+   "titulares": 22
   },
   {
    "medio": "El País",
@@ -44,10 +38,10 @@
    "titulares": 22
   },
   {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "medio": "RT en Español",
+   "url": "https://actualidad-rt.com/feeds/all.rss",
    "ok": true,
-   "titulares": 127
+   "titulares": 10
   },
   {
    "medio": "Diario Talca",
@@ -62,16 +56,22 @@
    "error": "HTTP 503"
   },
   {
-   "medio": "RT en Español",
-   "url": "https://actualidad-rt.com/feeds/all.rss",
-   "ok": true,
-   "titulares": 10
-  },
-  {
    "medio": "VLN Radio",
    "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/feed/",
    "ok": true,
    "titulares": 15
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "ok": true,
+   "titulares": 112
+  },
+  {
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "ok": true,
+   "titulares": 14
   }
  ]
 }
