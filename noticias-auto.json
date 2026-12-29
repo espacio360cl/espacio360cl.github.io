@@ -1,8 +1,15 @@
 {
- "actualizado": "2026-12-29T20:21:15.222Z",
+ "actualizado": "2026-12-29T20:39:49.451Z",
  "noticias": [
   {
-   "titulo": "Prohíben salir de Argentina a un exjefe de Gabinete de Milei investigado por evasión fiscal",
+   "titulo": "Dos grandes aerolíneas anuncian cuándo reanudarán sus vuelos a La Habana",
+   "url": "https://actualidad-rt.com/actualidad/645302-aerolineas-anunciar-cuando-reanudar-vuelos-cuba",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T20:24:38.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El caso del exjefe de Gabinete de Milei da un nuevo giro: ¿qué le espera ahora?",
    "url": "https://actualidad-rt.com/actualidad/645314-prohiben-salir-argentina-exjefe-gabinete",
    "medio": "RT en Español",
    "fecha": "2026-12-29T20:15:13.000Z",
@@ -13,6 +20,13 @@
    "url": "https://actualidad-rt.com/actualidad/645297-aguila-cazar-moscas-respuesta-cuba-colombia",
    "medio": "RT en Español",
    "fecha": "2026-12-29T20:07:16.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Fuertes críticas en la ONU al ataque de Estados Unidos contra Cuba",
+   "url": "https://www.dw.com/es/fuertes-cr%C3%ADticas-en-la-onu-al-ataque-de-estados-unidos-contra-cuba/a-80317445",
+   "medio": "DW Español",
+   "fecha": "2026-12-29T20:07:00.000Z",
    "tema": "Internacional"
   },
   {
@@ -105,13 +119,6 @@
    "medio": "El País",
    "fecha": "2026-12-29T19:11:05.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Riga restringe fuegos artificiales de la Nochevieja por motivos de \"imperialismo ruso\"",
-   "url": "https://actualidad-rt.com/actualidad/645298-riga-horario-fuegos-nochevieja",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T19:04:00.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Las reacciones al ataque de Estados Unidos contra Cuba se multiplican por todo el mundo",
@@ -394,13 +401,6 @@
    "url": "https://www.dw.com/es/trump-bajo-presi%C3%B3n-en-ee-uu-por-su-ofensiva-militar-contra-cuba/a-80312351",
    "medio": "DW Español",
    "fecha": "2026-12-29T10:32:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "La UE evita condenar el ataque de EE. UU. a Cuba y pide moderación",
-   "url": "https://www.dw.com/es/la-ue-evita-condenar-el-ataque-de-ee-uu-a-cuba-y-pide-moderaci%C3%B3n/a-80312058",
-   "medio": "DW Español",
-   "fecha": "2026-12-29T10:09:00.000Z",
    "tema": "Internacional"
   },
   {
