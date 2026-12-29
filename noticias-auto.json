@@ -1,25 +1,167 @@
 {
- "actualizado": "2026-12-29T12:23:23.480Z",
+ "actualizado": "2026-12-29T16:13:35.784Z",
  "noticias": [
   {
-   "titulo": "La UE fracasa en mostrar un frente unido ante la agresión de EE.UU. contra Cuba",
-   "url": "https://actualidad-rt.com/actualidad/645219-ue-lograr-unanimidad-emitir-declaracion",
+   "titulo": "Ataque de EE UU a Cuba, en vivo | Guterres condena la acción militar en la reunión del Consejo de Seguridad de la ONU: “Constituye una violación del derecho internacional”",
+   "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T16:06:36.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Ministro Diego Schalper visitará Talca, Romeral y Curicó con agenda laboral y frutícola",
+   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/29/ministro-diego-schalper-visitara-talca-romeral-y-curico-con-agenda-laboral-y-fruticola/",
+   "medio": "VLN Radio",
+   "fecha": "2026-12-29T16:04:07.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Kast, Los Bronces y el cambio de gabinete: El análisis de Sebastián Minay | Sonar Informativo",
+   "url": "https://www.youtube.com/watch?v=NuFTkrdPvHE",
+   "medio": "Sonar FM",
+   "fecha": "2026-12-29T16:01:04.000Z",
+   "tema": "Chile",
+   "video": true
+  },
+  {
+   "titulo": "China exige ante la ONU que EE.UU. cese la violación de los derechos de Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645280-china-onu-instamos-eeuu-cese",
    "medio": "RT en Español",
-   "fecha": "2026-12-29T12:18:03.000Z",
+   "fecha": "2026-12-29T15:57:22.000Z",
    "tema": "Internacional"
+  },
+  {
+   "titulo": "Rusia ante la ONU: No tenemos ninguna duda de que el hermano pueblo cubano resistirá",
+   "url": "https://actualidad-rt.com/actualidad/645278-rusia-onu-tenemos-duda-cuba-resistira",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T15:48:55.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Rusia ante la ONU: Cuba no ha desarrollado ni adquirido armamento ofensivo para atacar a EE.UU.",
+   "url": "https://actualidad-rt.com/actualidad/645277-rusia-onu-cuba-desarrollado-adquirido",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T15:42:19.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Rusia ante la ONU: No hay ni puede haber justificación alguna para el ataque de EE.UU. contra Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645151-consejo-seguridad-onu-reune-emergencia",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T15:40:57.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Ataque de Estados Unidos a Cuba: El análisis de Javier Sajuria | Sonar Informativo",
+   "url": "https://www.youtube.com/watch?v=e7yY57b_psY",
+   "medio": "Sonar FM",
+   "fecha": "2026-12-29T15:39:13.000Z",
+   "tema": "Internacional",
+   "video": true
+  },
+  {
+   "titulo": "Guterres sobre la agresión de EE.UU. a Cuba: \"Condeno estos ataques como una violación del derecho internacional\"",
+   "url": "https://actualidad-rt.com/actualidad/645271-guterres-agresion-eeuu-cuba-condeno",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T15:17:53.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "En directo: comienza la reunión de emergencia del Consejo de Seguridad de la ONU por el ataque de EE. UU. contra Cuba",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-en-directo-china-pide-a-ee-uu-cesar-sus-operaciones-militares-contra-cuba-y-advierte-del-riesgo-para-la-paz-regional",
+   "medio": "France 24",
+   "fecha": "2026-12-29T15:13:12.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "País Vasco blinda las zonas tensionadas de alquiler pero asume que puede perder los topes de precios si PP y Vox los derogan",
+   "url": "https://elpais.com/economia/vivienda/2026-12-29/pais-vasco-blinda-las-zonas-tensionadas-de-alquiler-pero-asume-que-puede-perder-los-topes-de-precios-si-pp-y-vox-los-derogan.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T15:07:58.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Díaz-Canel ratifica \"la unidad y firmeza inquebrantable del pueblo cubano\" tras el ataque de EE.UU.",
+   "url": "https://actualidad-rt.com/actualidad/645266-diaz-canel-ratifica-unidad-firmeza-cuba-eeuu",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T15:00:02.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Sebastião Alves Langa, pintar Mozambique para llevarlo siempre consigo",
+   "url": "https://elpais.com/planeta-futuro/2026-12-29/sebastiao-alves-langa-pintar-mozambique-para-llevarlo-siempre-consigo.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T15:00:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "¿'Amenaza directa' o drones inofensivos?: desmontan el pretexto de Trump para atacar Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645233-amenaza-directa-drones-inofensivos-pretexto-trump-cuba",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T14:56:20.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Los estadounidenses condenan el ataque contra Cuba más que el inicio de la guerra contra Irán",
+   "url": "https://actualidad-rt.com/actualidad/645254-estadounidenses-condenan-ataques-eeuu-cuba",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T14:47:37.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Putin habla por teléfono con Díaz-Canel tras ataque de EE.UU. contra Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645265-putin-habla-telefono-diaz-canel",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T14:42:32.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Francia: el mito del presidente todopoderoso",
+   "url": "https://www.dw.com/es/francia-el-mito-del-presidente-todopoderoso/a-80314131",
+   "medio": "DW Español",
+   "fecha": "2026-12-29T14:15:00.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "El Rey designa a Feijóo como candidato a la investidura",
+   "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T13:44:01.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Zelenski advierte que Rusia prepara nuevos ataques masivos a Kiev",
+   "url": "https://www.dw.com/es/zelenski-advierte-que-rusia-prepara-nuevos-ataques-masivos-a-kiev/a-80314127",
+   "medio": "DW Español",
+   "fecha": "2026-12-29T13:19:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
+   "url": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-29T13:11:33.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Mongolia entroniza a un niño de 11 años como líder budista espiritual",
+   "url": "https://elpais.com/internacional/2026-12-29/mongolia-entroniza-a-un-nino-de-11-anos-como-lider-budista-espiritual.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T12:39:39.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Suspenden espectáculo de fuegos artificiales en Pelluhue y Curanipe por marejadas",
+   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/29/suspension-de-fuegos-artificiales-en-pelluhue-y-curanipe-por-marejadas/",
+   "medio": "VLN Radio",
+   "fecha": "2026-12-29T12:29:53.000Z",
+   "tema": "Maule"
   },
   {
    "titulo": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
    "url": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-29T11:57:50.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Díaz-Canel recibe llamada de Sheinbaum: \"Agradecí la solidaridad, el apoyo y el respaldo de México\"",
-   "url": "https://actualidad-rt.com/actualidad/645230-diaz-canel-recibe-llamada-sheinbaum",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T11:42:10.000Z",
    "tema": "Internacional"
   },
   {
@@ -30,46 +172,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Ataque de EE UU a Cuba, en vivo | La UE muestra su “preocupación” por el ataque, pero evita condenarlo",
-   "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T11:28:34.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El inesperado peligro para el gas de EE.UU. tras lanzar su ofensiva militar contra Cuba",
-   "url": "https://actualidad-rt.com/actualidad/645220-inesperado-peligro-gas-eeuu-lanzar",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T11:17:43.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "\"Escandalosa militarización\": Convocan a Rubio al Senado tras el ataque de EE.UU. a Cuba",
-   "url": "https://actualidad-rt.com/actualidad/645221-convocar-rubio-senado-ataques-eeuu-cuba",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T11:06:05.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "3 posibles respuestas de Cuba al ataque de EE.UU.",
    "url": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-29T10:57:18.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "El mundo está aprendiendo a vivir con crisis permanentes",
-   "url": "https://actualidad-rt.com/actualidad/645210-mundo-esta-aprendiendo-vivir-crisis",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T10:44:27.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "El polémico nuevo Severus Snape de 'Harry Potter' se defiende ante ola de críticas",
-   "url": "https://actualidad-rt.com/actualidad/645217-polemico-nuevo-severus-snape-harry",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T10:42:11.000Z",
-   "tema": "Política"
   },
   {
    "titulo": "Trump, bajo presión en EE. UU. por su ofensiva militar contra Cuba",
@@ -226,34 +333,6 @@
    "tema": "Economía"
   },
   {
-   "titulo": "Educación y despolitización",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-29/educacion-y-despolitizacion.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:40:00.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Del “no iniciaré guerras” a bombardear países en tres continentes: el giro militar de Trump",
-   "url": "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:30:01.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
-   "url": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:30:01.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Libertad de pago e integridad monetaria",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-29/libertad-de-pago-e-integridad-monetaria.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:30:01.000Z",
-   "tema": "Economía"
-  },
-  {
    "titulo": "Pedro Velázquez: \"EE. UU. hizo una jugada para demostrar que tiene poder sobre Cuba\"",
    "url": "https://www.france24.com/es/video/20261229-pedro-vel%C3%A1zquez-ee-uu-hizo-una-jugada-para-demostrar-que-tiene-poder-sobre-cuba",
    "medio": "France 24",
@@ -366,13 +445,6 @@
    "tema": "Política"
   },
   {
-   "titulo": "Así reacciona América Latina al ataque de Estados Unidos contra Cuba",
-   "url": "https://www.france24.com/es/video/20261228-as%C3%AD-reacciona-am%C3%A9rica-latina-al-ataque-de-estados-unidos-contra-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-28T23:56:00.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
    "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no",
    "medio": "BBC News Mundo",
@@ -408,7 +480,7 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "\"Llegaron los Estados Unidos (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
+   "titulo": "\"Llegaron los EE.UU (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
    "url": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-28T20:20:43.000Z",
@@ -436,13 +508,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Putin promete que no se repetirá un incidente como el de Finlandia",
-   "url": "https://www.dw.com/es/putin-promete-que-no-se-repetir%C3%A1-un-incidente-como-el-de-finlandia/a-80309587",
-   "medio": "DW Español",
-   "fecha": "2026-12-28T17:44:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Las exportaciones de armas terminan 2026 en nivel récord en Alemania",
    "url": "https://www.dw.com/es/las-exportaciones-de-armas-terminan-2026-en-nivel-r%C3%A9cord-en-alemania/a-80309506",
    "medio": "DW Español",
@@ -462,13 +527,6 @@
    "medio": "VLN Radio",
    "fecha": "2026-12-28T15:12:13.000Z",
    "tema": "Maule"
-  },
-  {
-   "titulo": "Un vehículo atropella a peatones en China y deja varios heridos",
-   "url": "https://www.dw.com/es/un-veh%C3%ADculo-atropella-a-peatones-en-china-y-deja-varios-heridos/a-80307750",
-   "medio": "DW Español",
-   "fecha": "2026-12-28T14:46:00.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Cuba rompe relaciones con EE.UU. tras el ataque y Díaz-Canel dice que quieren \"exterminar\" al pueblo cubano",
@@ -505,35 +563,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-28T11:45:45.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
-   "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-28T11:31:27.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Cómo nació la histórica rivalidad entre EE.UU. y Cuba",
-   "url": "https://www.bbc.com/mundo/articles/cq6q15rdrqeo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-28T10:42:04.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
-   "url": "https://www.bbc.com/mundo/articles/cqvggez55kj3o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-28T09:18:12.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Festival Levitation por primera vez en Chile #SonarTech",
-   "url": "https://www.youtube.com/shorts/32m80bU8MII",
-   "medio": "Sonar FM",
-   "fecha": "2026-12-25T15:05:10.000Z",
-   "tema": "Chile",
-   "video": true
   }
  ]
 }

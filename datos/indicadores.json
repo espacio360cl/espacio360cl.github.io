@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T12:23:26.778Z",
+ "actualizado": "2026-12-29T16:13:36.953Z",
  "indicadores": [
   {
    "grupo": "Monedas y reajustes",
@@ -76,11 +76,10 @@
    "nombre": "Yuan",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 151.96,
-   "valor_texto": "151,96",
-   "ultimo_periodo": "28 de diciembre de 2026",
+   "ultimo_valor": 152.52,
+   "valor_texto": "152,52",
+   "ultimo_periodo": "29 de diciembre de 2026",
    "forma": [
-    152.39,
     152.62,
     153.8,
     156.61,
@@ -103,7 +102,8 @@
     149.87,
     150.63,
     151.56,
-    151.96
+    151.96,
+    152.52
    ]
   },
   {
@@ -113,9 +113,8 @@
    "fuente": "Banco Central",
    "ultimo_valor": 6.27,
    "valor_texto": "6,27",
-   "ultimo_periodo": "28 de diciembre de 2026",
+   "ultimo_periodo": "29 de diciembre de 2026",
    "forma": [
-    6.41,
     6.39,
     6.44,
     6.57,
@@ -138,6 +137,7 @@
     6.22,
     6.25,
     6.29,
+    6.27,
     6.27
    ]
   },

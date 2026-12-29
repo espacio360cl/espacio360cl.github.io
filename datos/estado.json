@@ -1,12 +1,6 @@
 {
- "revisado": "2026-12-29T12:23:23.514Z",
+ "revisado": "2026-12-29T16:13:35.785Z",
  "fuentes": [
-  {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
-   "ok": true,
-   "titulares": 15
-  },
   {
    "medio": "France 24",
    "url": "https://www.france24.com/es/rss",
@@ -38,6 +32,12 @@
    "titulares": 41
   },
   {
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "ok": true,
+   "titulares": 15
+  },
+  {
    "medio": "BBC News Mundo",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
    "ok": true,
@@ -56,12 +56,6 @@
    "titulares": 10
   },
   {
-   "medio": "VLN Radio",
-   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/feed/",
-   "ok": true,
-   "titulares": 15
-  },
-  {
    "medio": "RT en Español",
    "url": "https://actualidad-rt.com/feeds/all.rss",
    "ok": true,
@@ -71,7 +65,13 @@
    "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
    "ok": true,
-   "titulares": 117
+   "titulares": 119
+  },
+  {
+   "medio": "VLN Radio",
+   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/feed/",
+   "ok": true,
+   "titulares": 15
   }
  ]
 }
