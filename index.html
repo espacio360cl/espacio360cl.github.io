@@ -196,19 +196,21 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .tiempo .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}.tiempo b{margin:0}.fecha .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}.fecha b{font-size:26px;text-shadow:2px 2px 0 #064f4d}
 .santo{padding:0 10px 3px;height:25px;background:#0a8f8b;border:2px solid;border-width:0 2px 2px;border-color:#7b7b7b #fff #fff #7b7b7b;color:#fff;text-shadow:1px 1px 0 #064f4d;font:400 19px/20px VT323,"MS Sans Serif",Tahoma,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.santo em{font-style:normal}.fecha .vc{border-bottom:0}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"tx" "vi" "in" "fo";grid-template-rows:none}#vinetas{gap:8px}.vin .vc{padding:0 6px;gap:6px;font-size:14px}.tiempo .vc{gap:6px}.tiempo .vc svg{width:50px;height:41px}.tiempo b{font-size:18px}.fecha b{font-size:22px}.vin i{font-size:10px}}@media(max-width:480px){.santo{font-size:17px;padding:0 4px}}@media(max-width:1240px){.santo em{display:none}}@media(min-width:861px){.hero>div:first-child{align-self:start}}
-/* Recuadro del logo: medio globo digital a la izquierda y 360 en binario (101101000). En oscuro, estilo Matrix. */
-.sello{position:relative;isolation:isolate;display:flex;align-items:center;max-width:none;min-height:clamp(230px,25vw,322px);background:light-dark(#0572ff,#020a04);border:1px solid light-dark(transparent,#1f7a12);overflow:hidden}
-.sello::before,.sello i{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;-webkit-mask:var(--m) left center/auto 100% no-repeat;mask:var(--m) left center/auto 100% no-repeat}
-.sello::before{--m:url(marca/globo-digital.svg);background:light-dark(#0a2463,#39ff14)}
-.sello .bin{--m:url(marca/binario-360.svg);background:light-dark(#e3efff,transparent)}
-.sello .mtx{--m:url(marca/matrix-360.svg);background:light-dark(transparent,#39ff14);opacity:.5;-webkit-mask-size:cover;mask-size:cover}
-@media(min-width:861px){#vinetas{margin-top:calc(10px - clamp(22px,2.6vw,34px))}}@media(min-width:861px){.hero{row-gap:14px}}@media(max-width:860px){.sello{min-height:230px}}
+/* Recuadro del logo: globo de líneas a la izquierda y destellos sueltos con 360, 036, 603... En oscuro no hay recuadro: el logo queda sobre el fondo de la página. */
+.sello{position:relative;isolation:isolate;display:flex;align-items:center;max-width:none;min-height:clamp(230px,25vw,322px);background:light-dark(#0572ff,transparent);overflow:hidden}
+.sello::before,.sello i{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.sello::before{background:url(marca/globo-lineas.svg) left -34px center/auto 108% no-repeat}
+:root[data-theme=dark] .sello::before{background-image:url(marca/globo-lineas-oscuro.svg);-webkit-mask:linear-gradient(90deg,#0000,#000 14%),linear-gradient(#0000,#000 12% 88%,#0000);mask:linear-gradient(90deg,#0000,#000 14%),linear-gradient(#0000,#000 12% 88%,#0000);-webkit-mask-composite:source-in;mask-composite:intersect}
+.sello i{background:light-dark(#d6e6ff,#7fae84);opacity:.16;-webkit-mask:var(--m) center/cover no-repeat;mask:var(--m) center/cover no-repeat;animation:destello 8s ease-in-out infinite}
+.sello .d1{--m:url(marca/destellos-1.svg)}.sello .d2{--m:url(marca/destellos-2.svg);animation-duration:11s;animation-delay:-4s}.sello .d3{--m:url(marca/destellos-3.svg);animation-duration:9.5s;animation-delay:-7s}
+@keyframes destello{0%,55%,100%{opacity:.05}28%{opacity:.36}}@media(prefers-reduced-motion:reduce){.sello i{animation:none}}
+@media(min-width:861px){#vinetas{margin-top:calc(10px - clamp(22px,2.6vw,34px))}}@media(min-width:861px){.hero{row-gap:14px}}@media(max-width:860px){.sello{min-height:230px}.sello::before{background-size:auto 104%}}
 #instalarNota{font-weight:700;margin:12px 0 0}
 </style>
 <section id="inicio">
   <div class="wrap hero">
     <div>
-      <div class="sello"><i class="mtx" aria-hidden="true"></i><i class="bin" aria-hidden="true"></i><h1 class="lg"><span>Espacio 360</span></h1></div>
+      <div class="sello"><i class="d1" aria-hidden="true"></i><i class="d2" aria-hidden="true"></i><i class="d3" aria-hidden="true"></i><h1 class="lg"><span>Espacio 360</span></h1></div>
       <p id="lema"></p>
       <p class="intro">Un portal de noticias para mirar en todas las direcciones: actualidad, análisis internacional, ciencia y tecnología, innovación y desarrollo, geopolítica, economía y música.</p>
       <div class="acciones">
