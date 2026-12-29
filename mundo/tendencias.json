@@ -313,5 +313,45 @@
     "url": "https://www.kenyaengineer.co.ke/could-kenyas-geothermal-resources-power-africas-next-generation-of-ai-data-centres/"
    }
   ]
+ },
+ "PY": {
+  "titulo": "Paraguay: crece con la soja y las fábricas de exportación, y la inteligencia artificial pide su electricidad",
+  "fecha": "2026-12-29",
+  "imagen": "servidores",
+  "resumen": "El Banco Central del Paraguay calcula un crecimiento de 5 % para 2026 y de 3,5 % para 2027. La soja y las fábricas que arman productos para exportar venden mucho más que hace un año. Chile es el principal comprador de su carne.",
+  "sectores": [
+   {
+    "d": "Entre enero y noviembre de 2026 exportó 3.392,9 millones de dólares en granos, 44,5 % más que un año antes. El 86,4 % de ese valor fue a Argentina. Son datos del Banco Central, recogidos por Economía.com.py.",
+    "t": "Soja"
+   },
+   {
+    "d": "Son plantas que traen materiales, los arman y venden el producto afuera. Exportaron 1.430 millones de dólares hasta noviembre, un récord, con un alza de 23 %. Dan 35.840 empleos y lo que más venden son autopartes, según el consejo oficial del sector, citado por La Nación de Paraguay.",
+    "t": "Fábricas para exportar (maquila)"
+   },
+   {
+    "d": "Junto con la agricultura, rindió mejor de lo que el Banco Central esperaba para 2026. Brasil y Argentina compran parte de esa energía, según Economía.com.py.",
+    "t": "Electricidad"
+   }
+  ],
+  "ciencia": "Paraguay quiere atraer centros de datos para inteligencia artificial, que gastan mucha electricidad. ABC Color cuenta que la empresa eléctrica estatal, ANDE, firmó un contrato de 15 años con la firma Kuntur. Le entregará energía de a poco, hasta llegar a 286 megavatios en 2029. La estadounidense Crusoe anunció que espera operar en el país a mediados de 2027. Hay además un proyecto de cooperación con Taiwán para un centro de cómputo. El ministerio de tecnología estima su inversión entre 300 y 500 millones de dólares.",
+  "riesgos": "La electricidad disponible no alcanza para todos: ANDE recibió pedidos de proyectos tecnológicos por unos 6.000 megavatios y tiene 750 disponibles, según ABC Color. El consumo del país subió 16 % entre enero y octubre de 2026. También depende mucho de dos vecinos: Argentina y Brasil reciben el 63 % de sus exportaciones registradas. Las ventas a Chile bajaron 13 % hasta noviembre, según Economía.com.py. El Banco Central rebajó lo que esperaba en 2026 para la construcción y los servicios financieros. Y para 2027 prevé un crecimiento menor, apoyado sobre todo en la industria y los servicios.",
+  "fuentes": [
+   {
+    "t": "Banco Central del Paraguay: Evaluación 2026 y Perspectivas 2027 (15 dic 2026)",
+    "url": "https://www.bcp.gov.py/web/institucional/w/evaluacion-2026-y-perspectivas-2027"
+   },
+   {
+    "t": "Economía.com.py: comercio exterior hasta noviembre (15 dic 2026)",
+    "url": "https://economia.com.py/exportaciones-paraguayas-crecen-242-y-el-comercio-exterior-cierra-noviembre-con-superavit-de-us-5728-millones/"
+   },
+   {
+    "t": "La Nación de Paraguay: récord de la maquila (21 dic 2026)",
+    "url": "https://www.lanacion.com.py/negocios/2026/12/21/maquila-alcanza-exportaciones-record-por-usd-1430-millones-y-crece-un-23-hasta-noviembre/"
+   },
+   {
+    "t": "ABC Color: energía y centros de datos (5 dic 2026)",
+    "url": "https://www.abc.com.py/negocios/2026/12/05/paraguay-entre-vender-energia-y-exportar-capacidad-de-computo/"
+   }
+  ]
  }
 }
