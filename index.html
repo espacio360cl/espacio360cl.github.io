@@ -178,7 +178,7 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 #cuadro :focus-visible,#indic :focus-visible{outline:3px solid #fff;outline-offset:1px}
 @media(max-width:480px){.cind{gap:6px}.cind a{padding:7px 8px;font-size:13px}.cind b{font-size:14px}}
 /* Viñetas de temperatura y fecha (vinetas.js) */
-.hero{grid-template-areas:"vi in" "tx in" "tx fo";grid-template-rows:auto auto 1fr;row-gap:20px}.hero>div:first-child{grid-area:tx}.portada{grid-area:fo;align-self:start}
+.hero{grid-template-areas:"tx vi" "tx in" "tx fo";grid-template-rows:auto auto 1fr;row-gap:20px}.hero>div:first-child{grid-area:tx}.portada{grid-area:fo;align-self:start}
 #vinetas{grid-area:vi;justify-self:start;align-self:start;display:flex;gap:12px;font-family:"Pixelify Sans",var(--sans);line-height:1.05}
 .vin{min-width:176px;background:#c6c6c6;color:#111;padding:3px;border:2px solid;border-color:#fff #3a3a3a #3a3a3a #fff;outline:1px solid #111}
 .vin .vt{background:linear-gradient(90deg,#000a8a,#1a86d8);color:#fff;font-size:15px;font-weight:700;padding:4px 7px}
@@ -189,13 +189,19 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .tiempo .vc{background:linear-gradient(#58c4ff 55%,#a9e4ff 55% 78%,#7fd06a 78%);color:#0a2140}.tiempo.gris .vc{background:linear-gradient(#aab6c6 55%,#c6cfdb 55% 78%,#7d9c79 78%)}.tiempo.noche .vc{background:linear-gradient(#1a2360 55%,#2c3a86 55% 78%,#24523f 78%);color:#fff}
 .tiempo .vc svg{width:70px;height:58px;flex:none;animation:brinca 1.6s steps(2) infinite}@keyframes brinca{50%{transform:translateY(-3px)}}
 .vin b,.vin i{font-family:"Press Start 2P",monospace;font-weight:400;font-style:normal}.vin i{font-size:12px}.tiempo b{display:block;font-size:22px;margin:3px 0 6px}.fecha .vc{background:#0a8f8b;color:#fff}.fecha b{font-size:34px;color:#ffe45c;text-shadow:3px 3px 0 #064f4d}.fecha span{line-height:1.35}
-/* estiradas y delgadas, sobre el logo */
+/* estiradas y delgadas, sobre los indicadores */
 #vinetas{justify-self:stretch}.vin,.tiempo{flex:1 1 0;width:auto;min-width:0;display:flex;flex-direction:column}
 .vin .vt{padding:1px 7px;min-height:24px;line-height:22px}.vin .elige{padding:0 3px 0 7px}.elige u{width:20px;height:18px}
 .vin .vc{height:40px;flex:none;gap:12px;font-size:16px}.tiempo .vc{flex:1;gap:14px}.tiempo .vc svg{width:62px;height:50px}
 .tiempo .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}.tiempo b{margin:0}.fecha .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}.fecha b{font-size:26px;text-shadow:2px 2px 0 #064f4d}
 .santo{padding:0 10px 3px;height:25px;background:#0a8f8b;border:2px solid;border-width:0 2px 2px;border-color:#7b7b7b #fff #fff #7b7b7b;color:#fff;text-shadow:1px 1px 0 #064f4d;font:400 19px/20px VT323,"MS Sans Serif",Tahoma,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.santo em{font-style:normal}.fecha .vc{border-bottom:0}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"vi" "tx" "in" "fo";grid-template-rows:none}#vinetas{gap:8px}.vin .vc{padding:0 6px;gap:6px;font-size:14px}.tiempo .vc{gap:6px}.tiempo .vc svg{width:50px;height:41px}.tiempo b{font-size:18px}.fecha b{font-size:22px}.vin i{font-size:10px}}@media(max-width:480px){.santo{font-size:17px;padding:0 4px}}@media(max-width:1240px){.santo em{display:none}}@media(min-width:861px){.hero>div:first-child{align-self:start}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"tx" "vi" "in" "fo";grid-template-rows:none}#vinetas{gap:8px}.vin .vc{padding:0 6px;gap:6px;font-size:14px}.tiempo .vc{gap:6px}.tiempo .vc svg{width:50px;height:41px}.tiempo b{font-size:18px}.fecha b{font-size:22px}.vin i{font-size:10px}}@media(max-width:480px){.santo{font-size:17px;padding:0 4px}}@media(max-width:1240px){.santo em{display:none}}@media(min-width:861px){.hero>div:first-child{align-self:start}}
+/* Recuadro azul del logo: globo de líneas en azul marino al borde izquierdo (marca/globo-lineas.svg) */
+.sello{display:flex;align-items:center;max-width:none;min-height:clamp(230px,25vw,322px);background:light-dark(#0572ff,#1146b0) url(marca/globo-lineas.svg) left -34px center/auto 108% no-repeat;overflow:hidden}
+#vinetas .vt{min-height:20px;line-height:19px;font-size:14px;padding-top:0;padding-bottom:0}#vinetas .elige u{height:16px}
+#vinetas .vin{padding:2px}#vinetas .vc{margin-top:2px}#vinetas .fecha .vc{height:28px}#vinetas .fecha b{font-size:19px}#vinetas .santo{height:20px;padding-bottom:0;font-size:17px;line-height:17px}
+#vinetas .tiempo .vc{height:auto;min-height:0}#vinetas .tiempo .vc svg{width:46px;height:38px}#vinetas .tiempo b{font-size:17px}
+@media(min-width:861px){.hero{row-gap:14px}}@media(max-width:860px){.sello{min-height:230px;background-size:auto 104%}}
 #instalarNota{font-weight:700;margin:12px 0 0}
 </style>
 <section id="inicio">
@@ -308,7 +314,7 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
     <p class="kicker">Nuestra región</p>
     <h2>Noticias del Maule</h2>
     <p class="sub">Lo que pasa en las provincias de Curicó, Talca, Linares y Cauquenes: artículos propios y titulares de medios de la región.</p>
-    <div id="mTitCaja" hidden><h3 class="gr">Titulares de medios de la región</h3><div class="mlista" id="mTit"></div></div>
+    <div id="mTitCaja" hidden><h3 class="gr">Titulares de medios de la región</h3><div class="mlista" id="mTitulares"></div></div>
     <h3 class="gr">Artículos propios</h3>
     <div class="mlista" id="mArt"></div>
     <button class="btn" id="mMapa">Ver el mapa del Maule</button>
@@ -894,7 +900,7 @@ function maule() {
   $("#mArt").innerHTML = arts.map(p => `<a class="art" data-id="${esc(p.id)}" href="articulos/${esc(p.id)}.html">${figura(p)}<h3>${esc(p.titulo)}</h3><p>${esc(p.resumen)}</p><time datetime="${esc(p.fecha)}">${esc(fecha(p.fecha))}</time></a>`).join("");
   const tit = TIT.filter(n => n.tema === "Maule" || DEL_MAULE.test(n.titulo)).slice(0, 12);
   $("#mTitCaja").hidden = !tit.length;
-  $("#mTit").innerHTML = tit.map(n => `<a class="art" href="${esc(seguro(n.url))}" target="_blank" rel="noopener">${figura(n)}<span class="cat">${esc(n.medio)} &#8599;</span><h3>${esc(n.titulo)}</h3><time>${esc(cuando(n.fecha))}</time></a>`).join("");
+  $("#mTitulares").innerHTML = tit.map(n => `<a class="art" href="${esc(seguro(n.url))}" target="_blank" rel="noopener">${figura(n)}<span class="cat">${esc(n.medio)} &#8599;</span><h3>${esc(n.titulo)}</h3><time>${esc(cuando(n.fecha))}</time></a>`).join("");
 }
 $("#mMapa").addEventListener("click", () => { $('[data-tab="maule"]').click(); window.abrirVista("mapas"); });
 
