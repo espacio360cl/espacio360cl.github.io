@@ -1,5 +1,59 @@
 [
   {
+    "id": "ataque-estados-unidos-cuba-que-se-sabe-chile",
+    "imagen": "la-moneda",
+    "cat": "Geopolítica y conflictos",
+    "tambien": [
+      "Análisis internacional",
+      "Diplomacia y foros internacionales",
+      "Chile"
+    ],
+    "fecha": "2026-12-28",
+    "titulo": "Ataque de Estados Unidos a Cuba: qué se sabe y qué significa para Chile",
+    "resumen": "Trump anunció un ataque contra instalaciones militares en La Habana y Cuba lo confirmó, con un herido. Qué dice cada parte, qué permite la Carta de la ONU y cómo se mueven la política y el dólar en Chile.",
+    "cuerpo": [
+      "La madrugada del lunes 28 de diciembre, Donald Trump anunció un «ataque de precisión» contra Cuba. Según él, se destruyó una instalación militar y un astillero en el puerto de La Habana, donde se armaban y probaban drones, informó La Tercera. El presidente cubano, Miguel Díaz-Canel, confirmó el ataque. Lo describió como limitado, pero «totalmente injustificado», y dijo que hubo un herido, según RT, un medio estatal ruso. Las notas consultadas no hablan de muertos. Este texto se escribió esa misma mañana, así que algunos datos pueden cambiar.",
+      "¿Qué razones da cada parte? Trump sostiene que esas armas podían usarse contra Estados Unidos, sus barcos y sus aviones, según La Tercera. Su secretario de Guerra, Pete Hegseth, dijo que Cuba las consiguió y desarrolló a escondidas, de acuerdo con El Dínamo. El gobierno cubano responde que es un pretexto falso y que la isla no amenaza a nadie. Las notas consultadas no traen una comprobación independiente de esas armas. Afuera las reacciones están divididas. El País titula que Argentina defiende el ataque, mientras Brasil y México lo condenan. Otro titular del mismo diario cuenta que el exilio cubano en Miami lo celebró. Rusia también lo condenó, según RT.",
+      "¿Es legal? La Carta de la ONU prohíbe que un país use la fuerza contra otro. Un material de estudio de la UNED, universidad pública de España, explica las excepciones que la propia Carta prevé: defenderse, o actuar con la autorización de la ONU. La defensa propia debe ser necesaria, inmediata y proporcional, y hay que informar al Consejo de Seguridad. Más discutida es la defensa «preventiva», es decir, atacar antes de ser atacado. El material la relaciona con los atentados del 11 de septiembre de 2001 y con la guerra de Irak de 2003. En clave de análisis, el argumento de Trump se acerca a esa idea, porque habla de un peligro futuro.",
+      "En Chile la discusión ya empezó. El diputado Gonzalo Winter, del Frente Amplio, pidió que el país condene el ataque, lleve el caso a la ONU y se retire del «Escudo de las Américas». Desde el Partido Comunista, Luis Cuello y Lorena Pizarro también emplazaron al gobierno, según El Dínamo. Los senadores del grupo de amistad Chile-Cuba, que preside Ricardo Celis, repudiaron la escalada de amenazas de Estados Unidos, informó La Tercera. Hasta la mañana del lunes, ninguna de las notas consultadas traía una declaración del presidente José Antonio Kast ni de la Cancillería.",
+      "El otro efecto es económico, y por ahora es pequeño. El dólar abrió con un alza de 2,2 pesos, hasta los 1.019, según Diario Financiero. El cobre bajaba 0,7 %, a 5,47 dólares la libra, de acuerdo con Felipe Oyarzún, analista de XTB, en Diario Estrategia. Él explica que el ataque y las restricciones a la venta de chips aumentan la incertidumbre, y que en esos momentos muchos inversionistas se refugian en el dólar. Quedan tres cosas por mirar: si hay nuevos ataques, qué hace el Consejo de Seguridad de la ONU y qué postura toma el gobierno chileno."
+    ],
+    "fuentes": [
+      {
+        "t": "La Tercera: minuto a minuto del ataque (28 dic 2026)",
+        "url": "https://www.latercera.com/mundo/noticia/minuto-a-minuto-estados-unidos-lanza-ataque-contra-cuba/"
+      },
+      {
+        "t": "RT en Español, medio estatal ruso (28 dic 2026)",
+        "url": "https://actualidad-rt.com/actualidad/644973-todo-que-sabe-ataque-eeuu-cuba"
+      },
+      {
+        "t": "El Dínamo: diputados del PC y del Frente Amplio emplazan a Kast (28 dic 2026)",
+        "url": "https://www.eldinamo.cl/politica/2026/12/28/diputados-del-pc-y-fa-presionan-a-kast-para-que-condene-ataque-de-ee-uu-contra-cuba"
+      },
+      {
+        "t": "El País: América Latina, dividida por el ataque (28 dic 2026)",
+        "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html"
+      },
+      {
+        "t": "El País: el exilio cubano en Miami (28 dic 2026)",
+        "url": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html"
+      },
+      {
+        "t": "UNED: la prohibición del uso de la fuerza, lección 33",
+        "url": "https://www.uned.es/universidad/dam/facultades/departamentos/derecho-internacional-publico/documentos/der.-int.-pub.-materiales-docentes-y-recursos-de-apoyo/presentacion-de-temas/leccion-33.pdf"
+      },
+      {
+        "t": "Diario Financiero: el dólar tras el ataque (28 dic 2026)",
+        "url": "https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-84yac"
+      },
+      {
+        "t": "Diario Estrategia, con análisis de XTB (28 dic 2026)",
+        "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6146996/tipo-cambio-perfila-alza-esta-semana-ante-fortalecimiento-global-dolar"
+      }
+    ]
+  },
+  {
     "id": "onu-sin-secretario-general-catherine-pollard",
     "imagen": "naciones-unidas",
     "cat": "Diplomacia y foros internacionales",

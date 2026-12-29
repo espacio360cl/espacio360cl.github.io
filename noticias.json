@@ -1,5 +1,77 @@
 [
  {
+  "titulo": "América Latina, dividida por el ataque a Cuba: Argentina lo defiende, Brasil y México lo condenan",
+  "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+  "medio": "El País",
+  "fecha": "2026-12-28T12:36:05.000Z",
+  "tema": "Internacional",
+  "imagen": "casa-rosada"
+ },
+ {
+  "titulo": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana",
+  "medio": "France 24",
+  "fecha": "2026-12-28T12:25:03.000Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "armada-eeuu"
+ },
+ {
+  "titulo": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
+  "url": "https://www.bbc.com/mundo/articles/cmdxxn7lp7wno",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-28T11:45:45.000Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "casa-blanca"
+ },
+ {
+  "titulo": "Dólar vuelve con leve alza del fin de semana largo por compras globales tras el ataque de EEUU contra Cuba",
+  "url": "https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-84yac",
+  "medio": "Diario Financiero",
+  "fecha": "2026-12-28T11:34:00.000Z",
+  "tema": "Economía",
+  "imagen": "dolares"
+ },
+ {
+  "titulo": "\"Pretexto totalmente calumnioso y falso\": Díaz-Canel responde a declaración de Trump sobre el motivo del ataque",
+  "url": "https://actualidad-rt.com/actualidad/644986-pretexto-totalmente-calumnioso-falso-diaz-canel",
+  "medio": "RT en Español",
+  "fecha": "2026-12-28T11:32:40.000Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "cuba"
+ },
+ {
+  "titulo": "Preocupa que el 2026 termine con alza en contagios de virus respiratorios",
+  "url": "https://diariotalca.cl/preocupa-que-el-2026-termine-con-alza-en-contagios-de-virus-respiratorios/",
+  "medio": "Diario Talca",
+  "fecha": "2026-12-28T09:00:06.000Z",
+  "tema": "Maule",
+  "imagen": "hospital"
+ },
+ {
+  "titulo": "Trump dice que la Fed es el \"mayor\" enemigo de Estados Unidos",
+  "url": "https://www.dw.com/es/trump-dice-que-la-fed-es-el-mayor-enemigo-de-estados-unidos/a-80302560",
+  "medio": "DW Español",
+  "fecha": "2026-12-28T02:48:00.000Z",
+  "tema": "Economía",
+  "imagen": "bolsa"
+ },
+ {
+  "titulo": "Trump dice que no firmará ley de control de chips que rechaza China",
+  "url": "https://www.dw.com/es/trump-dice-que-no-firmar%C3%A1-ley-de-control-de-chips-que-rechaza-china/a-80302350",
+  "medio": "DW Español",
+  "fecha": "2026-12-28T00:12:00.000Z",
+  "tema": "Tecnología",
+  "imagen": "capitolio"
+ },
+ {
+  "titulo": "Mueren 22 personas en Bolivia por una ola de calor y por fuertes lluvias asociadas al fenómeno de El Niño",
+  "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-27T14:12:31.000Z",
+  "tema": "Medio ambiente",
+  "imagen": "la-paz"
+ },
+ {
   "titulo": "Presidente libanés denuncia “escalada peligrosa” tras ataque israelí",
   "url": "https://www.dw.com/es/presidente-liban%C3%A9s-denuncia-escalada-peligrosa-tras-ataque-israel%C3%AD/a-80300740",
   "medio": "DW Español",
@@ -22,6 +94,30 @@
   "fecha": "2026-12-27T09:21:42.000Z",
   "tema": "Internacional",
   "imagen": "armada-eeuu"
+ },
+ {
+  "titulo": "Senapred Maule decretó Alerta Temprana preventiva por riesgo de incendios forestales",
+  "url": "https://diariotalca.cl/senapred-maule-decreto-alerta-temprana-preventiva-por-riesgo-de-incendios-forestales/",
+  "medio": "Diario Talca",
+  "fecha": "2026-12-27T09:05:35.000Z",
+  "tema": "Maule",
+  "imagen": "incendio"
+ },
+ {
+  "titulo": "Anuncian inversión de $2.368 millones para obra de desarrollo urbano en Maule",
+  "url": "https://diariotalca.cl/anuncian-inversion-de-2-368-millones-para-obra-de-desarrollo-urbano-en-maule/",
+  "medio": "Diario Talca",
+  "fecha": "2026-12-27T09:00:57.000Z",
+  "tema": "Maule",
+  "imagen": "talca"
+ },
+ {
+  "titulo": "200 mil familias maulinas recibirán el Bono Extraordinario de Apoyo a la Niñez",
+  "url": "https://diariotalca.cl/200-mil-familias-maulinas-recibiran-el-bono-extraordinario-de-apoyo-a-la-ninez/",
+  "medio": "Diario Talca",
+  "fecha": "2026-12-27T09:00:44.000Z",
+  "tema": "Maule",
+  "imagen": "pesos-chile"
  },
  {
   "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
@@ -224,103 +320,5 @@
   "fecha": "2026-12-24T04:43:24.000Z",
   "tema": "Política",
   "imagen": "londres"
- },
- {
-  "titulo": "Paraguay declara \"catástrofe climática\" por el impacto de El Niño",
-  "url": "https://www.france24.com/es/video/20261224-paraguay-declara-cat%C3%A1strofe-clim%C3%A1tica-por-el-impacto-de-el-ni%C3%B1o",
-  "medio": "France 24",
-  "fecha": "2026-12-24T01:23:48.000Z",
-  "tema": "Medio ambiente",
-  "imagen": "inundacion"
- },
- {
-  "titulo": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
-  "url": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko",
-  "medio": "BBC News Mundo",
-  "fecha": "2026-12-24T01:01:49.000Z",
-  "tema": "Internacional",
-  "imagen": "naciones-unidas"
- },
- {
-  "titulo": "Estados Unidos y China extienden su tregua arancelaria por seis meses",
-  "url": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278",
-  "medio": "DW Español",
-  "fecha": "2026-12-23T23:58:00.000Z",
-  "tema": "Economía",
-  "imagen": "shanghai"
- },
- {
-  "titulo": "Francia adelanta las elecciones presidenciales para evitar que coincidan con el 1 de mayo",
-  "url": "https://www.france24.com/es/europa/20261223-francia-adelanta-las-elecciones-presidenciales-para-evitar-que-coincidan-con-el-1-de-mayo",
-  "medio": "France 24",
-  "fecha": "2026-12-23T19:03:00Z",
-  "tema": "Política",
-  "imagen": "elecciones-francia"
- },
- {
-  "titulo": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
-  "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
-  "medio": "El País",
-  "fecha": "2026-12-23T18:00:00Z",
-  "tema": "Geopolítica y conflictos",
-  "imagen": "ucrania"
- },
- {
-  "titulo": "Presidenta del Colmed por contaminación del Mapocho: \"Faltan datos\" | Sonar Informativo",
-  "url": "https://www.youtube.com/watch?v=M26dj0igCwg",
-  "medio": "Sonar FM",
-  "fecha": "2026-12-23T12:14:00Z",
-  "tema": "Medio ambiente",
-  "video": true,
-  "imagen": "mapocho-providencia"
- },
- {
-  "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
-  "url": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo",
-  "medio": "BBC News Mundo",
-  "fecha": "2026-12-23T12:07:00Z",
-  "tema": "Chile",
-  "imagen": "mapocho"
- },
- {
-  "titulo": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
-  "url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o",
-  "medio": "BBC News Mundo",
-  "fecha": "2026-12-23T10:47:00Z",
-  "tema": "Ciencia",
-  "imagen": "laboratorio"
- },
- {
-  "titulo": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
-  "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo",
-  "medio": "BBC News Mundo",
-  "fecha": "2026-12-22T23:49:00Z",
-  "tema": "Internacional",
-  "imagen": "cuba"
- },
- {
-  "titulo": "La deuda externa de Argentina alcanza un récord de 330.147 millones",
-  "url": "https://www.dw.com/es/la-deuda-externa-de-argentina-alcanza-un-r%C3%A9cord-de-330-147-millones/a-80282382",
-  "medio": "DW Español",
-  "fecha": "2026-12-22T20:39:00Z",
-  "tema": "Economía",
-  "imagen": "casa-rosada"
- },
- {
-  "titulo": "Von der Leyen critica las restricciones de chips de EE.UU. a la UE y pide replantearlas",
-  "url": "https://es-us.noticias.yahoo.com/euronews-noticias-22-diciembre-2026-170511801.html",
-  "medio": "Euronews",
-  "fecha": "2026-12-22T17:05:11Z",
-  "tema": "Internacional",
-  "imagen": "union-europea"
- },
- {
-  "titulo": "Francia cierra 2026 con un repunte de ciberataques",
-  "url": "https://www.france24.com/es/video/20261222-francia-cierra-2026-con-un-repunte-de-ciberataques",
-  "medio": "France 24",
-  "fecha": "2026-12-22T14:51:00Z",
-  "tema": "Tecnología",
-  "video": true,
-  "imagen": "servidores"
  }
 ]

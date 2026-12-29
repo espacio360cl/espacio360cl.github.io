@@ -273,5 +273,45 @@
     "url": "https://thenextweb.com/news/psiquantum-aupsiquantum-australia-groundbreaking-quantum-computerstralia-groundbreaking-quantum-computer"
    }
   ]
+ },
+ "KE": {
+  "titulo": "Kenia: crece con el turismo y la energía del subsuelo, pero los intereses de la deuda pesan",
+  "fecha": "2026-12-28",
+  "imagen": "nairobi",
+  "resumen": "El Banco Mundial espera que Kenia crezca 4,6 % en 2026 y 4,4 % en 2027. Los hoteles, los restaurantes y la construcción empujan, y más del 40 % de su electricidad sale del calor de la tierra. El problema está en las cuentas del Estado: los intereses de la deuda se llevan cerca de un tercio de lo que recauda.",
+  "sectores": [
+   {
+    "d": "Fue la actividad que más creció entre las que destaca la oficina estatal de estadísticas, KNBS: 15,6 % en 2025.",
+    "t": "Hoteles y restaurantes"
+   },
+   {
+    "d": "Creció 6,8 % en 2025, después de caer 0,7 % el año anterior, según la misma oficina.",
+    "t": "Construcción"
+   },
+   {
+    "d": "Kenia vendió menos té, pero ganó un poco más. Entre enero y octubre de 2026 exportó 522.200 toneladas, contra 536.300 un año antes. El valor subió de 151.500 a 155.800 millones de chelines kenianos. Son datos de KNBS.",
+    "t": "Té"
+   }
+  ],
+  "ciencia": "Kenia saca electricidad del vapor que hay bajo la tierra, en zonas volcánicas. En octubre de 2026 esa energía, llamada geotérmica, fue el 46,4 % de la que generó el país, según KNBS. La revista Kenya Engineer cita a organismos kenianos: hay unos 1.000 megavatios instalados y un potencial de entre 7.000 y 10.000. Con esa energía, Microsoft y la empresa G42, de Abu Dabi, anunciaron en 2024 un gran centro de datos en Olkaria. La revista recoge informes de que en 2026 el proyecto se frenó por la cantidad de electricidad que necesita. Las autoridades aseguran que no se abandonó.",
+  "riesgos": "La deuda pública llegaba a 72,3 % del PIB en agosto de 2026, según el Banco Mundial. El déficit fiscal fue de 6,8 % del PIB, cuando la meta era 4,7 %. El organismo advierte además por el conflicto en Medio Oriente, que encarece los combustibles, por los golpes del clima y por la corrupción. Más de ocho de cada diez empleos son informales. Y los precios subían 7,3 % anual en octubre, según KNBS.",
+  "fuentes": [
+   {
+    "t": "Banco Mundial, informe económico sobre Kenia (4 nov 2026)",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/11/04/kenya-s-economy-is-resilient-but-stronger-governance-could-unlock-gains-in-economi"
+   },
+   {
+    "t": "KNBS, oficina estatal de estadísticas: Encuesta Económica 2026",
+    "url": "https://www.knbs.or.ke/reports/2026-economic-survey/"
+   },
+   {
+    "t": "KNBS: principales indicadores económicos, octubre de 2026",
+    "url": "https://www.knbs.or.ke/wp-content/uploads/2026/12/Kenya-Leading-Economic-Indicators-October-2026.pdf"
+   },
+   {
+    "t": "Kenya Engineer: geotermia y centros de datos (10 dic 2026)",
+    "url": "https://www.kenyaengineer.co.ke/could-kenyas-geothermal-resources-power-africas-next-generation-of-ai-data-centres/"
+   }
+  ]
  }
 }
