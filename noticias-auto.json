@@ -1,12 +1,201 @@
 {
- "actualizado": "2026-12-29T05:25:55.986Z",
+ "actualizado": "2026-12-29T12:23:23.480Z",
  "noticias": [
   {
-   "titulo": "Ataque de EE UU a Cuba, en vivo | El embajador estadounidense ante la ONU defiende la acción y dice que La Habana fue advertida",
+   "titulo": "La UE fracasa en mostrar un frente unido ante la agresión de EE.UU. contra Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645219-ue-lograr-unanimidad-emitir-declaracion",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T12:18:03.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
+   "url": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-29T11:57:50.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Díaz-Canel recibe llamada de Sheinbaum: \"Agradecí la solidaridad, el apoyo y el respaldo de México\"",
+   "url": "https://actualidad-rt.com/actualidad/645230-diaz-canel-recibe-llamada-sheinbaum",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T11:42:10.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El ataque de Trump a Cuba desata temores sobre el futuro de Taiwán",
+   "url": "https://www.dw.com/es/el-ataque-de-trump-a-cuba-desata-temores-sobre-el-futuro-de-taiw%C3%A1n/a-80312844",
+   "medio": "DW Español",
+   "fecha": "2026-12-29T11:35:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Ataque de EE UU a Cuba, en vivo | La UE muestra su “preocupación” por el ataque, pero evita condenarlo",
    "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
    "medio": "El País",
-   "fecha": "2026-12-29T05:23:06.000Z",
+   "fecha": "2026-12-29T11:28:34.000Z",
    "tema": "Internacional"
+  },
+  {
+   "titulo": "El inesperado peligro para el gas de EE.UU. tras lanzar su ofensiva militar contra Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645220-inesperado-peligro-gas-eeuu-lanzar",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T11:17:43.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "\"Escandalosa militarización\": Convocan a Rubio al Senado tras el ataque de EE.UU. a Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645221-convocar-rubio-senado-ataques-eeuu-cuba",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T11:06:05.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "3 posibles respuestas de Cuba al ataque de EE.UU.",
+   "url": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-29T10:57:18.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El mundo está aprendiendo a vivir con crisis permanentes",
+   "url": "https://actualidad-rt.com/actualidad/645210-mundo-esta-aprendiendo-vivir-crisis",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T10:44:27.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El polémico nuevo Severus Snape de 'Harry Potter' se defiende ante ola de críticas",
+   "url": "https://actualidad-rt.com/actualidad/645217-polemico-nuevo-severus-snape-harry",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T10:42:11.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Trump, bajo presión en EE. UU. por su ofensiva militar contra Cuba",
+   "url": "https://www.dw.com/es/trump-bajo-presi%C3%B3n-en-ee-uu-por-su-ofensiva-militar-contra-cuba/a-80312351",
+   "medio": "DW Español",
+   "fecha": "2026-12-29T10:32:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "La UE evita condenar el ataque de EE. UU. a Cuba y pide moderación",
+   "url": "https://www.dw.com/es/la-ue-evita-condenar-el-ataque-de-ee-uu-a-cuba-y-pide-moderaci%C3%B3n/a-80312058",
+   "medio": "DW Español",
+   "fecha": "2026-12-29T10:09:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Finlandia y la OTAN refuerzan la vigilancia tras la segunda entrada de misiles en suelo europeo en apenas un mes",
+   "url": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T09:56:09.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Descartan que para el verano 2027 operen los nuevos trenes para el Ramal Talca-Constitución",
+   "url": "https://diariotalca.cl/descartan-que-para-el-verano-2027-operen-los-nuevos-trenes-para-el-ramal-talca-constitucion/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:05:51.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "¿MINISTERIO DEL TRABAJO O EL “ICE” CHILENO? por Rodrigo Poblete",
+   "url": "https://diariotalca.cl/ministerio-del-trabajo-o-el-ice-chileno-por-rodrigo-poblete/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:05:19.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Aburrirse en vacaciones: la oportunidad para potenciar la creatividad y autonomía infantil",
+   "url": "https://diariotalca.cl/aburrirse-en-vacaciones-la-oportunidad-para-potenciar-la-creatividad-y-autonomia-infantil/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:00:59.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Dos jueces del Maule en la lista de los 18 magistrados removidos del Poder Judicial",
+   "url": "https://diariotalca.cl/dos-jueces-del-maule-en-la-lista-de-los-18-magistrados-removidos-del-poder-judicial/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:00:48.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Clínica Dental Móvil de la CChC Maule benefició a más de 60 trabajadores durante diciembre",
+   "url": "https://diariotalca.cl/clinica-dental-movil-de-la-cchc-maule-beneficio-a-mas-de-60-trabajadores-durante-diciembre/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:00:48.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Equipos médicos del Hospital Regional de Talca realizaron los dos primeros trasplantes de córnea",
+   "url": "https://diariotalca.cl/equipos-medicos-del-hospital-regional-de-talca-realizaron-los-dos-primeros-trasplantes-de-cornea/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:00:43.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Yerbas Buenas estrena moderno polideportivo financiado por el Gobierno Regional del Maule",
+   "url": "https://diariotalca.cl/yerbas-buenas-estrena-moderno-polideportivo-financiado-por-el-gobierno-regional-del-maule/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:00:36.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "LOS BRONCES: UNA REFLEXIÓN MASÓNICA SOBRE LA CONTAMINACIÓN AMBIENTAL Y EL BIEN COMÚN por Juan Eduardo Urrutia",
+   "url": "https://diariotalca.cl/los-bronces-una-reflexion-masonica-sobre-la-contaminacion-ambiental-y-el-bien-comun-por-juan-eduardo-urrutia/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:00:36.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Últimos días: llaman a personas mayores del Maule a solicitar la exención de contribuciones",
+   "url": "https://diariotalca.cl/ultimos-dias-llaman-a-personas-mayores-del-maule-a-solicitar-la-exencion-de-contribuciones/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:00:14.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Gendarmería Maule realizó traslado de 112 mujeres internas al Complejo Penitenciario de Talca",
+   "url": "https://diariotalca.cl/gendarmeria-maule-realizo-traslado-de-112-mujeres-internas-al-complejo-penitenciario-de-talca/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-29T09:00:12.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Condenada una abogada a pagar 28.000 euros a un cliente por no comprobar si un piso podía alquilarse a turistas",
+   "url": "https://elpais.com/economia/mis-derechos/2026-12-29/condenada-una-abogada-a-pagar-28000-euros-a-un-cliente-por-no-comprobar-si-un-piso-podia-alquilarse-a-turistas.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T09:00:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "La Unión Europea expresa su “preocupación” por el ataque a Cuba pero evita el choque con Trump",
+   "url": "https://elpais.com/internacional/2026-12-29/la-union-europea-expresa-su-preocupacion-por-el-ataque-a-cuba-pero-evita-el-choque-con-trump.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T08:52:12.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
+   "url": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T08:15:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Al menos tres muertos por tormenta invernal en la costa este de EE.UU.",
+   "url": "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445",
+   "medio": "DW Español",
+   "fecha": "2026-12-29T06:02:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "La NASA empieza a probar el cohete de Artemis 3",
+   "url": "https://elpais.com/ciencia/2026-12-29/la-nasa-empieza-a-probar-el-cohete-de-artemis-3.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T06:00:00.000Z",
+   "tema": "Ciencia"
   },
   {
    "titulo": "De la avalancha en el Himalaya al fuego en España y el calor extremo global: el cambio climático marca 2026",
@@ -14,13 +203,6 @@
    "medio": "El País",
    "fecha": "2026-12-29T05:01:00.000Z",
    "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "Rusia ataca un remolcador utilizado para abastecer a buques que transportan armas a Ucrania desde Occidente",
-   "url": "https://actualidad-rt.com/actualidad/645195-rusia-ataca-remolcador-utilizado-abastecer",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T05:00:20.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "El revés más inquietante del bum de la inteligencia artificial",
@@ -58,41 +240,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Marco Rubio se juega su futuro político y el de Cuba en la misma partida",
-   "url": "https://elpais.com/us/2026-12-29/marco-rubio-se-juega-su-futuro-politico-y-el-de-cuba-en-la-misma-partida.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:30:01.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Cuba: ¿y ahora qué?",
-   "url": "https://elpais.com/opinion/2026-12-29/cuba-y-ahora-que.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:30:01.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Cuba: la invasión deseada y la negociación trunca",
-   "url": "https://elpais.com/opinion/2026-12-29/cuba-la-invasion-deseada-y-la-negociacion-trunca.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:30:01.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "La Oreja de Van Gogh: dentro de una gira que convirtió lo imposible en una hazaña",
-   "url": "https://elpais.com/cultura/2026-12-29/la-oreja-de-van-gogh-dentro-de-una-gira-que-convirtio-lo-imposible-en-una-hazana.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:30:01.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "Por qué el ataque de Trump a Cuba apenas inquieta a los mercados financieros",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/por-que-el-ataque-de-trump-a-cuba-apenas-inquieta-a-los-mercados-financieros.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:30:01.000Z",
-   "tema": "Economía"
-  },
-  {
    "titulo": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
    "url": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
    "medio": "El País",
@@ -100,31 +247,17 @@
    "tema": "Economía"
   },
   {
-   "titulo": "El Santander y JP Morgan suman cinco años consecutivos al frente de la banca de inversión en España",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/el-santander-y-jp-morgan-suman-cinco-anos-consecutivos-al-frente-de-la-banca-de-inversion-en-espana.html",
+   "titulo": "Libertad de pago e integridad monetaria",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-29/libertad-de-pago-e-integridad-monetaria.html",
    "medio": "El País",
    "fecha": "2026-12-29T04:30:01.000Z",
    "tema": "Economía"
   },
   {
-   "titulo": "Zelenski redobla sus quejas ante EE.UU.: ¿qué pide esta vez?",
-   "url": "https://actualidad-rt.com/actualidad/645185-zelenski-quejarse-retrasos-misiles-interceptores",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T03:14:16.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Japón se prepara para una emergencia no vista en siglos",
-   "url": "https://actualidad-rt.com/actualidad/645186-japon-prepara-emergencia-vista-siglos",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T02:38:45.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Canciller chino: \"Nos oponemos al uso arbitrario de la fuerza por parte de EE.UU. contra Cuba\"",
-   "url": "https://actualidad-rt.com/actualidad/645187-canciller-chino-oponemos-uso-arbitrario-fuerza-eeuu-cuba",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T02:37:39.000Z",
+   "titulo": "Pedro Velázquez: \"EE. UU. hizo una jugada para demostrar que tiene poder sobre Cuba\"",
+   "url": "https://www.france24.com/es/video/20261229-pedro-vel%C3%A1zquez-ee-uu-hizo-una-jugada-para-demostrar-que-tiene-poder-sobre-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-29T02:36:39.000Z",
    "tema": "Internacional"
   },
   {
@@ -132,13 +265,6 @@
    "url": "https://www.dw.com/es/eeuu-destruye-dron-mar%C3%ADtimo-iran%C3%AD-sospechoso-de-colocar-minas-en-ormuz/a-80311182",
    "medio": "DW Español",
    "fecha": "2026-12-29T02:06:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Reportan 'hackeo' al Ejército argentino: ¿qué datos se vieron comprometidos?",
-   "url": "https://actualidad-rt.com/actualidad/645177-hackeo-ejercito-argentino-vulneraron-cuentas",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T01:53:58.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -254,13 +380,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Cuba y Venezuela: décadas de cooperación política y económica",
-   "url": "https://www.france24.com/es/video/20261228-cuba-y-venezuela-d%C3%A9cadas-de-cooperaci%C3%B3n-pol%C3%ADtica-y-econ%C3%B3mica-1",
-   "medio": "France 24",
-   "fecha": "2026-12-28T22:47:33.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Más que döner: 65 años de gastronomía turca en Alemania",
    "url": "https://www.dw.com/es/m%C3%A1s-que-d%C3%B6ner-65-a%C3%B1os-de-gastronom%C3%ADa-turca-en-alemania/a-80302204",
    "medio": "DW Español",
@@ -324,13 +443,6 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Cómo ver partidos y series chilenas cuando estás de viaje fuera del país",
-   "url": "https://diariotalca.cl/como-ver-partidos-y-series-chilenas-cuando-estas-de-viaje-fuera-del-pais/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-28T17:13:29.000Z",
-   "tema": "Maule"
-  },
-  {
    "titulo": "Las exportaciones de armas terminan 2026 en nivel récord en Alemania",
    "url": "https://www.dw.com/es/las-exportaciones-de-armas-terminan-2026-en-nivel-r%C3%A9cord-en-alemania/a-80309506",
    "medio": "DW Español",
@@ -338,25 +450,11 @@
    "tema": "Economía"
   },
   {
-   "titulo": "Más de mil agricultores han recibido apoyo por emergencias climáticas en el Maule",
-   "url": "https://diariotalca.cl/mas-de-mil-agricultores-han-recibido-apoyo-por-emergencias-climaticas-en-el-maule/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-28T15:43:26.000Z",
-   "tema": "Maule"
-  },
-  {
    "titulo": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
    "url": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-28T15:40:58.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Gobernador destacó que el Maule lidera crecimiento económico de Chile con alza del 7,6%",
-   "url": "https://diariotalca.cl/gobenrador-destaco-que-el-maule-lidera-crecimiento-economico-de-chile-con-alza-del-76/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-28T15:38:38.000Z",
-   "tema": "Maule"
   },
   {
    "titulo": "Seremi de Salud prohíbe el baño en playa San Pedro de Pelluhue por Fragata Portuguesa",
@@ -380,25 +478,19 @@
    "tema": "Internacional"
   },
   {
+   "titulo": "Origen del Viejito Pascuero: ¿Cómo se celebraba antes la Navidad en Chile? | Sonar Informativo",
+   "url": "https://www.youtube.com/watch?v=8Eji0lCRKWs",
+   "medio": "Sonar FM",
+   "fecha": "2026-12-28T13:55:10.000Z",
+   "tema": "Chile",
+   "video": true
+  },
+  {
    "titulo": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba",
    "url": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-28T13:52:53.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Al menos cuatro muertos en Ucrania en ataque nocturno ruso",
-   "url": "https://www.dw.com/es/al-menos-cuatro-muertos-en-ucrania-en-ataque-nocturno-ruso/a-80307268",
-   "medio": "DW Español",
-   "fecha": "2026-12-28T13:50:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Serbia da un vuelco: el candidato estudiantil arrasa en las urnas",
-   "url": "https://www.dw.com/es/serbia-da-un-vuelco-el-candidato-estudiantil-arrasa-en-las-urnas/a-80303225",
-   "medio": "DW Español",
-   "fecha": "2026-12-28T13:46:00.000Z",
-   "tema": "Política"
   },
   {
    "titulo": "Derrumbe de edificio deja un muerto y varios desaparecidos en Alemania",
@@ -434,62 +526,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-28T09:18:12.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "REPORTAJE Talca 2026: un año de avances que fortalecen la calidad de vida de sus vecinos",
-   "url": "https://diariotalca.cl/reportaje-talca-2026-un-ano-de-avances-que-fortalecen-la-calidad-de-vida-de-sus-vecinos/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-28T09:05:44.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Carabineros Maule realizó segundo traslado exitoso a Santiago vía aérea de paciente ACV",
-   "url": "https://diariotalca.cl/carabineros-maule-realizo-segundo-traslado-exitoso-a-santiago-via-aerea-de-paciente-acv/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-28T09:05:18.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "ALERTA ONCOLÓGICA: NO HAY DOS LECTURAS, SINO CUATRO por Luis Castillo",
-   "url": "https://diariotalca.cl/alerta-oncologica-no-hay-dos-lecturas-sino-cuatro-por-luis-castillo/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-28T09:00:51.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Absuelto imputado haitiano acusado de homicidio que llevaba casi un año en prisión",
-   "url": "https://diariotalca.cl/absuelto-imputado-haitiano-acusado-de-homicidio-que-llevaba-casi-un-ano-en-prision/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-28T09:00:38.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Teatro Regional del Maule cierra 2026 con más de 90 mil participantes",
-   "url": "https://diariotalca.cl/teatro-regional-del-maule-cierra-2026-con-mas-de-90-mil-participantes/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-28T09:00:23.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "\"Quieren traumatizar a una generación\": los iraníes denuncian la escalada de torturas y ejecuciones",
-   "url": "https://www.bbc.com/mundo/articles/c6vggd2gydndo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-28T04:56:02.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Japón ejecuta al autor de una de las mayores matanzas en el país",
-   "url": "https://www.dw.com/es/jap%C3%B3n-ejecuta-al-autor-de-una-de-las-mayores-matanzas-en-el-pa%C3%ADs/a-80302570",
-   "medio": "DW Español",
-   "fecha": "2026-12-28T04:29:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
-   "url": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-27T17:17:13.000Z",
-   "tema": "Tecnología"
   },
   {
    "titulo": "Festival Levitation por primera vez en Chile #SonarTech",
