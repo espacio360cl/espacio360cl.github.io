@@ -196,11 +196,11 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .tiempo .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}.tiempo b{margin:0}.fecha .vc span{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}.fecha b{font-size:26px;text-shadow:2px 2px 0 #064f4d}
 .santo{padding:0 10px 3px;height:25px;background:#0a8f8b;border:2px solid;border-width:0 2px 2px;border-color:#7b7b7b #fff #fff #7b7b7b;color:#fff;text-shadow:1px 1px 0 #064f4d;font:400 19px/20px VT323,"MS Sans Serif",Tahoma,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.santo em{font-style:normal}.fecha .vc{border-bottom:0}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"tx" "vi" "in" "fo";grid-template-rows:none}#vinetas{gap:8px}.vin .vc{padding:0 6px;gap:6px;font-size:14px}.tiempo .vc{gap:6px}.tiempo .vc svg{width:50px;height:41px}.tiempo b{font-size:18px}.fecha b{font-size:22px}.vin i{font-size:10px}}@media(max-width:480px){.santo{font-size:17px;padding:0 4px}}@media(max-width:1240px){.santo em{display:none}}@media(min-width:861px){.hero>div:first-child{align-self:start}}
-/* Recuadro del logo: Tierra de líneas (globo.js). Diurno: media Tierra y varios 360 dispersos. Oscuro: Tierra completa en verde flúor y 360 en columnas tipo Matrix, sobre el fondo de la página y sin recuadro. */
+/* Recuadro del logo: Tierra de líneas (globo.js). 360 en columnas tipo Matrix. Diurno: media Tierra en blanco tenue. Oscuro: Tierra completa en verde flúor, sobre el fondo de la página y sin recuadro. */
 .sello{position:relative;isolation:isolate;display:flex;align-items:center;max-width:none;min-height:clamp(230px,25vw,322px);background:light-dark(#0572ff,transparent);overflow:hidden}
 .sello i,.sello canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.sello i{background:light-dark(#d6e6ff,#39ff14);opacity:.34;-webkit-mask:url(marca/destellos-360.svg) center/cover no-repeat;mask:url(marca/destellos-360.svg) center/cover no-repeat}
-:root[data-theme=dark] .sello i{opacity:.5;-webkit-mask-image:url(marca/matrix-360.svg);mask-image:url(marca/matrix-360.svg)}
+.sello i{background:light-dark(#d6e6ff,#39ff14);opacity:.42;-webkit-mask:url(marca/matrix-360.svg) center/cover no-repeat;mask:url(marca/matrix-360.svg) center/cover no-repeat}
+:root[data-theme=dark] .sello i{opacity:.5}
 @media(min-width:861px){#vinetas{margin-top:calc(10px - clamp(22px,2.6vw,34px))}}@media(min-width:861px){.hero{row-gap:14px}}@media(max-width:860px){.sello{min-height:230px}}
 #instalarNota{font-weight:700;margin:12px 0 0}
 </style>
