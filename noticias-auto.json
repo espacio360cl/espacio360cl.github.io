@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-29T16:20:35.408Z",
+ "actualizado": "2026-12-29T16:29:13.308Z",
  "noticias": [
+  {
+   "titulo": "España: Alberto Núñez Feijóo recibe el encargo de formar gobierno",
+   "url": "https://www.dw.com/es/espa%C3%B1a-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-recibe-el-encargo-de-formar-gobierno/a-80316509",
+   "medio": "DW Español",
+   "fecha": "2026-12-29T16:15:00.000Z",
+   "tema": "Internacional"
+  },
   {
    "titulo": "Ataque de EE UU a Cuba, en vivo | Guterres condena la acción militar en la reunión del Consejo de Seguridad de la ONU: “Constituye una violación del derecho internacional”",
    "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
@@ -113,13 +120,6 @@
    "url": "https://actualidad-rt.com/actualidad/645254-estadounidenses-condenan-ataques-eeuu-cuba",
    "medio": "RT en Español",
    "fecha": "2026-12-29T14:47:37.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Putin habla por teléfono con Díaz-Canel tras ataque de EE.UU. contra Cuba",
-   "url": "https://actualidad-rt.com/actualidad/645265-putin-habla-telefono-diaz-canel",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T14:42:32.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -494,13 +494,6 @@
    "tema": "Maule"
   },
   {
-   "titulo": "El balance de palestinos muertos en la guerra en Gaza sube a 75.000",
-   "url": "https://www.dw.com/es/el-balance-de-palestinos-muertos-en-la-guerra-en-gaza-sube-a-75-000/a-80309734",
-   "medio": "DW Español",
-   "fecha": "2026-12-28T19:14:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
    "url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo",
    "medio": "BBC News Mundo",
@@ -563,6 +556,13 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-28T11:45:45.000Z",
    "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
+   "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-28T11:31:27.000Z",
+   "tema": "Internacional"
   }
  ]
 }
