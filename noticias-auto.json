@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-29T16:13:35.784Z",
+ "actualizado": "2026-12-29T16:14:32.687Z",
  "noticias": [
   {
    "titulo": "Ataque de EE UU a Cuba, en vivo | Guterres condena la acción militar en la reunión del Consejo de Seguridad de la ONU: “Constituye una violación del derecho internacional”",
    "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
    "medio": "El País",
-   "fecha": "2026-12-29T16:06:36.000Z",
+   "fecha": "2026-12-29T16:11:26.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -22,6 +22,13 @@
    "fecha": "2026-12-29T16:01:04.000Z",
    "tema": "Chile",
    "video": true
+  },
+  {
+   "titulo": "Alina Fernández, hija de Fidel Castro, respalda la presión de Estados Unidos sobre Cuba",
+   "url": "https://elpais.com/us/2026-12-29/alina-fernandez-hija-de-fidel-castro-respalda-la-presion-de-estados-unidos-sobre-cuba.html",
+   "medio": "El País",
+   "fecha": "2026-12-29T15:59:55.000Z",
+   "tema": "Internacional"
   },
   {
    "titulo": "China exige ante la ONU que EE.UU. cese la violación de los derechos de Cuba",
@@ -324,13 +331,6 @@
    "medio": "El País",
    "fecha": "2026-12-29T04:40:00.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Las fusiones verticales vuelven, pero convencen poco",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-29/las-fusiones-verticales-vuelven-pero-convencen-poco.html",
-   "medio": "El País",
-   "fecha": "2026-12-29T04:40:00.000Z",
-   "tema": "Economía"
   },
   {
    "titulo": "Pedro Velázquez: \"EE. UU. hizo una jugada para demostrar que tiene poder sobre Cuba\"",
