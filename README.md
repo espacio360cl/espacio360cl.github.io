@@ -21,6 +21,7 @@ Portal de José San Martín Bustos: noticias, análisis político e internaciona
 | `imagenes.mjs` | Descarga las fotos nuevas de `img/pedidos.json` y revisa que su licencia sea libre |
 | `paginas.mjs`, `pagina.css` | Crea una página propia por artículo y por país, el mapa del sitio para Google, el RSS y «Acerca de» |
 | `avisar.mjs` | Avisa a los buscadores cuando hay páginas nuevas |
+| `globo.js` | Hace girar lentamente la Tierra del logo de portada |
 | `modo.js` | Selector «Diurno / Oscuro» de la barra. Recuerda lo que eligió cada lector |
 | `visitas.js` | Contador de visitas (GoatCounter). Se enciende al escribir el código en `contador`, en `config.js` |
 | `publicidad.js` | Muestra los avisos que se escriban en `config.js`, siempre con la palabra «Publicidad» |

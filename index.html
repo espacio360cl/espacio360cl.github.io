@@ -200,6 +200,7 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .sello{position:relative;isolation:isolate;display:flex;align-items:center;max-width:none;min-height:clamp(230px,25vw,322px);background:light-dark(#0572ff,transparent);overflow:hidden}
 .sello::before,.sello i{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;-webkit-mask:var(--m) left center/auto 100% no-repeat;mask:var(--m) left center/auto 100% no-repeat}
 .sello::before{--m:url(marca/globo-digital.svg);background:light-dark(#0a2463,#5b9464)}
+.sello.gira::before{--m:url(marca/globo-borde.svg)}.sello canvas{position:absolute;left:0;top:0;height:100%;aspect-ratio:1;z-index:-1;pointer-events:none;color:light-dark(#0a2463,#5b9464)}
 .sello i{--m:url(marca/destellos-360.svg);background:light-dark(#d6e6ff,#7fae84);opacity:.34;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:cover;mask-size:cover}
 @media(min-width:861px){#vinetas{margin-top:calc(10px - clamp(22px,2.6vw,34px))}}@media(min-width:861px){.hero{row-gap:14px}}@media(max-width:860px){.sello{min-height:230px}}
 #instalarNota{font-weight:700;margin:12px 0 0}
@@ -1345,6 +1346,7 @@ canales();
 <script src="disenar.js"></script>
 <script src="santoral.js"></script>
 <script src="vinetas.js"></script>
+<script src="globo.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
