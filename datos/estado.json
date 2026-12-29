@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-29T16:43:02.441Z",
+ "revisado": "2026-12-29T20:21:15.228Z",
  "fuentes": [
   {
    "medio": "France 24",
@@ -15,9 +15,9 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
    "ok": true,
-   "titulares": 22
+   "titulares": 21
   },
   {
    "medio": "El País",
@@ -26,34 +26,16 @@
    "titulares": 27
   },
   {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+   "ok": true,
+   "titulares": 22
+  },
+  {
    "medio": "DW Español",
    "url": "https://rss.dw.com/xml/rss-sp-all",
    "ok": true,
    "titulares": 15
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
-   "ok": true,
-   "titulares": 41
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
-   "ok": true,
-   "titulares": 119
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
-   "ok": true,
-   "titulares": 23
-  },
-  {
-   "medio": "RT en Español",
-   "url": "https://actualidad-rt.com/feeds/all.rss",
-   "ok": true,
-   "titulares": 10
   },
   {
    "medio": "Sonar FM",
@@ -68,10 +50,28 @@
    "titulares": 10
   },
   {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+   "ok": true,
+   "titulares": 41
+  },
+  {
+   "medio": "RT en Español",
+   "url": "https://actualidad-rt.com/feeds/all.rss",
+   "ok": true,
+   "titulares": 10
+  },
+  {
    "medio": "VLN Radio",
    "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/feed/",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "titulares": 15
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "ok": true,
+   "titulares": 122
   }
  ]
 }
