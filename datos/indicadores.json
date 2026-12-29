@@ -1,16 +1,15 @@
 {
- "actualizado": "2026-12-28T12:57:23.724Z",
+ "actualizado": "2026-12-29T04:36:49.380Z",
  "indicadores": [
   {
    "grupo": "Monedas y reajustes",
    "nombre": "Dólar observado",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 1015.18,
-   "valor_texto": "1.015,18",
-   "ultimo_periodo": "28 de diciembre de 2026",
+   "ultimo_valor": 1019.27,
+   "valor_texto": "1.019,27",
+   "ultimo_periodo": "29 de diciembre de 2026",
    "forma": [
-    1017.17,
     1017.66,
     1025.06,
     1044.08,
@@ -33,7 +32,8 @@
     1005.62,
     1010.87,
     1017.05,
-    1015.18
+    1015.18,
+    1019.27
    ]
   },
   {
@@ -41,11 +41,10 @@
    "nombre": "Euro",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 1087.15,
-   "valor_texto": "1.087,15",
-   "ultimo_periodo": "28 de diciembre de 2026",
+   "ultimo_valor": 1087.22,
+   "valor_texto": "1.087,22",
+   "ultimo_periodo": "29 de diciembre de 2026",
    "forma": [
-    1116.54,
     1107.84,
     1124.46,
     1146.84,
@@ -68,7 +67,8 @@
     1075.64,
     1081.49,
     1085.55,
-    1087.15
+    1087.15,
+    1087.22
    ]
   },
   {
@@ -76,11 +76,10 @@
    "nombre": "Yuan",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 151.56,
-   "valor_texto": "151,56",
-   "ultimo_periodo": "24 de diciembre de 2026",
+   "ultimo_valor": 151.96,
+   "valor_texto": "151,96",
+   "ultimo_periodo": "28 de diciembre de 2026",
    "forma": [
-    150.71,
     152.39,
     152.62,
     153.8,
@@ -103,7 +102,8 @@
     151.13,
     149.87,
     150.63,
-    151.56
+    151.56,
+    151.96
    ]
   },
   {
@@ -111,11 +111,10 @@
    "nombre": "Yen",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 6.29,
-   "valor_texto": "6,29",
-   "ultimo_periodo": "24 de diciembre de 2026",
+   "ultimo_valor": 6.27,
+   "valor_texto": "6,27",
+   "ultimo_periodo": "28 de diciembre de 2026",
    "forma": [
-    6.31,
     6.41,
     6.39,
     6.44,
@@ -138,7 +137,8 @@
     6.27,
     6.22,
     6.25,
-    6.29
+    6.29,
+    6.27
    ]
   },
   {
@@ -146,11 +146,10 @@
    "nombre": "UF",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 41654.38,
-   "valor_texto": "41.654,38",
-   "ultimo_periodo": "28 de diciembre de 2026",
+   "ultimo_valor": 41662.42,
+   "valor_texto": "41.662,42",
+   "ultimo_periodo": "29 de diciembre de 2026",
    "forma": [
-    41474.35,
     41481.24,
     41488.14,
     41495.04,
@@ -173,7 +172,8 @@
     41630.28,
     41638.31,
     41646.35,
-    41654.38
+    41654.38,
+    41662.42
    ]
   },
   {
@@ -216,11 +216,10 @@
    "nombre": "Cobre",
    "unidad": "dólares por libra",
    "fuente": "Cochilco",
-   "ultimo_valor": 5.37,
-   "valor_texto": "5,37",
-   "ultimo_periodo": "28 de diciembre de 2026",
+   "ultimo_valor": 5.45,
+   "valor_texto": "5,45",
+   "ultimo_periodo": "29 de diciembre de 2026",
    "forma": [
-    5.68,
     5.51,
     5.66,
     5.35,
@@ -243,7 +242,8 @@
     5.4,
     5.42,
     5.39,
-    5.37
+    5.37,
+    5.45
    ]
   },
   {
