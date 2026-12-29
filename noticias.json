@@ -1,5 +1,54 @@
 [
  {
+  "titulo": "Canciller chino: \"Nos oponemos al uso arbitrario de la fuerza por parte de EE.UU. contra Cuba\"",
+  "url": "https://actualidad-rt.com/actualidad/645187-canciller-chino-oponemos-uso-arbitrario-fuerza-eeuu-cuba",
+  "medio": "RT en Español",
+  "fecha": "2026-12-29T02:37:39.000Z",
+  "tema": "Internacional",
+  "imagen": "pekin"
+ },
+ {
+  "titulo": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
+  "url": "https://www.bbc.com/mundo/articles/cmj667eg620wo",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-29T01:47:01.000Z",
+  "tema": "Internacional",
+  "imagen": "casa-blanca"
+ },
+ {
+  "titulo": "¿El ataque de Trump a Cuba violó el derecho internacional?",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-de-trump-a-cuba-viola-el-derecho-internacional",
+  "medio": "France 24",
+  "fecha": "2026-12-29T01:11:11.000Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "la-haya"
+ },
+ {
+  "titulo": "Cuba rompe relaciones con EE. UU. tras ataque contra La Habana",
+  "url": "https://www.france24.com/es/video/20261229-cuba-rompe-relaciones-con-ee-uu-tras-ataque-contra-la-habana",
+  "medio": "France 24",
+  "fecha": "2026-12-29T00:00:08.000Z",
+  "tema": "Internacional",
+  "imagen": "cuba",
+  "video": true
+ },
+ {
+  "titulo": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
+  "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no",
+  "medio": "BBC News Mundo",
+  "fecha": "2026-12-28T22:58:02.000Z",
+  "tema": "Geopolítica y conflictos",
+  "imagen": "defensa-aerea"
+ },
+ {
+  "titulo": "Berlín pone en duda la legalidad del ataque de Trump contra Cuba",
+  "url": "https://www.dw.com/es/berl%C3%ADn-pone-en-duda-la-legalidad-del-ataque-de-trump-contra-cuba/a-80309521",
+  "medio": "DW Español",
+  "fecha": "2026-12-28T20:27:00.000Z",
+  "tema": "Internacional",
+  "imagen": "berlin"
+ },
+ {
   "titulo": "América Latina, dividida por el ataque a Cuba: Argentina lo defiende, Brasil y México lo condenan",
   "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
   "medio": "El País",
@@ -271,54 +320,5 @@
   "fecha": "2026-12-24T23:38:03.000Z",
   "tema": "Geopolítica y conflictos",
   "imagen": "armada-eeuu"
- },
- {
-  "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
-  "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o",
-  "medio": "BBC News Mundo",
-  "fecha": "2026-12-24T21:30:13.000Z",
-  "tema": "Ciencia",
-  "imagen": "telescopio"
- },
- {
-  "titulo": "Ciberataque compromete un sistema del Ministerio del Interior de Francia",
-  "url": "https://actualidad-rt.com/actualidad/644414-ciberataque-compromete-sistema-ministerio-interior",
-  "medio": "RT en Español",
-  "fecha": "2026-12-24T11:46:17.000Z",
-  "tema": "Tecnología",
-  "imagen": "codigo"
- },
- {
-  "titulo": "Derrame Los Bronces: Exdirectora del SEA explica sanciones y delitos ambientales | Sonar Informativo",
-  "url": "https://www.youtube.com/watch?v=ZpfcgA52ArQ",
-  "medio": "Sonar FM",
-  "fecha": "2026-12-24T11:45:20.000Z",
-  "tema": "Medio ambiente",
-  "video": true,
-  "imagen": "mina-rajo"
- },
- {
-  "titulo": "Zelenski propone extender hasta el 7 de enero la tregua de 48 horas",
-  "url": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065",
-  "medio": "DW Español",
-  "fecha": "2026-12-24T11:45:00.000Z",
-  "tema": "Geopolítica y conflictos",
-  "imagen": "kremlin"
- },
- {
-  "titulo": "El mayor desastre ambiental de Chile en el río que atraviesa Santiago desata la alarma por el consumo de agua y hortalizas",
-  "url": "https://elpais.com/chile/2026-12-24/el-mayor-desastre-ambiental-de-chile-en-el-rio-que-atraviesa-santiago-desata-la-alarma-por-el-consumo-de-agua-y-hortalizas.html",
-  "medio": "El País",
-  "fecha": "2026-12-24T09:30:00.000Z",
-  "tema": "Chile",
-  "imagen": "santiago"
- },
- {
-  "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
-  "url": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go",
-  "medio": "BBC News Mundo",
-  "fecha": "2026-12-24T04:43:24.000Z",
-  "tema": "Política",
-  "imagen": "londres"
  }
 ]
