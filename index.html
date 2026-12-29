@@ -156,12 +156,12 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .hero .lg{width:100%;margin:0}.hero .lg::before{background:light-dark(#fff,#4cbb17)}.hero .lg::after{background:#fff}
 .sello{width:100%;max-width:680px;margin:0 0 24px;padding:clamp(18px,2.4vw,34px) clamp(16px,2vw,30px);border-radius:18px;background:light-dark(#0572ff,transparent)}
 @media(max-width:860px){.sello{margin:0 auto 20px}#lema{text-align:center}}
-#lema{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:14px 0 12px;color:light-dark(#22333b,#e6eef1);max-width:30ch}
+#lema span{display:block}#lema span:first-child{font-size:1.4em}#lema{font-size:clamp(18px,2vw,27px);line-height:1.3;font-weight:700;margin:20px 0 16px;color:light-dark(#0a2463,#e6eef1);text-align:center;text-wrap:balance}
 .hero p.intro{font-family:var(--serif);font-size:17px;color:light-dark(#3d4e56,#c9d6db);max-width:52ch;margin:0 0 24px}
 .acciones{display:flex;flex-wrap:wrap;gap:10px}
 .acciones .b1{background:var(--acento);color:var(--tinta-acento)}.acciones .b2{background:light-dark(#fff,#ffffff1a);color:var(--tx);border:1px solid light-dark(#9fb0b8,#ffffff40)}
 .temas{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
-.temas li{font-size:14px;padding:6px 12px;border-radius:999px;background:light-dark(#e6ecf7,#ffffff14);color:light-dark(#22333b,#e6eef1)}
+.temas a{display:flex;align-items:center;min-height:36px;font-size:14px;padding:0 13px;border-radius:999px;background:light-dark(#e6ecf7,#ffffff14);color:light-dark(#22333b,#e6eef1);text-decoration:none}.temas a:hover{background:var(--acento);color:var(--tinta-acento)}
 .portada{display:block;width:100%;padding:0;text-align:left;background:light-dark(#fff,#101b22);color:var(--tx)!important;border:1px solid light-dark(#cbd6da,#ffffff26);border-radius:18px;overflow:hidden;cursor:pointer}
 .portada:hover{border-color:var(--acento)}
 .portada .foto img{aspect-ratio:16/9}
@@ -201,6 +201,8 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 .sello i,.sello canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .sello i{background:light-dark(#d6e6ff,#39ff14);opacity:.42;-webkit-mask:url(marca/matrix-360.svg) center/cover no-repeat;mask:url(marca/matrix-360.svg) center/cover no-repeat}
 :root[data-theme=dark] .sello i{opacity:.5}
+/* En diurno, los 360 y las líneas quedan solo a la izquierda de una diagonal: de la «i» (abajo) al 3 (arriba) */
+:root:not([data-theme=dark]) .sello :is(i,canvas){clip-path:polygon(0 0,57.5% 0,40% 100%,0 100%)}
 @media(min-width:861px){#vinetas{margin-top:calc(10px - clamp(22px,2.6vw,34px))}}@media(min-width:861px){.hero{row-gap:14px}}@media(max-width:860px){.sello{min-height:230px}}
 #instalarNota{font-weight:700;margin:12px 0 0}
 </style>
@@ -217,7 +219,7 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
       </div>
       <p id="instalarNota" role="status" hidden></p>
       <ul class="temas" aria-label="Temas">
-        <li>Noticias y actualidad</li><li>Análisis político</li><li>Geopolítica</li><li>Análisis internacional</li><li>Estudios e indicadores</li><li>Proyectos para el desarrollo</li><li>Música</li><li>Idiomas</li>
+        <li><a href="#titulares">Noticias y actualidad</a></li><li><a href="#articulos" data-cat="Análisis político">Análisis político</a></li><li><a href="#articulos" data-cat="Geopolítica y conflictos">Geopolítica</a></li><li><a href="#articulos" data-cat="Análisis internacional">Análisis internacional</a></li><li><a href="#indic">Estudios e indicadores</a></li><li><a href="#proyectos">Proyectos para el desarrollo</a></li><li><a href="#radio" role="button" data-musica>Música</a></li><li><a href="#idiomas">Idiomas</a></li>
       </ul>
     </div>
     <div id="vinetas" hidden></div>
@@ -832,7 +834,7 @@ const fecha = d => { const [y, m, dd] = String(d).split("-").map(Number); return
 const nombre = S.nombre || "Espacio 360";
 $$("[data-nombre]").forEach(e => e.textContent = nombre);
 document.title = nombre;
-$("#lema").textContent = S.lema || "";
+$("#lema").innerHTML = (S.lema || "").split(/(?<=\.)\s+/).map(f => `<span>${esc(f)}</span>`).join(" ");
 $("#autor").textContent = S.autor || nombre;
 $("#autorDesc").textContent = S.autorDescripcion || "";
 $("#correo").textContent = S.correo ? "Contacto: " + S.correo : "";
@@ -881,10 +883,12 @@ $("#tNext").addEventListener("click", () => mover(1));
 $("#temasTit").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; temaT = b.dataset.t; titulares(); tira.scrollLeft = 0; });
 tira.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); mover(1); } if (e.key === "ArrowLeft") { e.preventDefault(); mover(-1); } });
 titulares();
+// Los titulares salen de la página a los 5 días. Si quedan menos de 6, se mantienen los más nuevos para que no quede vacía.
+const DIAS_TITULAR = 5, vigentes = l => { const v = l.filter(n => Date.now() - Date.parse(n.fecha) < DIAS_TITULAR * 864e5); return v.length < 6 ? l.slice(0, 6) : v; };
 const traer = u => fetch(u, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
 Promise.all([traer("noticias.json"), AUTO ? traer("noticias-auto.json") : null]).then(([mias, auto]) => {
   const ok = l => Array.isArray(l) ? l.filter(n => n && n.titulo && n.url) : [];
-  const a = ok(mias).map(n => ({ ...n, autor: true })).sort((x, y) => String(y.fecha).localeCompare(String(x.fecha))).slice(0, 40), ya = new Set(a.map(n => n.url));
+  const a = vigentes(ok(mias).map(n => ({ ...n, autor: true })).sort((x, y) => String(y.fecha).localeCompare(String(x.fecha)))).slice(0, 40), ya = new Set(a.map(n => n.url));
   TIT = [...a, ...ok(auto && auto.noticias).filter(n => !ya.has(n.url))];
   actT = (auto && auto.actualizado) || "";
   titulares();
@@ -925,6 +929,12 @@ function grid() {
   if (u) { c.dataset.id = u.id; c.href = `articulos/${u.id}.html`; c.innerHTML = `${figura(u)}<span class="tx"><span class="cat">Lo último · ${esc(u.cat)}</span><h2>${esc(u.titulo)}</h2><p>${esc(u.resumen)}</p></span>`; }
 }
 $("#chips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.c === filtro) return; filtro = b.dataset.c; deTema = null; chips(); grid(); });
+// Pestañas de la portada: abren los artículos de esa categoría, o la música
+$(".temas").addEventListener("click", e => {
+  const a = e.target.closest("a"); if (!a) return;
+  if (a.dataset.cat) { filtro = a.dataset.cat; deTema = null; chips(); grid(); const b = $('#chips [aria-pressed="true"]'); setTimeout(() => { if (b) $("#chips").scrollLeft = b.offsetLeft - $("#chips").offsetLeft - 20; }, 50); }
+  if ("musica" in a.dataset) { e.preventDefault(); e.stopPropagation(); if ($("#btnRadio").getAttribute("aria-expanded") !== "true") $("#btnRadio").click(); $("#btnRadio").focus(); }
+});
 window.verTema = t => { filtro = t; deTema = (S.temasCategorias || {})[t] || [t]; chips(); grid(); $("#chips").scrollLeft = 0; (window.abrirVista || (id => { location.hash = id; }))("articulos"); };
 const lector = $("#lector");
 function leer(id) {
