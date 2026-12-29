@@ -1,0 +1,72 @@
+# Titulares para aprobar en GitHub, sin usar Claude.
+# Cada mañana abre un aviso (issue) con casillas; al marcar «PUBLICAR LOS MARCADOS», los publica.
+name: Titulares para aprobar
+
+on:
+  workflow_run:
+    workflows: ["Actualizar y publicar"]
+    types: [completed]
+  issues:
+    types: [edited]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: titulares
+  cancel-in-progress: false
+
+jobs:
+  proponer:
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.event == 'schedule')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - id: t
+        run: node titulares.mjs proponer
+        env:
+          CUERPO: ${{ runner.temp }}/cuerpo.md
+      - if: steps.t.outputs.hay == 'si'
+        run: |
+          gh label create titulares --color 0572ff --description "Titulares para aprobar" 2>/dev/null || true
+          for n in $(gh issue list --label titulares --state open --json number --jq '.[].number'); do gh issue close "$n" --reason "not planned"; done
+          gh issue create --title "Titulares para aprobar: $(TZ=America/Santiago date +%d-%m-%Y)" --label titulares --assignee "$GITHUB_REPOSITORY_OWNER" --body-file "$RUNNER_TEMP/cuerpo.md"
+
+  publicar:
+    # Solo vale la marca del dueño del sitio, en un aviso creado por el robot
+    if: github.event_name == 'issues' && github.event.sender.login == github.repository_owner && github.event.issue.user.login == 'github-actions[bot]' && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NUMERO: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - id: t
+        run: node titulares.mjs publicar
+      - if: steps.t.outputs.publicados > 0
+        run: |
+          git config user.name "Robot Espacio 360"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Publica los titulares aprobados en GitHub"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run actualizar.yml --ref main
+      - if: steps.t.outputs.marcados > 0
+        env:
+          CUANTOS: ${{ steps.t.outputs.publicados }}
+        run: gh issue close "$NUMERO" --comment "Listo. Titulares nuevos publicados, $CUANTOS. Se ven en el sitio en unos minutos."

@@ -18,6 +18,7 @@ Portal de José San Martín Bustos: noticias, análisis político e internaciona
 | `marca/` | Logo e íconos |
 | `img/pedidos.json` | Lista de fotos libres de Wikimedia Commons: nombre del archivo, descripción y temas |
 | `img/banco.json`, `img/*.jpg` | Fotos ya descargadas, con autor y licencia. No editar: lo escribe el robot |
+| `titulares.mjs`, `.github/workflows/titulares.yml` | Cada mañana abre un aviso (issue) con titulares para marcar y publica los elegidos, sin usar Claude |
 | `imagenes.mjs` | Descarga las fotos nuevas de `img/pedidos.json` y revisa que su licencia sea libre |
 | `paginas.mjs`, `pagina.css` | Crea una página propia por artículo y por país, el mapa del sitio para Google, el RSS y «Acerca de» |
 | `avisar.mjs` | Avisa a los buscadores cuando hay páginas nuevas |
