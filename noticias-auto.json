@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-29T16:29:13.308Z",
+ "actualizado": "2026-12-29T16:43:02.440Z",
  "noticias": [
+  {
+   "titulo": "Fijan fecha para el debate de investidura presidencial en España",
+   "url": "https://actualidad-rt.com/actualidad/645250-fijar-fecha-debate-investidura-presidencial-espana",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T16:41:49.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Rusia condena categóricamente la agresión absolutamente ilegal de EE.UU. contra Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645285-rusia-condena-categoricamente-agresion-absolutamente",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T16:31:56.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Díaz-Canel revela detalles de su conversación con Putin",
+   "url": "https://actualidad-rt.com/actualidad/645289-diaz-canel-revela-detalles-conversacion-putin",
+   "medio": "RT en Español",
+   "fecha": "2026-12-29T16:29:12.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
   {
    "titulo": "España: Alberto Núñez Feijóo recibe el encargo de formar gobierno",
    "url": "https://www.dw.com/es/espa%C3%B1a-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-recibe-el-encargo-de-formar-gobierno/a-80316509",
@@ -107,20 +128,6 @@
    "medio": "El País",
    "fecha": "2026-12-29T15:00:00.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "¿'Amenaza directa' o drones inofensivos?: desmontan el pretexto de Trump para atacar Cuba",
-   "url": "https://actualidad-rt.com/actualidad/645233-amenaza-directa-drones-inofensivos-pretexto-trump-cuba",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T14:56:20.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Los estadounidenses condenan el ataque contra Cuba más que el inicio de la guerra contra Irán",
-   "url": "https://actualidad-rt.com/actualidad/645254-estadounidenses-condenan-ataques-eeuu-cuba",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T14:47:37.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Francia: el mito del presidente todopoderoso",
@@ -556,13 +563,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-28T11:45:45.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
-   "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-28T11:31:27.000Z",
-   "tema": "Internacional"
   }
  ]
 }
