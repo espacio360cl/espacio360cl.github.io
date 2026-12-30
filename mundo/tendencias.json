@@ -353,5 +353,37 @@
     "url": "https://www.abc.com.py/negocios/2026/12/05/paraguay-entre-vender-energia-y-exportar-capacidad-de-computo/"
    }
   ]
+ },
+ "KR": {
+  "titulo": "Corea del Sur: los chips la hacen crecer cerca de 4 %, y ese es también su riesgo",
+  "fecha": "2026-12-30",
+  "imagen": "seul",
+  "resumen": "El Banco de Corea calcula que el país creció 3,9 % en 2026 y espera 4,1 % para 2027. El gobierno es algo más prudente y proyecta 3,9 %. El motor son los chips que pide la inteligencia artificial. El problema es que casi todo depende de ellos.",
+  "sectores": [
+   {
+    "d": "La Cámara de Comercio e Industria de Corea espera que las ventas de chips al exterior suban 28,8 % en 2027 y lleguen a un récord de 670.000 millones de dólares. El instituto de estudios industriales KIET calcula que serán la mitad de todo lo que el país exporta. En 2025 eran cerca de una cuarta parte. Lo informa Aju Press.",
+    "t": "Chips"
+   },
+   {
+    "d": "El instituto de estudios económicos KDI prevé que esta inversión crezca 8,1 % en 2027, según The Korea Herald. El gobierno calcula 7 %, según Aju Press.",
+    "t": "Máquinas e instalaciones"
+   },
+   {
+    "d": "KDI espera que suba 2,4 % en 2027, después de 1,8 % en 2026. Es una mejora, pero mucho más lenta que la de los chips.",
+    "t": "Consumo de las familias"
+   }
+  ],
+  "ciencia": "El gobierno quiere que el crecimiento no dependa solo de los chips de hoy. Según Aju Press, su plan incluye cuatro polos de fabricación de semiconductores y una computadora cuántica nacional para 2029. Para 2035 apunta a un reactor nuclear pequeño y a aparatos que conecten el cerebro con computadoras, desarrollados en el país. Son metas oficiales, todavía no resultados. El viceministro de Economía, Kang Gil-yong, también mencionó las baterías y las industrias verdes como caminos para diversificar, según The Korea Herald.",
+  "riesgos": "El propio viceministro Kang advirtió de una dependencia excesiva de los chips y la inteligencia artificial. Dos empresas de chips concentran cerca de 68 % de las ganancias operativas de las compañías de la bolsa principal, según The Korea Herald. Kang dijo que la gran duda es si las inversiones en inteligencia artificial terminarán dando ganancias. El resto de la economía avanza menos: la Cámara de Comercio ve un 2027 difícil para los autos, el acero, la petroquímica y la construcción. También pesan los intereses. El Banco de Corea subió su tasa tres veces en 2026, hasta 3,25 %. Y entre los hogares más vulnerables, la morosidad ya supera el 10 %.",
+  "fuentes": [
+   {
+    "t": "The Korea Herald: el auge de los chips y los riesgos de fondo (10 dic 2026, en inglés)",
+    "url": "https://www.koreaherald.com/article/10965731"
+   },
+   {
+    "t": "Aju Press: perspectivas de la economía coreana para 2027 (29 dic 2026, en inglés)",
+    "url": "https://www.ajupress.com/view/20261229162026479"
+   }
+  ]
  }
 }

@@ -1,5 +1,42 @@
 [
   {
+    "id": "monte-verde-puerto-montt-cuantos-anos-tiene",
+    "imagen": "laboratorio",
+    "cat": "Arqueología",
+    "tambien": [
+      "Historia",
+      "Chile"
+    ],
+    "fecha": "2026-12-30",
+    "titulo": "¿Cuántos años tiene Monte Verde? El debate por el sitio arqueológico de Puerto Montt",
+    "resumen": "Durante décadas se dijo que Monte Verde tenía 14.500 años. En marzo, un estudio en la revista Science propuso que sería mucho más joven. Otros científicos respondieron que la fecha original sigue firme. Aquí están los argumentos de cada lado.",
+    "cuerpo": [
+      "Monte Verde está a 28 kilómetros al suroeste de Puerto Montt, en la Región de Los Lagos. Según El PUClítico, lo descubrieron a fines de los años setenta el arqueólogo estadounidense Tom Dillehay y el geólogo Mario Pino. Se le calculan unos 14.500 años. Por eso, recuerda BioBioChile, fue considerado durante décadas el asentamiento humano más antiguo de América. Allí aparecieron huellas humanas, fogones, herramientas, estacas de madera y algas, según el Diario de Puerto Montt.",
+      "La duda llegó el 19 de marzo de 2026. La revista Science publicó un estudio encabezado por Todd Surovell, de la Universidad de Wyoming. Participaron investigadores de la Universidad Católica de Chile, como César Méndez, Claudio Latorre y Juan Luis García. Su propuesta es que el sitio sería hasta 7.000 años más joven. No dicen que las fechas estén mal medidas. Dicen que los restos antiguos habrían sido arrastrados por el agua hasta una capa más nueva. Además, según el Diario de Puerto Montt, describen una ceniza volcánica de unos 11.000 años debajo del nivel arqueológico. Si está debajo, lo que hay encima tendría que ser más reciente.",
+      "El equipo de Monte Verde lo rechaza. Dillehay dijo a El PUClítico que hay ocho capas intactas y más de 80 pruebas de laboratorio, sin señales de arrastre. Pino agregó que fecharon restos de plantas anuales y evitaron la madera. En mayo, El Calbucano informó de tres cartas científicas de respuesta. Dos eran de investigadores ajenos al proyecto, Michael Waters y David Meltzer. Waters cuestiona que esa ceniza esté bien identificada. En agosto, según el Diario de Puerto Montt, se conocieron dos estudios más, en la revista PaleoAmerica. Uno es de geólogos de Estados Unidos sin vínculo con el equipo. Calculan que la superficie del lugar tiene entre 14.300 y 18.000 años.",
+      "Los autores del estudio mantienen su postura en las notas que revisamos. A la crítica de que no estudiaron el sitio mismo, Méndez respondió, según BioBioChile, que sí trabajaron dentro de su polígono. A El PUClítico le dijo que para él la discusión nunca estuvo cerrada, y pidió una evaluación independiente. El debate subió de tono, con acusaciones de Dillehay al equipo chileno. Méndez prefirió no contestarlas y dijo que las descalificaciones no le hacen bien a la ciencia. Pino anunció una excavación pública para el 27 de septiembre. Las notas que leímos son anteriores y no cuentan qué pasó.",
+      "¿Qué significa todo esto? Esta parte es interpretación nuestra. En las notas que revisamos hay más respuestas a favor de los 14.500 años que en contra. Pero la ciencia no se decide contando artículos, sino con pruebas que otros puedan revisar. Para Chile importa mucho, porque Monte Verde es una pieza central para saber cuándo llegaron las primeras personas a América. Y no es la única pista. Según El Calbucano, Meltzer recuerda que la genética también apunta a una llegada temprana: los pueblos del norte y del sur del continente se habrían separado hace unos 15.700 años."
+    ],
+    "fuentes": [
+      {
+        "t": "BioBioChile: el estudio que cuestiona la antigüedad de Monte Verde (20 mar 2026)",
+        "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/03/20/polemico-estudio-que-desacredita-la-antiguedad-de-monte-verde-causa-conmocion-exigen-rigor-cientifico.shtml"
+      },
+      {
+        "t": "El Calbucano: tres cartas científicas de respuesta (9 may 2026)",
+        "url": "https://www.elcalbucano.cl/2026/05/monte-verde-mantiene-su-antiguedad-de-14-500-anos-tras-respuestas-cientificas-internacionales/"
+      },
+      {
+        "t": "El PUClítico: Monte Verde en disputa (21 ago 2026)",
+        "url": "https://elpuclitico.cl/index.php/2026/08/21/monte-verde-en-disputa-que-tan-antiguo-es-realmente/"
+      },
+      {
+        "t": "Diario de Puerto Montt: dos estudios reafirman los 14.500 años (26 ago 2026)",
+        "url": "https://www.diariodepuertomontt.cl/noticia/actualidad/2026/08/estudios-reafirman-14500-anos-monte-verde"
+      }
+    ]
+  },
+  {
     "id": "jueces-removidos-licencia-medica-corte-suprema",
     "imagen": "santiago",
     "cat": "Análisis político",
