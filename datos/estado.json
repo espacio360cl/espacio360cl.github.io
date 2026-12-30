@@ -1,23 +1,17 @@
 {
- "revisado": "2026-12-30T12:20:09.565Z",
+ "revisado": "2026-12-30T17:16:10.986Z",
  "fuentes": [
+  {
+   "medio": "France 24",
+   "url": "https://www.france24.com/es/rss",
+   "ok": false,
+   "error": "HTTP 403"
+  },
   {
    "medio": "DW Español",
    "url": "https://rss.dw.com/xml/rss-sp-all",
    "ok": true,
    "titulares": 16
-  },
-  {
-   "medio": "France 24",
-   "url": "https://www.france24.com/es/rss",
-   "ok": true,
-   "titulares": 24
-  },
-  {
-   "medio": "BBC News Mundo",
-   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "ok": true,
-   "titulares": 33
   },
   {
    "medio": "El País",
@@ -44,6 +38,12 @@
    "titulares": 39
   },
   {
+   "medio": "BBC News Mundo",
+   "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+   "ok": true,
+   "titulares": 34
+  },
+  {
    "medio": "Diario Talca",
    "url": "https://diariotalca.cl/feed/",
    "ok": true,
@@ -65,13 +65,13 @@
    "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
    "ok": true,
-   "titulares": 116
+   "titulares": 120
   },
   {
    "medio": "RT en Español",
    "url": "https://actualidad-rt.com/feeds/all.rss",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "titulares": 10
   }
  ]
 }

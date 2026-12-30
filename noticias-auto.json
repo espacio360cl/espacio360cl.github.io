@@ -1,6 +1,223 @@
 {
- "actualizado": "2026-12-30T12:20:09.564Z",
+ "actualizado": "2026-12-30T17:16:10.985Z",
  "noticias": [
+  {
+   "titulo": "Venezuela regulariza compromisos con la CAF y se declara lista para \"nuevos desembolsos en 2027\"",
+   "url": "https://actualidad-rt.com/actualidad/645463-venezuela-regularizar-compromisos-caf-declarar-lista",
+   "medio": "RT en Español",
+   "fecha": "2026-12-30T17:15:01.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
+   "url": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T17:09:42.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Sheinbaum: Quien dice que no se debe enviar ayuda humanitaria a Cuba, no tiene corazón",
+   "url": "https://actualidad-rt.com/actualidad/645450-sheinbaum-insistir-combustible-cuba-razones-humanitarias",
+   "medio": "RT en Español",
+   "fecha": "2026-12-30T17:03:39.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Dos ataques con drones del ELN dejan tres soldados muertos en Antioquia y el Catatumbo",
+   "url": "https://elpais.com/america-colombia/2026-12-30/dos-ataques-con-drones-del-eln-dejan-tres-soldados-muertos-en-antioquia-y-el-catatumbo.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T16:59:41.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Ministro del Trabajo y Delegado Prieto destacan descenso del desempleo en el Maule",
+   "url": "https://diariotalca.cl/ministro-del-trabajo-y-delegado-prieto-destacan-descenso-del-desempleo-en-el-maule/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-30T16:59:12.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Kering, propietario de Gucci, paga en Bolsa los comentarios despectivos de Luca de Meo sobre los clientes más ricos",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/kering-propietario-de-gucci-cae-en-bolsa-tras-los-comentarios-despectivos-de-luca-de-meo-sobre-los-clientes-mas-ricos.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T16:56:53.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Se burlan del padre de Pete Hegseth por defender el ataque de Trump contra Cuba",
+   "url": "https://actualidad-rt.com/actualidad/645448-burlar-padre-pete-hegseth-defender",
+   "medio": "RT en Español",
+   "fecha": "2026-12-30T16:53:03.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo",
+   "url": "https://www.bbc.com/mundo/articles/cv0ll0w960wno",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-30T16:51:35.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Exrepública soviética introduce la castración química para abusadores de niños",
+   "url": "https://actualidad-rt.com/actualidad/645436-republica-castracion-abusadores-menores",
+   "medio": "RT en Español",
+   "fecha": "2026-12-30T16:45:10.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "Irán afirma que Israel estuvo detrás del asesinato de dos científicos",
+   "url": "https://www.dw.com/es/ir%C3%A1n-afirma-que-israel-estuvo-detr%C3%A1s-del-asesinato-de-dos-cient%C3%ADficos/a-80322882",
+   "medio": "DW Español",
+   "fecha": "2026-12-30T16:33:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "\"Nuevas victorias por la patria\": el firme mensaje de Año Nuevo del jefe de Defensa de Rusia a los militares",
+   "url": "https://actualidad-rt.com/actualidad/645459-tropas-rusia-logros-victorias-ministro",
+   "medio": "RT en Español",
+   "fecha": "2026-12-30T16:32:50.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Balazos y una cabeza de cerdo: condenado en Argentina el instigador de las amenazas contra Ángel Di María",
+   "url": "https://elpais.com/argentina/2026-12-30/balazos-y-una-cabeza-de-cerdo-condenado-en-argentina-el-instigador-de-las-amenazas-contra-angel-di-maria.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T16:19:23.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "¿Tomar café y té prolonga la vida?: qué dice un sorprendente estudio",
+   "url": "https://actualidad-rt.com/actualidad/645446-revelan-efecto-inesperado-consumo-regular",
+   "medio": "RT en Español",
+   "fecha": "2026-12-30T15:58:49.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "El fenómeno climático que deja a más de 20.000 familias desplazadas en Nochevieja",
+   "url": "https://actualidad-rt.com/actualidad/645457-fenomeno-climatico-dejar-familias-desplazadas-nochevieja",
+   "medio": "RT en Español",
+   "fecha": "2026-12-30T15:56:16.000Z",
+   "tema": "Medio ambiente"
+  },
+  {
+   "titulo": "Videoanálisis | Cuba: la brecha generacional que divide al exilio cubano en Miami",
+   "url": "https://elpais.com/us/2026-12-30/videoanalisis-cuba-la-brecha-generacional-que-divide-al-exilio-cubano-en-miami.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T15:55:51.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "¿Un bloque contra el Escudo de las Américas? Sheinbaum responde",
+   "url": "https://actualidad-rt.com/actualidad/645455-bloque-escudo-americas-sheinbaum-responde",
+   "medio": "RT en Español",
+   "fecha": "2026-12-30T15:54:08.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "¿Cómo han cambiado Bulgaria y Rumania tras 20 años en la UE?",
+   "url": "https://www.dw.com/es/%C2%BFc%C3%B3mo-han-cambiado-bulgaria-y-rumania-tras-20-a%C3%B1os-en-la-ue/a-80322132",
+   "medio": "DW Español",
+   "fecha": "2026-12-30T15:43:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Trump habló con Putin y parece querer terminar la guerra en Ucrania",
+   "url": "https://www.dw.com/es/trump-habl%C3%B3-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514",
+   "medio": "DW Español",
+   "fecha": "2026-12-30T15:39:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Díaz-Canel asegura que Cuba no va “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+   "url": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T15:30:36.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Nuevos trenes del ramal Talca–Constitución entrarían en servicio en cinco meses tras incidentes de 2026",
+   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/30/nuevos-trenes-del-ramal-talca-constitucion-entrarian-en-servicio-en-cinco-meses-tras-incidentes-de-2026/",
+   "medio": "VLN Radio",
+   "fecha": "2026-12-30T15:03:30.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Liberia en imágenes: la pobreza que deja a las familias sin arroz, atención médica ni escuela",
+   "url": "https://elpais.com/planeta-futuro/2026-12-30/liberia-en-imagenes-la-pobreza-que-deja-a-las-familias-sin-arroz-atencion-medica-ni-escuela.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T15:00:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "León XIV pide diálogo entre Cuba y EE. UU. tras el ataque de Trump",
+   "url": "https://www.dw.com/es/le%C3%B3n-xiv-pide-di%C3%A1logo-entre-cuba-y-ee-uu-tras-el-ataque-de-trump/a-80322067",
+   "medio": "DW Español",
+   "fecha": "2026-12-30T14:43:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "‘La bola negra’ supera a ‘Lo imposible’ como segunda película española más taquillera de la historia",
+   "url": "https://elpais.com/cultura/cine/2026-12-30/la-bola-negra-supera-a-lo-imposible-como-segunda-pelicula-espanola-mas-taquillera-de-la-historia.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T14:31:57.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "El desempleo en Chile baja al 9,7% en el trimestre de septiembre-noviembre, pero las mujeres siguen sobre el 10%",
+   "url": "https://elpais.com/chile/2026-12-30/el-desempleo-en-chile-baja-al-97-en-el-trimestre-de-septiembre-noviembre-pero-las-mujeres-siguen-sobre-el-10.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T14:18:11.000Z",
+   "tema": "Chile"
+  },
+  {
+   "titulo": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
+   "url": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T13:42:12.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos",
+   "url": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120",
+   "medio": "DW Español",
+   "fecha": "2026-12-30T13:35:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "\"La muerte es para todos, pero no para morir de esa manera\": BBC Mundo en San Vicente, una de las localidades de Ecuador más afectadas por el fenómeno de El Niño",
+   "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-30T13:26:31.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Al menos 16 muertos en un intercambio de ataques rusos y ucranios horas antes del inicio de la tregua",
+   "url": "https://elpais.com/internacional/2026-12-30/varios-muertos-en-un-intercambio-de-ataques-rusos-y-ucranios-horas-antes-del-inicio-de-la-tregua.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T13:05:42.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "La fiscalía de Alemania apunta a un feminicidio como posible causa del derrumbe de un edificio que dejó ocho muertos",
+   "url": "https://elpais.com/internacional/2026-12-30/la-fiscalia-de-alemania-apunta-a-un-feminicidio-como-posible-causa-del-derrumbe-de-un-edificio-que-dejo-ocho-muertos.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T13:00:48.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Una televisión cubana muestra cómo quedó el interior de uno de los edificios atacados por Estados Unidos",
+   "url": "https://elpais.com/internacional/2026-12-30/una-television-cubana-muestra-como-quedo-el-interior-de-uno-de-los-edificios-atacados-por-estados-unidos.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T12:59:26.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Tasa de desocupación regional presentó un importante descenso con un 10,2%",
+   "url": "https://diariotalca.cl/tasa-de-desocupacion-regional-presento-un-importante-descenso-con-un-102/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-30T12:29:14.000Z",
+   "tema": "Maule"
+  },
   {
    "titulo": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
    "url": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o",
@@ -16,13 +233,6 @@
    "tema": "Chile"
   },
   {
-   "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
-   "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T11:45:46.000Z",
-   "tema": "Tecnología"
-  },
-  {
    "titulo": "Google confirma el robo de dos modelos de inteligencia artificial",
    "url": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880",
    "medio": "DW Español",
@@ -30,94 +240,10 @@
    "tema": "Tecnología"
   },
   {
-   "titulo": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
-   "url": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T10:47:20.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada",
-   "url": "https://elpais.com/internacional/2026-12-30/el-papa-leon-xiv-pide-a-estados-unidos-y-cuba-que-inicien-un-dialogo-constructivo-para-evitar-una-escalada.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T10:46:26.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Turquía comunica a Estados Unidos que los misiles rusos S-400 ya han salido de su territorio",
-   "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T10:43:15.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
-   "url": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Trump necesita una victoria; el régimen cubano, sobrevivir",
-   "url": "https://elpais.com/america/2026-12-30/trump-necesita-una-victoria-el-regimen-cubano-sobrevivir.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "“Un ataque dirigido a Washington”: Trump reafirma su autoridad y usa Cuba como órdago a los demócratas",
-   "url": "https://elpais.com/america/2026-12-30/un-ataque-dirigido-a-washington-trump-reafirma-su-autoridad-y-usa-cuba-como-ordago-a-los-democratas.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Roberto Veiga, sobre una propuesta de transición tras el ataque a Cuba: “Hay potencial social suficiente para asumir la reconstrucción”",
-   "url": "https://elpais.com/us/2026-12-30/roberto-veiga-sobre-una-propuesta-de-transicion-tras-el-ataque-a-cuba-hay-potencial-social-suficiente-para-asumir-la-reconstruccion.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Pablo Camus, historiador: “Es doloroso que el saneamiento del río Mapocho se haya tirado por la borda de un momento a otro”",
-   "url": "https://elpais.com/chile/2026-12-30/pablo-camus-historiador-es-doloroso-que-el-saneamiento-del-rio-mapocho-se-haya-tirado-por-la-borda-de-un-momento-a-otro.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T09:30:00.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "Cuando la política retrocede, la ciudadanía avanza",
-   "url": "https://elpais.com/chile/2026-12-30/cuando-la-politica-retrocede-la-ciudadania-avanza.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T09:30:00.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "Las comunas donde se pueden ver los fuegos artificiales en el Año Nuevo 2027 en Chile",
-   "url": "https://elpais.com/chile/2026-12-30/las-comunas-donde-se-pueden-ver-los-fuegos-artificiales-en-el-ano-nuevo-2027-en-chile.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T09:30:00.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "Las mejores imágenes de 2026 en América",
-   "url": "https://elpais.com/america/2026-12-30/las-mejores-imagenes-de-2026-en-america.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "La vice de Milei critica al Gobierno y abre la puerta a una candidatura en 2027",
-   "url": "https://elpais.com/argentina/2026-12-30/la-vice-de-milei-critica-al-gobierno-y-abre-la-puerta-a-una-candidatura-en-2027.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T09:30:00.000Z",
-   "tema": "Política"
-  },
-  {
    "titulo": "Alertan por temperatura récord de 36 grados en el Maule en la previa de Año Nuevo",
    "url": "https://diariotalca.cl/alertan-por-temperatura-record-de-36-grados-en-el-maule-en-la-previa-de-ano-nuevo/",
    "medio": "Diario Talca",
-   "fecha": "2026-12-30T09:05:28.000Z",
+   "fecha": "2026-12-30T09:10:28.000Z",
    "tema": "Maule"
   },
   {
@@ -167,13 +293,6 @@
    "url": "https://diariotalca.cl/la-emergencia-no-admite-silencios-ni-pautas-por-pilar-valdebenito/",
    "medio": "Diario Talca",
    "fecha": "2026-12-30T09:00:13.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Carabineros Maule cuenta con nuevos vehículos y más personal para reforzar seguridad publica",
-   "url": "https://diariotalca.cl/carabineros-maule-cuenta-con-nuevos-vehiculos-y-mas-personal-para-reforzar-seguridad-publica/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-30T09:00:01.000Z",
    "tema": "Maule"
   },
   {
@@ -247,13 +366,6 @@
    "tema": "Medio ambiente"
   },
   {
-   "titulo": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
-   "url": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-a%C3%B1o-nuevo/a-80317754",
-   "medio": "DW Español",
-   "fecha": "2026-12-30T00:12:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "España: el rey Felipe VI encarga a Feijóo formar Gobierno tras las elecciones",
    "url": "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
    "medio": "France 24",
@@ -324,34 +436,6 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Dos grandes aerolíneas anuncian cuándo reanudarán sus vuelos a La Habana",
-   "url": "https://actualidad-rt.com/actualidad/645302-aerolineas-anunciar-cuando-reanudar-vuelos-cuba",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T20:24:38.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El caso del exjefe de Gabinete de Milei da un nuevo giro: ¿qué le espera ahora?",
-   "url": "https://actualidad-rt.com/actualidad/645314-prohiben-salir-argentina-exjefe-gabinete",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T20:15:13.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "\"Águila no caza moscas\": La contundente respuesta de Cuba a Colombia en la ONU",
-   "url": "https://actualidad-rt.com/actualidad/645297-aguila-cazar-moscas-respuesta-cuba-colombia",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T20:07:16.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Fuertes críticas en la ONU al ataque de Estados Unidos contra Cuba",
-   "url": "https://www.dw.com/es/fuertes-cr%C3%ADticas-en-la-onu-al-ataque-de-estados-unidos-contra-cuba/a-80317445",
-   "medio": "DW Español",
-   "fecha": "2026-12-29T20:07:00.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
    "medio": "France 24",
@@ -364,76 +448,6 @@
    "medio": "France 24",
    "fecha": "2026-12-29T19:49:50.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Internet en colegios y hospitales: Starlink extiende sus tentáculos en un país sudamericano",
-   "url": "https://actualidad-rt.com/actualidad/645296-internet-colegios-hospitales-starlink-extender-tentaculos",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T19:48:33.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "VIDEOS: Cubanos se movilizan en varias provincias en rechazo a la agresión militar de EE.UU.",
-   "url": "https://actualidad-rt.com/actualidad/645310-cubanos-movilizan-provincias-rechazo-agresion-eeuu",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T19:44:09.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Las 10 mayores economías consolidadas de Latinoamérica al cierre de 2026",
-   "url": "https://actualidad-rt.com/actualidad/645269-consolidados-arriba-abajo-mayores-economias-latinoamerica",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T19:38:23.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Dos muertos y 12 heridos en un ataque ucraniano contra un autobús y viviendas en Zaporozhie",
-   "url": "https://actualidad-rt.com/actualidad/645309-muertos-12-heridos-ataque-ucraniano",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T19:19:55.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Embajador de Cuba ante la ONU desmonta en conversación con RT los pretextos de EE.UU. para atacar la isla",
-   "url": "https://actualidad-rt.com/actualidad/645305-cuba-embajador-onu-entrevista",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T19:13:58.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Dos hombres entran al mar y mueren súbitamente con minutos de diferencia",
-   "url": "https://actualidad-rt.com/actualidad/645282-hombres-entrar-playa-morir-subitamente",
-   "medio": "RT en Español",
-   "fecha": "2026-12-29T19:11:45.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "TAG y peajes subirán 4,8% a partir del 1 de enero: ¿por qué algunas autopistas tendrán rebajas?",
-   "url": "https://diariotalca.cl/tag-y-peajes-subiran-48-a-partir-del-1-de-enero-por-que-algunas-autopistas-tendran-rebajas/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-29T18:53:00.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Ucrania: bombardeos rusos dejan al menos cuatro muertos en Zaporiyia",
-   "url": "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097",
-   "medio": "DW Español",
-   "fecha": "2026-12-29T18:02:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Tanto Rusia como China muestran su apoyo a Cuba",
-   "url": "https://www.dw.com/es/tanto-rusia-como-china-muestran-su-apoyo-a-cuba/a-80317028",
-   "medio": "DW Español",
-   "fecha": "2026-12-29T17:49:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "DW verifica: circulan videos engañosos sobre el ataque a Cuba",
-   "url": "https://www.dw.com/es/dw-verifica-circulan-videos-enga%C3%B1osos-sobre-el-ataque-a-cuba/a-80316371",
-   "medio": "DW Español",
-   "fecha": "2026-12-29T17:37:00.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Los momentos más tensos de la turbulenta relación entre EE.UU. y Cuba",
@@ -544,25 +558,11 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar contra la isla",
-   "url": "https://www.bbc.com/mundo/watch/cv988380jre2o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-28T20:34:59.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Berlín pone en duda la legalidad del ataque de Trump contra Cuba",
    "url": "https://www.dw.com/es/berl%C3%ADn-pone-en-duda-la-legalidad-del-ataque-de-trump-contra-cuba/a-80309521",
    "medio": "DW Español",
    "fecha": "2026-12-28T20:27:00.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "\"Llegaron los EE.UU (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
-   "url": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-28T20:20:43.000Z",
-   "tema": "Geopolítica y conflictos"
   }
  ]
 }

@@ -1,16 +1,15 @@
 {
- "actualizado": "2026-12-30T12:20:34.803Z",
+ "actualizado": "2026-12-30T17:16:12.896Z",
  "indicadores": [
   {
    "grupo": "Monedas y reajustes",
    "nombre": "Dólar observado",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 1019.27,
-   "valor_texto": "1.019,27",
-   "ultimo_periodo": "29 de diciembre de 2026",
+   "ultimo_valor": 1021.95,
+   "valor_texto": "1.021,95",
+   "ultimo_periodo": "30 de diciembre de 2026",
    "forma": [
-    1017.66,
     1025.06,
     1044.08,
     1037.91,
@@ -33,7 +32,8 @@
     1010.87,
     1017.05,
     1015.18,
-    1019.27
+    1019.27,
+    1021.95
    ]
   },
   {
@@ -41,11 +41,10 @@
    "nombre": "Euro",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 1087.22,
-   "valor_texto": "1.087,22",
-   "ultimo_periodo": "29 de diciembre de 2026",
+   "ultimo_valor": 1086.83,
+   "valor_texto": "1.086,83",
+   "ultimo_periodo": "30 de diciembre de 2026",
    "forma": [
-    1107.84,
     1124.46,
     1146.84,
     1138.56,
@@ -68,7 +67,8 @@
     1081.49,
     1085.55,
     1087.15,
-    1087.22
+    1087.22,
+    1086.83
    ]
   },
   {
@@ -76,11 +76,10 @@
    "nombre": "Yuan",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 152.52,
-   "valor_texto": "152,52",
-   "ultimo_periodo": "29 de diciembre de 2026",
+   "ultimo_valor": 153.24,
+   "valor_texto": "153,24",
+   "ultimo_periodo": "30 de diciembre de 2026",
    "forma": [
-    152.62,
     153.8,
     156.61,
     155.81,
@@ -103,7 +102,8 @@
     150.63,
     151.56,
     151.96,
-    152.52
+    152.52,
+    153.24
    ]
   },
   {
@@ -111,11 +111,10 @@
    "nombre": "Yen",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 6.27,
-   "valor_texto": "6,27",
-   "ultimo_periodo": "29 de diciembre de 2026",
+   "ultimo_valor": 6.28,
+   "valor_texto": "6,28",
+   "ultimo_periodo": "30 de diciembre de 2026",
    "forma": [
-    6.39,
     6.44,
     6.57,
     6.52,
@@ -138,7 +137,8 @@
     6.25,
     6.29,
     6.27,
-    6.27
+    6.27,
+    6.28
    ]
   },
   {
@@ -146,11 +146,10 @@
    "nombre": "UF",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 41662.42,
-   "valor_texto": "41.662,42",
-   "ultimo_periodo": "29 de diciembre de 2026",
+   "ultimo_valor": 41670.46,
+   "valor_texto": "41.670,46",
+   "ultimo_periodo": "30 de diciembre de 2026",
    "forma": [
-    41481.24,
     41488.14,
     41495.04,
     41501.94,
@@ -173,7 +172,8 @@
     41638.31,
     41646.35,
     41654.38,
-    41662.42
+    41662.42,
+    41670.46
    ]
   },
   {
@@ -218,9 +218,8 @@
    "fuente": "Cochilco",
    "ultimo_valor": 5.45,
    "valor_texto": "5,45",
-   "ultimo_periodo": "29 de diciembre de 2026",
+   "ultimo_periodo": "30 de diciembre de 2026",
    "forma": [
-    5.51,
     5.66,
     5.35,
     5.27,
@@ -243,6 +242,7 @@
     5.42,
     5.39,
     5.37,
+    5.45,
     5.45
    ]
   },
@@ -321,11 +321,10 @@
    "nombre": "Desocupación nacional",
    "unidad": "% de la fuerza de trabajo",
    "fuente": "INE",
-   "ultimo_valor": 9.98,
-   "valor_texto": "10,0",
-   "ultimo_periodo": "octubre de 2026",
+   "ultimo_valor": 9.66,
+   "valor_texto": "9,7",
+   "ultimo_periodo": "noviembre de 2026",
    "forma": [
-    8.22,
     8.08,
     8.02,
     8.38,
@@ -348,7 +347,8 @@
     9.53,
     9.64,
     9.8,
-    9.98
+    9.98,
+    9.66
    ]
   }
  ]
