@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-30T17:16:10.985Z",
+ "actualizado": "2026-12-30T17:33:19.566Z",
  "noticias": [
+  {
+   "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+   "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-30T17:30:49.000Z",
+   "tema": "Chile"
+  },
+  {
+   "titulo": "Ciberataques, robots y agentes imposibles de apagar: aterradoras predicciones para 2027 del jefe de Microsoft AI",
+   "url": "https://actualidad-rt.com/actualidad/645452-aterradoras-predicciones-jefe-microsoft-ai",
+   "medio": "RT en Español",
+   "fecha": "2026-12-30T17:25:16.000Z",
+   "tema": "Tecnología"
+  },
   {
    "titulo": "Venezuela regulariza compromisos con la CAF y se declara lista para \"nuevos desembolsos en 2027\"",
    "url": "https://actualidad-rt.com/actualidad/645463-venezuela-regularizar-compromisos-caf-declarar-lista",
@@ -79,6 +93,13 @@
    "tema": "Geopolítica y conflictos"
   },
   {
+   "titulo": "Rusia y Ucrania intercambian 700 prisioneros, mientras intensifican sus ataques antes de la tregua",
+   "url": "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
+   "medio": "France 24",
+   "fecha": "2026-12-30T16:30:12.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
    "titulo": "Balazos y una cabeza de cerdo: condenado en Argentina el instigador de las amenazas contra Ángel Di María",
    "url": "https://elpais.com/argentina/2026-12-30/balazos-y-una-cabeza-de-cerdo-condenado-en-argentina-el-instigador-de-las-amenazas-contra-angel-di-maria.html",
    "medio": "El País",
@@ -104,13 +125,6 @@
    "url": "https://elpais.com/us/2026-12-30/videoanalisis-cuba-la-brecha-generacional-que-divide-al-exilio-cubano-en-miami.html",
    "medio": "El País",
    "fecha": "2026-12-30T15:55:51.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "¿Un bloque contra el Escudo de las Américas? Sheinbaum responde",
-   "url": "https://actualidad-rt.com/actualidad/645455-bloque-escudo-americas-sheinbaum-responde",
-   "medio": "RT en Español",
-   "fecha": "2026-12-30T15:54:08.000Z",
    "tema": "Internacional"
   },
   {
@@ -149,6 +163,27 @@
    "tema": "Geopolítica y conflictos"
   },
   {
+   "titulo": "La diáspora cubana en Miami reacciona a las acciones de Trump en Cuba",
+   "url": "https://www.france24.com/es/video/20261230-la-di%C3%A1spora-cubana-en-miami-reacciona-a-las-acciones-de-trump-en-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-30T14:58:25.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Trump habla con los mandatarios del Escudo de las Américas sobre la situación en Cuba",
+   "url": "https://www.france24.com/es/video/20261230-trump-habla-con-los-mandatarios-del-escudo-de-las-am%C3%A9ricas-sobre-la-situaci%C3%B3n-en-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-30T14:54:11.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Las conclusiones de la reunión de emergencia de la ONU tras ataque estadounidense contra Cuba",
+   "url": "https://www.france24.com/es/video/20261230-las-conclusiones-de-la-reuni%C3%B3n-de-emergencia-de-la-onu-tras-ataque-estadounidense-contra-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-30T14:49:03.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
    "titulo": "León XIV pide diálogo entre Cuba y EE. UU. tras el ataque de Trump",
    "url": "https://www.dw.com/es/le%C3%B3n-xiv-pide-di%C3%A1logo-entre-cuba-y-ee-uu-tras-el-ataque-de-trump/a-80322067",
    "medio": "DW Español",
@@ -174,6 +209,13 @@
    "url": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
    "medio": "El País",
    "fecha": "2026-12-30T13:42:12.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "En directo: Díaz-Canel afirma que los drones cubanos \"nunca\" representaron una amenaza para EE. UU.",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-en-directo-trump-destaca-di%C3%A1logo-con-cuba-mientras-d%C3%ADaz-canel-niega-la-amenaza-de-los-drones",
+   "medio": "France 24",
+   "fecha": "2026-12-30T13:39:08.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -217,6 +259,13 @@
    "medio": "Diario Talca",
    "fecha": "2026-12-30T12:29:14.000Z",
    "tema": "Maule"
+  },
+  {
+   "titulo": "Un hacker roba el código de dos modelos de inteligencia artificial de Google",
+   "url": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261230-un-hacker-roba-el-c%C3%B3digo-de-dos-modelos-de-inteligencia-artificial-de-google",
+   "medio": "France 24",
+   "fecha": "2026-12-30T12:26:07.000Z",
+   "tema": "Tecnología"
   },
   {
    "titulo": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
@@ -338,7 +387,7 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "La Habana vive entre el miedo y la incertidumbre ante posibles nuevos ataques de EE. UU.",
+   "titulo": "Habitantes de La Habana viven entre miedo e incertidumbre ante posibles nuevos ataques de EE. UU.",
    "url": "https://www.france24.com/es/video/20261230-la-habana-vive-entre-el-miedo-y-la-incertidumbre-ante-posibles-nuevos-ataques-de-ee-uu",
    "medio": "France 24",
    "fecha": "2026-12-30T01:22:28.000Z",
@@ -405,48 +454,6 @@
    "url": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-29T21:44:30.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "¿Cuáles son los verdaderos intereses de Estados Unidos en Cuba?",
-   "url": "https://www.france24.com/es/video/20261229-cu%C3%A1les-son-los-verdaderos-intereses-de-estados-unidos-en-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-29T21:39:49.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Putin reconoce un \"fallo técnico\" tras el derribo de un misil ruso en Finlandia",
-   "url": "https://www.france24.com/es/video/20261229-putin-reconoce-un-fallo-t%C3%A9cnico-tras-el-derribo-de-un-misil-ruso-en-finlandia",
-   "medio": "France 24",
-   "fecha": "2026-12-29T21:38:36.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "El ataque a Cuba: una nueva fractura entre EE. UU. y sus aliados de la OTAN en el Consejo de Seguridad",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-a-cuba-una-nueva-fractura-entre-ee-uu-y-sus-aliados-de-la-otan-en-el-consejo-de-seguridad",
-   "medio": "France 24",
-   "fecha": "2026-12-29T21:37:40.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Informe desde Miami: Trump convoca al 'Escudo de las Américas' tras el ataque estadounidense a Cuba",
-   "url": "https://www.france24.com/es/video/20261229-informe-desde-miami-trump-convoca-al-escudo-de-las-am%C3%A9ricas-tras-el-ataque-estadounidense-a-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-29T21:18:24.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-29T19:53:11.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El \"lulismo\" vuelve a triunfar en Brasil: ¿cómo se explica la remontada?",
-   "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261229-el-lulismo-vuelve-a-triunfar-en-brasil-c%C3%B3mo-se-explica-la-remontada",
-   "medio": "France 24",
-   "fecha": "2026-12-29T19:49:50.000Z",
    "tema": "Internacional"
   },
   {
@@ -534,13 +541,6 @@
    "url": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-29T10:57:18.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
-   "url": "https://www.bbc.com/mundo/articles/cmj667eg620wo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-29T01:47:01.000Z",
    "tema": "Internacional"
   },
   {
