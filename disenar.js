@@ -1,6 +1,7 @@
 // Diseñar: editor de imágenes de Espacio 360 (fotos, filtros, recorte, texto, formas, collage y marcos).
 // Todo ocurre en el computador o teléfono de cada persona: ninguna foto se sube a internet.
 // El motor es Fabric.js (fabric.min.js, licencia MIT) y se carga solo al abrir esta ventana.
+// Los PDF se abren con PDF.js (pdf.min.js y pdf.worker.min.js, licencia Apache 2.0), que se carga solo al adjuntar uno.
 {
   const sec = document.getElementById("disenar"), $d = s => sec.querySelector(s), mesa = $d("#dsMesa");
   let F, c, W = 1080, H = 1080, z = 1, listo = false, panel = "inicio", hist = [], pos = -1, quieto = false, recorte = null, celda = null, trazo = { color: "#d5121e", ancho: 14 };
@@ -33,15 +34,15 @@
     const ic = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
     mesa.innerHTML = `<div class="ds">
       <div class="ds-h" role="group" aria-label="Herramientas">${[
-        ["inicio", "Lienzo", `<rect x="4" y="4" width="16" height="16" rx="2"/>`], ["foto", "Foto", `<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 5"/><circle cx="16" cy="9" r="1.4"/>`], ["texto", "Texto", `<path d="M5 6V4h14v2M12 4v16M9 20h6"/>`],
+        ["inicio", "Lienzo", `<rect x="4" y="4" width="16" height="16" rx="2"/>`], ["foto", "Foto", `<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 5"/><circle cx="16" cy="9" r="1.4"/>`], ["archivos", "Archivos", `<path d="M20 11l-8.5 8.5a5 5 0 0 1-7-7L13 4a3.3 3.3 0 0 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 0 1-2.4-2.4L14.5 7"/>`], ["texto", "Texto", `<path d="M5 6V4h14v2M12 4v16M9 20h6"/>`],
         ["formas", "Formas", `<circle cx="8" cy="8" r="5"/><rect x="11" y="11" width="10" height="10" rx="1"/>`], ["collage", "Collage", `<rect x="3" y="3" width="8" height="18" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/>`],
         ["dibujo", "Dibujar", `<path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/>`], ["marco", "Marco", `<rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/>`]
       ].map(([k, n, p]) => `<button data-panel="${k}">${ic(p)}<span>${n}</span></button>`).join("")}</div>
       <div class="ds-p" id="dsPanel"></div>
       <div class="ds-c"><div class="ds-b"><button data-a="deshacer" title="Deshacer" aria-label="Deshacer">↶</button><button data-a="rehacer" title="Rehacer" aria-label="Rehacer">↷</button><button data-a="nuevo">Nuevo</button><span id="dsMed"></span><button class="ds-d" data-a="bajar">Descargar</button></div>
         <div class="ds-l" id="dsLienzo"><canvas id="dsCanvas"></canvas></div></div>
-      <input type="file" id="dsArchivo" accept="image/*" multiple hidden></div>
-      <p class="nota" id="dsNota" role="status">Tus fotos no se suben a internet: todo se hace en tu equipo.</p>`;
+      <input type="file" id="dsArchivo" accept="image/*" multiple hidden><input type="file" id="dsAdjunto" accept="image/*,.pdf,.txt" multiple hidden></div>
+      <p class="nota" id="dsNota" role="status">Tus fotos y archivos no se suben a internet: todo se hace en tu equipo.</p>`;
     F.InteractiveFabricObject.ownDefaults = { ...F.InteractiveFabricObject.ownDefaults, cornerStyle: "circle", cornerColor: "#ffd21f", cornerStrokeColor: "#2b2200", borderColor: "#c99700", transparentCorners: false, cornerSize: 14, touchCornerSize: 30, borderScaleFactor: 2 };
     c = new F.Canvas("dsCanvas", { backgroundColor: "#ffffff", preserveObjectStacking: true });
     c.on("selection:created", () => muestra()); c.on("selection:updated", () => muestra());
@@ -50,6 +51,7 @@
     c.on("path:created", ({ path }) => { path.id = "trazo"; guarda(); });
     c.on("mouse:up", ({ target: t, isClick }) => { if (isClick && t && t.celda && t.type === "rect") { celda = t; $d("#dsArchivo").click(); } });
     new ResizeObserver(ajusta).observe($d("#dsLienzo"));
+    adj = await bd("get", null, "archivos").catch(() => null) || [];
     const g = await bd("get").catch(() => null);
     if (g && g.json) { W = g.W; H = g.H; quieto = true; await c.loadFromJSON(g.json).catch(() => {}); quieto = false; }
     ajusta(); muestra(); guarda();
@@ -64,10 +66,10 @@
   }
 
   // ---------- historial y guardado en este equipo
-  function bd(que, v) {
+  function bd(que, v, clave = "ultimo") {
     return new Promise((ok, no) => {
       const q = indexedDB.open("espacio360-disenar", 1); q.onupgradeneeded = () => q.result.createObjectStore("d"); q.onerror = no;
-      q.onsuccess = () => { try { const s = q.result.transaction("d", "readwrite").objectStore("d"), r = que === "get" ? s.get("ultimo") : s.put(v, "ultimo"); r.onsuccess = () => ok(r.result); r.onerror = no; } catch (x) { no(x); } };
+      q.onsuccess = () => { try { const s = q.result.transaction("d", "readwrite").objectStore("d"), r = que === "get" ? s.get(clave) : s.put(v, clave); r.onsuccess = () => ok(r.result); r.onerror = no; } catch (x) { no(x); } };
     });
   }
   let espera;
@@ -95,8 +97,47 @@
       return await F.FabricImage.fromURL(/png|webp|svg|gif/.test(file.type) ? k2.toDataURL("image/png") : k2.toDataURL("image/jpeg", .92));
     } finally { URL.revokeObjectURL(u); }
   }
+  // Archivos adjuntos: imágenes, PDF (cada página pasa a ser una imagen) y textos. Quedan guardados solo en este equipo.
+  let adj = [], urls = [];
+  const esPdf = f => f.type === "application/pdf" || /\.pdf$/i.test(f.name), esTxt = f => f.type === "text/plain" || /\.txt$/i.test(f.name);
+  async function paginas(f) {
+    if (!window.pdfjsLib) await carga("pdf.min.js");
+    pdfjsLib.GlobalWorkerOptions.workerSrc = "pdf.worker.min.js";
+    const d = await pdfjsLib.getDocument({ data: await f.arrayBuffer(), isEvalSupported: false }).promise, l = [], n = Math.min(d.numPages, 20);
+    for (let i = 1; i <= n; i++) {
+      nota(`Abriendo «${f.name}», página ${i} de ${n}…`);
+      const p = await d.getPage(i), v = p.getViewport({ scale: 1 }), w = p.getViewport({ scale: Math.min(4, 1800 / Math.max(v.width, v.height)) }), k = document.createElement("canvas"); k.width = Math.round(w.width); k.height = Math.round(w.height);
+      await p.render({ canvasContext: k.getContext("2d"), viewport: w }).promise;
+      l.push({ nombre: f.name.replace(/\.pdf$/i, "") + " · pág. " + i, tipo: "image/png", blob: await new Promise(ok => k.toBlob(ok, "image/png")) });
+    }
+    const t = d.numPages; d.destroy(); return { l, t };
+  }
+  async function adjunta(l) {
+    const mal = []; let avisa = "", n = 0;
+    for (const f of l) {
+      try {
+        if (f.size > 40e6) { mal.push(f.name + " (pesa más de 40 MB)"); continue; }
+        let x;
+        if (esPdf(f)) { const r = await paginas(f); x = r.l; if (r.t > x.length) avisa = ` De «${f.name}» se abrieron las primeras ${x.length} páginas.`; }
+        else if (esTxt(f)) x = [{ nombre: f.name, tipo: "text/plain", texto: (await f.text()).slice(0, 3000) }];
+        else if (f.type.startsWith("image/")) { const u = URL.createObjectURL(f); try { const im = new Image(); im.src = u; await im.decode(); } finally { URL.revokeObjectURL(u); } x = [{ nombre: f.name, tipo: f.type, blob: f }]; }
+        else { mal.push(f.name); continue; }
+        adj.push(...x); n += x.length;
+      } catch { mal.push(f.name); }
+    }
+    const sobran = Math.max(0, adj.length - 60); adj = adj.slice(-60);
+    let ok = true; await bd("put", adj, "archivos").catch(() => { ok = false; });
+    panel = "archivos"; c.discardActiveObject(); c.requestRenderAll(); muestra();
+    nota([n ? "Listo. Toca un archivo para ponerlo en tu diseño." + avisa : "", mal.length ? "No se pudo abrir: " + mal.join(", ") + ". Sirven JPG, PNG, WEBP, GIF, SVG, PDF y TXT." : "", sobran ? "Se guardan los últimos 60 archivos." : "", ok ? "" : "No quedaron guardados para la próxima visita: falta espacio en tu equipo."].filter(Boolean).join(" "));
+  }
+  function bandeja() {
+    urls.forEach(u => URL.revokeObjectURL(u)); urls = [];
+    return adj.map((a, i) => { let v = `<span class="ds-tx">${e((a.texto || "").slice(0, 60))}</span>`; if (a.blob) { const u = URL.createObjectURL(a.blob); urls.push(u); v = `<img src="${u}" alt="">`; }
+      return `<li><button class="ds-ar" data-a="pone" data-v="${i}" title="Poner en el diseño">${v}<span>${e(a.nombre)}</span></button><button class="ds-x" data-a="quitaArchivo" data-v="${i}" aria-label="Quitar ${e(a.nombre)}" title="Quitar">×</button></li>`; }).join("");
+  }
   async function archivos(l) {
-    l = [...l].filter(f => f.type.startsWith("image/")); if (!l.length) return nota("Ese archivo no es una imagen.");
+    l = [...l]; const otros = l.filter(f => esPdf(f) || esTxt(f)); if (otros.length) await adjunta(otros); if (otros.length === l.length && l.length) return;
+    l = l.filter(f => f.type.startsWith("image/")); if (!l.length) return nota("Ese archivo no es una imagen.");
     const vacias = c.getObjects().filter(o => o.celda && o.type === "rect"); if (celda) vacias.sort((a, b) => (b === celda) - (a === celda)); celda = null;
     for (const f of l) {
       let im; try { im = await lee(f); } catch { nota("No se pudo abrir «" + f.name + "». Prueba con JPG o PNG."); continue; }
@@ -191,6 +232,7 @@
     P.innerHTML = {
       inicio: () => `<h3>Lienzo</h3><h4>Diseños listos para cambiar</h4><div class="ds-g">${B("plantilla", "Noticia", "noticia")}${B("plantilla", "Frase", "frase")}${B("plantilla", "Podcast", "podcast")}${B("plantilla", "Afiche", "afiche")}</div><h4>Tamaño</h4><label class="ds-e">Elige un formato<select data-c="tam"><option value="">A mi medida</option>${TAM.map(([n, w, h], i) => `<option value="${i}"${w === W && h === H ? " selected" : ""}>${n}</option>`).join("")}</select></label><div class="ds-m"><label>Ancho<input type="number" id="dsW" min="100" max="4000" value="${W}"></label><label>Alto<input type="number" id="dsH" min="100" max="4000" value="${H}"></label></div><h4>Color de fondo</h4>${colores("lienzo", c.backgroundColor)}`,
       foto: () => `<h3>Foto</h3><p>Sube una o varias desde tu equipo. También puedes arrastrarlas al lienzo o pegarlas.</p><div class="ds-g">${B("subir", "Subir fotos")}</div><p>Después toca la foto para ponerle efectos, ajustar la luz o recortarla.</p>`,
+      archivos: () => `<h3>Archivos</h3><p>Adjunta fotos, imágenes, PDF o textos. Quedan aquí a mano para usarlos cuando quieras.</p><button class="ds-sube" data-a="adjuntar"><b>Adjuntar archivos</b><span>JPG, PNG, WEBP, GIF, SVG, PDF o TXT</span></button>${adj.length ? `<h4>Tus archivos (${adj.length})</h4><p>Toca uno para ponerlo en el diseño.</p><ul class="ds-as">${bandeja()}</ul>` : ""}`,
       texto: () => `<h3>Texto</h3><div class="ds-g">${B("texto", "Título", "t")}${B("texto", "Subtítulo", "s")}${B("texto", "Texto corrido", "c")}</div><p>Toca dos veces un texto para escribir sobre él.</p>`,
       formas: () => `<h3>Formas</h3><div class="ds-g">${[["cuadrado", "Cuadrado"], ["redondeado", "Rectángulo suave"], ["circulo", "Círculo"], ["triangulo", "Triángulo"], ["estrella", "Estrella"], ["destello", "Destello"], ["flecha", "Flecha"], ["linea", "Línea"], ["globo", "Globo de diálogo"], ["corazon", "Corazón"]].map(([k, n]) => B("forma", n, k)).join("")}</div><h4>De Espacio 360</h4><div class="ds-g">${B("logo", "Ojo azul", "#0a5cff")}${B("logo", "Ojo verde", "#4cbb17")}</div>`,
       collage: () => `<h3>Collage</h3><p>Elige cómo repartir las fotos.</p><div class="ds-cg">${Object.entries(COLLAGES).map(([n, l]) => `<button data-a="collage" data-v="${n}" title="${n}" aria-label="${n}"><svg viewBox="0 0 60 60" aria-hidden="true">${l.map(([x, y, w, h]) => `<rect x="${x * 58 + 2}" y="${y * 58 + 2}" width="${w * 58 - 2}" height="${h * 58 - 2}"/>`).join("")}</svg></button>`).join("")}</div><div class="ds-g">${B("subir", "Subir fotos")}</div>`,
@@ -221,6 +263,9 @@
       k.toBlob(bl => { const a = document.createElement("a"); a.href = URL.createObjectURL(bl); a.download = `diseno-espacio360.${v === "png" ? "png" : "jpg"}`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); nota(`Listo: se descargó tu diseño de ${W} × ${H}.` + (vacias.length ? " Los espacios sin foto quedaron en blanco." : "")); }, "image/" + v, .93);
     },
     plantilla: (b, v) => listoPara(v), subir: () => { const o = c.getActiveObject(); celda = o && o.celda && o.type === "rect" ? o : null; $d("#dsArchivo").click(); },
+    adjuntar: () => $d("#dsAdjunto").click(),
+    pone: async (b, v) => { const a = adj[v]; if (!a) return; celda = null; if (a.blob) await archivos([new File([a.blob], a.nombre, { type: a.tipo })]); else arriba(await texto(a.texto, { fontSize: Math.round(W * .034), fontWeight: "normal", fontFamily: "Archivo", textAlign: "left" })); nota("Listo, ya está en tu diseño. Para poner otro, vuelve a «Archivos»."); },
+    quitaArchivo: async (b, v) => { adj.splice(v, 1); await bd("put", adj, "archivos").catch(() => {}); muestra(); nota("Archivo quitado de la lista. Lo que ya pusiste en el diseño sigue ahí."); },
     texto: async (b, v) => arriba(await texto({ t: "Tu título", s: "Un subtítulo", c: "Escribe aquí tu texto." }[v], { t: {}, s: { fontSize: Math.round(W * .05) }, c: { fontSize: Math.round(W * .034), fontWeight: "normal", fontFamily: "Archivo" } }[v])),
     forma: (b, v) => arriba(forma(v)), collage: (b, v) => { collage(v); }, marco: (b, v) => { const m = c.getObjects().find(x => x.id === "marco"); marco(v, m ? m.fill : "#ffffff"); if (v !== "Sin marco" && !m && c.backgroundColor === "#ffffff") pinta("marco", "#16232a"); guarda(); muestra(); },
     logo: async (b, v) => { try { const t = (await (await fetch("marca/ojo.svg")).text()).replace(/#0a5cff|#4cbb17/gi, v); const im = await F.FabricImage.fromURL("data:image/svg+xml;charset=utf-8," + encodeURIComponent(t.replace("<svg ", '<svg width="952" height="536" '))); im.scale(W * .35 / im.width); im.set({ originX: "center", originY: "center", left: W / 2, top: H / 2 }); arriba(im); } catch { nota("No se pudo cargar el logo."); } },
@@ -233,7 +278,7 @@
     copia: async () => { const o = await c.getActiveObject().clone(PROPS); o.celda = undefined; o.set({ left: o.left + W * .04, top: o.top + W * .04 }); if (o.type === "activeselection") { c.discardActiveObject(); o.canvas = c; o.forEachObject(x => c.add(x)); o.setCoords(); } else c.add(o); sobreMarco(); c.setActiveObject(o); },
     borra: () => { const l = c.getActiveObjects(); c.discardActiveObject(); c.remove(...l); }
   };
-  const PROPIAS = new Set(["deshacer", "rehacer", "suelta", "nuevo", "bajar", "guardar", "plantilla", "subir", "texto", "forma", "collage", "marco", "logo", "efecto", "recorta", "recortaSi", "recortaNo"]);
+  const PROPIAS = new Set(["deshacer", "rehacer", "suelta", "nuevo", "bajar", "guardar", "plantilla", "subir", "adjuntar", "pone", "quitaArchivo", "texto", "forma", "collage", "marco", "logo", "efecto", "recorta", "recortaSi", "recortaNo"]);
   async function haz(a, b, v) { if (quieto) return; if (recorte && !a.startsWith("recorta")) finRecorte(false); await ACC[a](b, v); if (!PROPIAS.has(a)) { c.requestRenderAll(); guarda(); } }
 
   mesa.addEventListener("click", ev => {
@@ -253,13 +298,14 @@
   mesa.addEventListener("change", async ev => {
     if (!c) return; const t = ev.target;
     if (t.id === "dsArchivo") { const l = [...t.files]; t.value = ""; if (l.length) await archivos(l); return; }
+    if (t.id === "dsAdjunto") { const l = [...t.files]; t.value = ""; if (l.length) await adjunta(l); return; }
     if (t.id === "dsW" || t.id === "dsH") return nuevoTam(+$d("#dsW").value, +$d("#dsH").value);
     if (t.dataset.c === "tam") { if (t.value) nuevoTam(TAM[t.value][1], TAM[t.value][2]); return; }
     if (t.dataset.c === "letra") { const o = c.getActiveObject(); await letra(t.value); o.set("fontFamily", t.value); o.initDimensions(); c.requestRenderAll(); }
     if (t.dataset.r !== "trazo" && t.dataset.color !== "trazo") guarda();
   });
   mesa.addEventListener("dragover", ev => { if (c && [...ev.dataTransfer.types].includes("Files")) ev.preventDefault(); });
-  mesa.addEventListener("drop", ev => { if (c && ev.dataTransfer.files.length) { ev.preventDefault(); archivos(ev.dataTransfer.files); } });
+  mesa.addEventListener("drop", ev => { if (c && ev.dataTransfer.files.length) { ev.preventDefault(); (ev.target.closest("#dsPanel") && panel === "archivos" ? adjunta : archivos)([...ev.dataTransfer.files]); } });
   addEventListener("paste", ev => { if (!c || !sec.classList.contains("activa") || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return; const l = [...ev.clipboardData.files]; if (l.length) { ev.preventDefault(); archivos(l); } });
   addEventListener("keydown", ev => {
     if (!c || !sec.classList.contains("activa") || /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return; const o = c.getActiveObject(), m = ev.ctrlKey || ev.metaKey, k = ev.key.toLowerCase();
