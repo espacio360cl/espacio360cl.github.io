@@ -1,11 +1,17 @@
 {
- "revisado": "2026-12-30T17:34:51.447Z",
+ "revisado": "2026-12-30T17:39:13.938Z",
  "fuentes": [
   {
-   "medio": "France 24",
-   "url": "https://www.france24.com/es/rss",
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
    "ok": true,
-   "titulares": 24
+   "titulares": 16
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+   "ok": true,
+   "titulares": 21
   },
   {
    "medio": "El País",
@@ -15,27 +21,9 @@
   },
   {
    "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
-   "ok": true,
-   "titulares": 27
-  },
-  {
-   "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
    "ok": true,
    "titulares": 39
-  },
-  {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
-   "ok": true,
-   "titulares": 120
-  },
-  {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
-   "ok": true,
-   "titulares": 16
   },
   {
    "medio": "BBC News Mundo",
@@ -44,16 +32,16 @@
    "titulares": 34
   },
   {
-   "medio": "Sonar FM",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
    "ok": true,
-   "titulares": 15
+   "titulares": 120
   },
   {
-   "medio": "VLN Radio",
-   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/feed/",
+   "medio": "France 24",
+   "url": "https://www.france24.com/es/rss",
    "ok": true,
-   "titulares": 15
+   "titulares": 24
   },
   {
    "medio": "Diario Talca",
@@ -62,16 +50,28 @@
    "titulares": 10
   },
   {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+   "medio": "Sonar FM",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2WhQ76luTakpRSDWFTJ0YA",
    "ok": true,
-   "titulares": 21
+   "titulares": 15
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
+   "ok": true,
+   "titulares": 27
   },
   {
    "medio": "RT en Español",
    "url": "https://actualidad-rt.com/feeds/all.rss",
    "ok": true,
    "titulares": 10
+  },
+  {
+   "medio": "VLN Radio",
+   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/feed/",
+   "ok": true,
+   "titulares": 15
   }
  ]
 }
