@@ -1,11 +1,18 @@
 {
- "actualizado": "2026-12-30T17:33:19.566Z",
+ "actualizado": "2026-12-30T17:34:51.445Z",
  "noticias": [
   {
    "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
    "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-30T17:30:49.000Z",
+   "tema": "Chile"
+  },
+  {
+   "titulo": "El embajador de Kast en EE UU elogia a Trump en la cita del Escudo de las Américas: “Le deseamos una larga vida para que pueda seguir liderando el camino”",
+   "url": "https://elpais.com/chile/2026-12-30/el-embajador-de-kast-en-ee-uu-elogia-a-trump-en-la-cita-del-escudo-de-las-americas-le-deseamos-una-larga-vida-para-que-pueda-seguir-liderando-el-camino.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T17:26:29.000Z",
    "tema": "Chile"
   },
   {
@@ -273,13 +280,6 @@
    "medio": "BBC News Mundo",
    "fecha": "2026-12-30T12:14:47.000Z",
    "tema": "Internacional"
-  },
-  {
-   "titulo": "Muere el doctor Óscar Soto Guzmán, médico personal del presidente Salvador Allende",
-   "url": "https://elpais.com/chile/2026-12-30/muere-el-doctor-oscar-soto-guzman-medico-personal-del-presidente-salvador-allende.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T11:46:57.000Z",
-   "tema": "Chile"
   },
   {
    "titulo": "Google confirma el robo de dos modelos de inteligencia artificial",
