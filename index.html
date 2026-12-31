@@ -199,11 +199,13 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}
 /* Recuadro del logo: Tierra de líneas (globo.js). 360 en columnas tipo Matrix. Diurno: media Tierra en blanco tenue. Oscuro: Tierra completa en verde flúor, sobre el fondo de la página y sin recuadro. */
 .sello{position:relative;isolation:isolate;display:flex;align-items:center;max-width:none;min-height:clamp(230px,25vw,322px);background:light-dark(#0572ff,transparent);overflow:hidden}
 .sello i,.sello canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.sello i{background:light-dark(#d6e6ff,#39ff14);opacity:.42;-webkit-mask:url(marca/matrix-360.svg) center/cover no-repeat;mask:url(marca/matrix-360.svg) center/cover no-repeat}
+.sello i{background:light-dark(#d6e6ff,#39ff14);opacity:.42;-webkit-mask:url(marca/matrix-360.svg?v=2) center/cover no-repeat;mask:url(marca/matrix-360.svg?v=2) center/cover no-repeat}
 :root[data-theme=dark] .sello i{opacity:.5}
 /* En diurno, los 360 y las líneas quedan solo a la izquierda de una diagonal: de la «i» (abajo) al 3 (arriba) */
-:root:not([data-theme=dark]) .sello :is(i,canvas){clip-path:polygon(0 0,57.5% 0,40% 100%,0 100%)}
+:root:not([data-theme=dark]) .sello :is(i,canvas){clip-path:polygon(0 0,56% 0,41.5% 100%,0 100%)}
 @media(min-width:861px){#vinetas{margin-top:calc(10px - clamp(22px,2.6vw,34px))}}@media(min-width:861px){.hero{row-gap:14px}}@media(max-width:860px){.sello{min-height:230px}}
+/* Diurno: recuadro apaisado de 1080 × 500, según el diseño de Jose (30-12-2026) */
+:root:not([data-theme=dark]) .sello{min-height:0;aspect-ratio:1080/500;padding:0 3.1%}
 #instalarNota{font-weight:700;margin:12px 0 0}
 </style>
 <section id="inicio">
