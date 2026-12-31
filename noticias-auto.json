@@ -1,6 +1,279 @@
 {
- "actualizado": "2026-12-30T17:39:13.936Z",
+ "actualizado": "2026-12-31T03:11:15.142Z",
  "noticias": [
+  {
+   "titulo": "País asiático responde a las sospechas de EE.UU. sobre el destino de los chips de Nvidia",
+   "url": "https://actualidad-rt.com/actualidad/645536-indonesia-chips-nvidia-china-eeuu-tecnologia",
+   "medio": "RT en Español",
+   "fecha": "2026-12-31T02:43:10.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "\"La gente lo deja claro\": protestas 'inundan' ciudades de EE.UU. en solidaridad con Cuba tras el ataque",
+   "url": "https://actualidad-rt.com/actualidad/645545-protestas-ciudades-eeuu-solidaridad-cuba",
+   "medio": "RT en Español",
+   "fecha": "2026-12-31T02:26:35.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Vance elogia la apuesta de Trump por \"la verdadera diplomacia\" en el conflicto entre Rusia y Ucrania",
+   "url": "https://actualidad-rt.com/actualidad/645544-vance-elogia-trump-apostar-verdadera",
+   "medio": "RT en Español",
+   "fecha": "2026-12-31T02:21:35.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Netanyahu revela en qué único asunto apoyará al nuevo Gobierno",
+   "url": "https://actualidad-rt.com/actualidad/645539-apoyo-netanyahu-condicion-respaldar-gobierno",
+   "medio": "RT en Español",
+   "fecha": "2026-12-31T02:15:41.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Trump se reúne con su equipo de seguridad nacional mientras sopesa retomar la guerra contra Irán",
+   "url": "https://elpais.com/internacional/2026-12-31/trump-se-reune-con-su-equipo-de-seguridad-nacional-mientras-sopesa-retomar-la-guerra-contra-iran.html",
+   "medio": "El País",
+   "fecha": "2026-12-31T02:10:09.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Cuba detiene y acosa a disidentes tras el ataque de EE. UU., según grupos de derechos humanos",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-cuba-detiene-y-acosa-a-disidentes-tras-el-ataque-de-ee-uu-seg%C3%BAn-grupos-de-derechos-humanos",
+   "medio": "France 24",
+   "fecha": "2026-12-31T01:23:46.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "90 vidas apagadas cada semana: más de 4.000 migrantes murieron en el mar en 2026, según ACNUR",
+   "url": "https://www.france24.com/es/europa/20261231-90-vidas-apagadas-cada-semana-m%C3%A1s-de-4-000-migrantes-murieron-en-el-mar-en-2026-seg%C3%BAn-acnur",
+   "medio": "France 24",
+   "fecha": "2026-12-31T01:01:50.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Lula deja fuera del futuro Gobierno a Marina Silva, la ministra que redujo la deforestación a mínimos históricos",
+   "url": "https://elpais.com/america/2026-12-31/lula-deja-fuera-del-futuro-gobierno-a-marina-silva-la-ministra-que-redujo-la-deforestacion-a-minimos-historicos.html",
+   "medio": "El País",
+   "fecha": "2026-12-31T00:57:57.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Fin de año en Río de Janeiro, la noche en que Brasil le pide deseos al mar",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-fin-de-a%C3%B1o-en-r%C3%ADo-de-janeiro-la-noche-en-que-brasil-le-pide-deseos-al-mar",
+   "medio": "France 24",
+   "fecha": "2026-12-31T00:43:22.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses",
+   "url": "https://www.bbc.com/mundo/articles/cv0ll0w960wno",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-31T00:12:17.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El Gobierno de Trump demanda a California por prohibirle al ICE que use guantes con descargas eléctricas y autos sin insignias",
+   "url": "https://elpais.com/us/migracion/2026-12-31/el-gobierno-de-trump-demanda-a-california-por-prohibirle-al-ice-que-use-guantes-con-descargas-electricas-y-autos-sin-insignias.html",
+   "medio": "El País",
+   "fecha": "2026-12-31T00:06:34.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
+   "url": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-30T23:53:47.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Comienza tregua entre Rusia y Ucrania marcada por ataques previos",
+   "url": "https://www.dw.com/es/comienza-tregua-entre-rusia-y-ucrania-marcada-por-ataques-previos/a-80323505",
+   "medio": "DW Español",
+   "fecha": "2026-12-30T22:46:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El ‘annus horribilis’ para la prensa en México",
+   "url": "https://elpais.com/mexico/2026-12-30/el-annus-horribilis-para-la-prensa-en-mexico.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T22:36:06.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "¿Podrá EE. UU. imponer un tutelaje en Cuba como hizo en Venezuela?",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-podr%C3%A1-ee-uu-imponer-un-tutelaje-en-cuba-como-hizo-en-venezuela",
+   "medio": "France 24",
+   "fecha": "2026-12-30T22:19:28.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
+   "url": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-30T22:17:28.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Italia envía a juicio a un represor de la dictadura argentina prófugo desde hace 15 años",
+   "url": "https://elpais.com/argentina/2026-12-30/italia-envia-a-juicio-a-un-represor-de-la-dictadura-argentina-profugo-desde-hace-15-anos.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T21:54:49.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
+   "url": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T21:11:33.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Irak, 20 años después de la ejecución de Saddam Hussein: ¿qué ha cambiado?",
+   "url": "https://www.france24.com/es/video/20261230-irak-20-a%C3%B1os-despu%C3%A9s-de-la-ejecuci%C3%B3n-de-saddam-hussein-qu%C3%A9-ha-cambiado",
+   "medio": "France 24",
+   "fecha": "2026-12-30T21:07:04.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Israel debate nuevos asentamientos en Cisjordania pese al cambio de Gobierno",
+   "url": "https://www.france24.com/es/video/20261230-israel-debate-nuevos-asentamientos-en-cisjordania-pese-al-cambio-de-gobierno",
+   "medio": "France 24",
+   "fecha": "2026-12-30T21:04:07.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Rusia y Ucrania esperan con incertidumbre la tregua de Año Nuevo",
+   "url": "https://www.france24.com/es/video/20261230-rusia-y-ucrania-esperan-el-alto-el-fuego-de-a%C3%B1o-nuevo-entre-la-esperanza-y-el-escepticismo",
+   "medio": "France 24",
+   "fecha": "2026-12-30T21:01:58.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Cuba frente a Trump: el poder de los Castro y los intereses estratégicos en la isla",
+   "url": "https://www.france24.com/es/video/20261230-cuba-frente-a-trump-el-poder-de-los-castro-y-los-intereses-estrat%C3%A9gicos-en-la-isla",
+   "medio": "France 24",
+   "fecha": "2026-12-30T20:59:22.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
+   "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-30T20:53:34.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Israel atacó un bus en Líbano alegando que llevaba armas de Hezbolá",
+   "url": "https://www.dw.com/es/israel-atac%C3%B3-un-bus-en-l%C3%ADbano-alegando-que-llevaba-armas-de-hezbol%C3%A1/a-80323383",
+   "medio": "DW Español",
+   "fecha": "2026-12-30T20:25:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Un ejecutivo de la empresa propietaria de Gucci se disculpa por decir que \"ordeñan\" como vacas a sus ricos clientes",
+   "url": "https://www.bbc.com/mundo/articles/cw244q57l40vo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-30T20:11:28.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Una década turbulenta y un mundo cada vez más dividido empañan el legado de Guterres en la ONU",
+   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261230-una-d%C3%A9cada-turbulenta-y-un-mundo-cada-vez-m%C3%A1s-dividido-empa%C3%B1an-el-legado-de-guterres-en-la-onu",
+   "medio": "France 24",
+   "fecha": "2026-12-30T19:51:56.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Las actas de la Reserva Federal revelan que la mayoría de gobernadores auguran más subidas de los tipos de interés en 2027",
+   "url": "https://elpais.com/us/2026-12-30/las-actas-de-la-reserva-federal-revelan-que-la-mayoria-de-gobernadores-auguran-mas-subidas-de-los-tipos-de-interes-en-2027.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T19:30:37.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "El Supremo de Brasil decide mantener la pena de 27 años por golpismo para Bolsonaro",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-el-supremo-de-brasil-decide-mantener-la-pena-de-27-a%C3%B1os-por-golpismo-para-bolsonaro",
+   "medio": "France 24",
+   "fecha": "2026-12-30T19:30:18.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Transmisora Sur llama a licitación pública internacional",
+   "url": "https://elpais.com/chile/branded/2026-12-30/transmisora-sur-llama-a-licitacion-publica-internacional.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T18:51:41.000Z",
+   "tema": "Chile"
+  },
+  {
+   "titulo": "Año Nuevo 2027: a qué hora cierran los supermercados y ‘malls’ en Chile y qué estará abierto el 1 de enero",
+   "url": "https://elpais.com/chile/2026-12-30/ano-nuevo-2027-a-que-hora-cierran-los-supermercados-y-malls-en-chile-y-que-estara-abierto-el-1-de-enero.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T18:38:04.000Z",
+   "tema": "Chile"
+  },
+  {
+   "titulo": "Cinco riesgos para la economía mundial en 2027",
+   "url": "https://www.dw.com/es/cinco-riesgos-para-la-econom%C3%ADa-mundial-en-2027/a-80322883",
+   "medio": "DW Español",
+   "fecha": "2026-12-30T18:33:00.000Z",
+   "tema": "Economía"
+  },
+  {
+   "titulo": "Perú: habitantes de los Andes demandan a un gigante eléctrico por el deshielo de los glaciares",
+   "url": "https://www.france24.com/es/video/20261230-per%C3%BA-habitantes-de-los-andes-demandan-a-un-gigante-el%C3%A9ctrico-por-el-deshielo-de-los-glaciares",
+   "medio": "France 24",
+   "fecha": "2026-12-30T18:08:08.000Z",
+   "tema": "Medio ambiente"
+  },
+  {
+   "titulo": "Bolivia: una comunidad indígena intoxicada por el mercurio de las minas de oro",
+   "url": "https://www.france24.com/es/video/20261230-bolivia-una-comunidad-ind%C3%ADgena-intoxicada-por-el-mercurio-de-las-minas-de-oro",
+   "medio": "France 24",
+   "fecha": "2026-12-30T18:04:54.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Bajo la lupa: las motivaciones de Trump para atacar Cuba",
+   "url": "https://www.france24.com/es/video/20261230-bajo-la-lupa-las-motivaciones-de-trump-para-atacar-cuba",
+   "medio": "France 24",
+   "fecha": "2026-12-30T17:57:34.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Snapchat llega a un acuerdo en el caso por adicción a redes sociales",
+   "url": "https://www.dw.com/es/snapchat-llega-a-un-acuerdo-en-el-caso-por-adicci%C3%B3n-a-redes-sociales/a-80323095",
+   "medio": "DW Español",
+   "fecha": "2026-12-30T17:57:00.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "México despliega fuerzas especiales ante la ola de violencia en Sinaloa",
+   "url": "https://www.france24.com/es/video/20261230-m%C3%A9xico-despliega-fuerzas-especiales-ante-la-ola-de-violencia-en-sinaloa",
+   "medio": "France 24",
+   "fecha": "2026-12-30T17:52:22.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Anglo American anuncia un fondo de ayuda de 100 millones de dólares para los afectados por la contaminación del río Mapocho",
+   "url": "https://elpais.com/chile/2026-12-30/anglo-american-anuncia-un-fondo-de-ayuda-de-100-millones-de-dolares-para-los-afectados-por-la-contaminacion-del-rio-mapocho.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T17:51:40.000Z",
+   "tema": "Medio ambiente"
+  },
+  {
+   "titulo": "Una jueza despeja el camino para una votación clave que transformará Washington con los proyectos urbanísticos de Trump",
+   "url": "https://elpais.com/us/2026-12-30/una-jueza-decidira-el-futuro-urbanistico-de-washington-ante-la-presion-de-trump-para-aprobar-sus-proyectos-antes-de-final-de-ano.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T17:49:13.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "La última Navidad de Macron en el Elíseo, un legado marcado por la fractura política y la deuda",
+   "url": "https://elpais.com/internacional/2026-12-30/la-ultima-navidad-de-macron-en-el-eliseo-un-legado-marcado-por-la-fractura-politica-y-la-deuda.html",
+   "medio": "El País",
+   "fecha": "2026-12-30T17:41:20.000Z",
+   "tema": "Economía"
+  },
   {
    "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
    "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo",
@@ -16,39 +289,11 @@
    "tema": "Chile"
   },
   {
-   "titulo": "Ciberataques, robots y agentes imposibles de apagar: aterradoras predicciones para 2027 del jefe de Microsoft AI",
-   "url": "https://actualidad-rt.com/actualidad/645452-aterradoras-predicciones-jefe-microsoft-ai",
-   "medio": "RT en Español",
-   "fecha": "2026-12-30T17:25:16.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "Venezuela regulariza compromisos con la CAF y se declara lista para \"nuevos desembolsos en 2027\"",
-   "url": "https://actualidad-rt.com/actualidad/645463-venezuela-regularizar-compromisos-caf-declarar-lista",
-   "medio": "RT en Español",
-   "fecha": "2026-12-30T17:15:01.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
    "url": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
    "medio": "El País",
    "fecha": "2026-12-30T17:09:42.000Z",
    "tema": "Economía"
-  },
-  {
-   "titulo": "Sheinbaum: Quien dice que no se debe enviar ayuda humanitaria a Cuba, no tiene corazón",
-   "url": "https://actualidad-rt.com/actualidad/645450-sheinbaum-insistir-combustible-cuba-razones-humanitarias",
-   "medio": "RT en Español",
-   "fecha": "2026-12-30T17:03:39.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Dos ataques con drones del ELN dejan tres soldados muertos en Antioquia y el Catatumbo",
-   "url": "https://elpais.com/america-colombia/2026-12-30/dos-ataques-con-drones-del-eln-dejan-tres-soldados-muertos-en-antioquia-y-el-catatumbo.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T16:59:41.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "Ministro del Trabajo y Delegado Prieto destacan descenso del desempleo en el Maule",
@@ -58,81 +303,11 @@
    "tema": "Maule"
   },
   {
-   "titulo": "Kering, propietario de Gucci, paga en Bolsa los comentarios despectivos de Luca de Meo sobre los clientes más ricos",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/kering-propietario-de-gucci-cae-en-bolsa-tras-los-comentarios-despectivos-de-luca-de-meo-sobre-los-clientes-mas-ricos.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T16:56:53.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Se burlan del padre de Pete Hegseth por defender el ataque de Trump contra Cuba",
-   "url": "https://actualidad-rt.com/actualidad/645448-burlar-padre-pete-hegseth-defender",
-   "medio": "RT en Español",
-   "fecha": "2026-12-30T16:53:03.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo",
-   "url": "https://www.bbc.com/mundo/articles/cv0ll0w960wno",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-30T16:51:35.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Exrepública soviética introduce la castración química para abusadores de niños",
-   "url": "https://actualidad-rt.com/actualidad/645436-republica-castracion-abusadores-menores",
-   "medio": "RT en Español",
-   "fecha": "2026-12-30T16:45:10.000Z",
-   "tema": "Ciencia"
-  },
-  {
    "titulo": "Irán afirma que Israel estuvo detrás del asesinato de dos científicos",
    "url": "https://www.dw.com/es/ir%C3%A1n-afirma-que-israel-estuvo-detr%C3%A1s-del-asesinato-de-dos-cient%C3%ADficos/a-80322882",
    "medio": "DW Español",
    "fecha": "2026-12-30T16:33:00.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "\"Nuevas victorias por la patria\": el firme mensaje de Año Nuevo del jefe de Defensa de Rusia a los militares",
-   "url": "https://actualidad-rt.com/actualidad/645459-tropas-rusia-logros-victorias-ministro",
-   "medio": "RT en Español",
-   "fecha": "2026-12-30T16:32:50.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Rusia y Ucrania intercambian 700 prisioneros, mientras intensifican sus ataques antes de la tregua",
-   "url": "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
-   "medio": "France 24",
-   "fecha": "2026-12-30T16:30:12.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Balazos y una cabeza de cerdo: condenado en Argentina el instigador de las amenazas contra Ángel Di María",
-   "url": "https://elpais.com/argentina/2026-12-30/balazos-y-una-cabeza-de-cerdo-condenado-en-argentina-el-instigador-de-las-amenazas-contra-angel-di-maria.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T16:19:23.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "¿Tomar café y té prolonga la vida?: qué dice un sorprendente estudio",
-   "url": "https://actualidad-rt.com/actualidad/645446-revelan-efecto-inesperado-consumo-regular",
-   "medio": "RT en Español",
-   "fecha": "2026-12-30T15:58:49.000Z",
-   "tema": "Ciencia"
-  },
-  {
-   "titulo": "El fenómeno climático que deja a más de 20.000 familias desplazadas en Nochevieja",
-   "url": "https://actualidad-rt.com/actualidad/645457-fenomeno-climatico-dejar-familias-desplazadas-nochevieja",
-   "medio": "RT en Español",
-   "fecha": "2026-12-30T15:56:16.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "Videoanálisis | Cuba: la brecha generacional que divide al exilio cubano en Miami",
-   "url": "https://elpais.com/us/2026-12-30/videoanalisis-cuba-la-brecha-generacional-que-divide-al-exilio-cubano-en-miami.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T15:55:51.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "¿Cómo han cambiado Bulgaria y Rumania tras 20 años en la UE?",
@@ -149,46 +324,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Díaz-Canel asegura que Cuba no va “plegarse y rendirse o arrodillarse” ante Estados Unidos",
-   "url": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T15:30:36.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Nuevos trenes del ramal Talca–Constitución entrarían en servicio en cinco meses tras incidentes de 2026",
    "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/30/nuevos-trenes-del-ramal-talca-constitucion-entrarian-en-servicio-en-cinco-meses-tras-incidentes-de-2026/",
    "medio": "VLN Radio",
    "fecha": "2026-12-30T15:03:30.000Z",
    "tema": "Maule"
-  },
-  {
-   "titulo": "Liberia en imágenes: la pobreza que deja a las familias sin arroz, atención médica ni escuela",
-   "url": "https://elpais.com/planeta-futuro/2026-12-30/liberia-en-imagenes-la-pobreza-que-deja-a-las-familias-sin-arroz-atencion-medica-ni-escuela.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T15:00:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "La diáspora cubana en Miami reacciona a las acciones de Trump en Cuba",
-   "url": "https://www.france24.com/es/video/20261230-la-di%C3%A1spora-cubana-en-miami-reacciona-a-las-acciones-de-trump-en-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-30T14:58:25.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Trump habla con los mandatarios del Escudo de las Américas sobre la situación en Cuba",
-   "url": "https://www.france24.com/es/video/20261230-trump-habla-con-los-mandatarios-del-escudo-de-las-am%C3%A9ricas-sobre-la-situaci%C3%B3n-en-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-30T14:54:11.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Las conclusiones de la reunión de emergencia de la ONU tras ataque estadounidense contra Cuba",
-   "url": "https://www.france24.com/es/video/20261230-las-conclusiones-de-la-reuni%C3%B3n-de-emergencia-de-la-onu-tras-ataque-estadounidense-contra-cuba",
-   "medio": "France 24",
-   "fecha": "2026-12-30T14:49:03.000Z",
-   "tema": "Geopolítica y conflictos"
   },
   {
    "titulo": "León XIV pide diálogo entre Cuba y EE. UU. tras el ataque de Trump",
@@ -198,34 +338,6 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "‘La bola negra’ supera a ‘Lo imposible’ como segunda película española más taquillera de la historia",
-   "url": "https://elpais.com/cultura/cine/2026-12-30/la-bola-negra-supera-a-lo-imposible-como-segunda-pelicula-espanola-mas-taquillera-de-la-historia.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T14:31:57.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "El desempleo en Chile baja al 9,7% en el trimestre de septiembre-noviembre, pero las mujeres siguen sobre el 10%",
-   "url": "https://elpais.com/chile/2026-12-30/el-desempleo-en-chile-baja-al-97-en-el-trimestre-de-septiembre-noviembre-pero-las-mujeres-siguen-sobre-el-10.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T14:18:11.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
-   "url": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T13:42:12.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "En directo: Díaz-Canel afirma que los drones cubanos \"nunca\" representaron una amenaza para EE. UU.",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-en-directo-trump-destaca-di%C3%A1logo-con-cuba-mientras-d%C3%ADaz-canel-niega-la-amenaza-de-los-drones",
-   "medio": "France 24",
-   "fecha": "2026-12-30T13:39:08.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos",
    "url": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120",
    "medio": "DW Español",
@@ -233,53 +345,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "\"La muerte es para todos, pero no para morir de esa manera\": BBC Mundo en San Vicente, una de las localidades de Ecuador más afectadas por el fenómeno de El Niño",
-   "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-30T13:26:31.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Al menos 16 muertos en un intercambio de ataques rusos y ucranios horas antes del inicio de la tregua",
-   "url": "https://elpais.com/internacional/2026-12-30/varios-muertos-en-un-intercambio-de-ataques-rusos-y-ucranios-horas-antes-del-inicio-de-la-tregua.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T13:05:42.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "La fiscalía de Alemania apunta a un feminicidio como posible causa del derrumbe de un edificio que dejó ocho muertos",
-   "url": "https://elpais.com/internacional/2026-12-30/la-fiscalia-de-alemania-apunta-a-un-feminicidio-como-posible-causa-del-derrumbe-de-un-edificio-que-dejo-ocho-muertos.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T13:00:48.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Una televisión cubana muestra cómo quedó el interior de uno de los edificios atacados por Estados Unidos",
-   "url": "https://elpais.com/internacional/2026-12-30/una-television-cubana-muestra-como-quedo-el-interior-de-uno-de-los-edificios-atacados-por-estados-unidos.html",
-   "medio": "El País",
-   "fecha": "2026-12-30T12:59:26.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Tasa de desocupación regional presentó un importante descenso con un 10,2%",
    "url": "https://diariotalca.cl/tasa-de-desocupacion-regional-presento-un-importante-descenso-con-un-102/",
    "medio": "Diario Talca",
    "fecha": "2026-12-30T12:29:14.000Z",
    "tema": "Maule"
-  },
-  {
-   "titulo": "Un hacker roba el código de dos modelos de inteligencia artificial de Google",
-   "url": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261230-un-hacker-roba-el-c%C3%B3digo-de-dos-modelos-de-inteligencia-artificial-de-google",
-   "medio": "France 24",
-   "fecha": "2026-12-30T12:26:07.000Z",
-   "tema": "Tecnología"
-  },
-  {
-   "titulo": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
-   "url": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-30T12:14:47.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Google confirma el robo de dos modelos de inteligencia artificial",
@@ -352,94 +422,10 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "China en nuevos patrullajes cerca de atolón disputado con Filipinas",
-   "url": "https://www.dw.com/es/china-en-nuevos-patrullajes-cerca-de-atol%C3%B3n-disputado-con-filipinas/a-80318108",
-   "medio": "DW Español",
-   "fecha": "2026-12-30T03:58:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Corea del Norte acusa a Estados Unidos de violar la soberanía de Cuba",
-   "url": "https://www.dw.com/es/corea-del-norte-acusa-a-estados-unidos-de-violar-la-soberan%C3%ADa-de-cuba/a-80318107",
-   "medio": "DW Español",
-   "fecha": "2026-12-30T03:42:00.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
    "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-30T03:14:55.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "EEUU tiene conversaciones extremadamente buenas con Cuba, según Trump",
-   "url": "https://www.dw.com/es/eeuu-tiene-conversaciones-extremadamente-buenas-con-cuba-seg%C3%BAn-trump/a-80317760",
-   "medio": "DW Español",
-   "fecha": "2026-12-30T02:09:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "¿Podrá EE. UU. imponer un tutelaje en Cuba como hizo en Venezuela?",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-podr%C3%A1-ee-uu-imponer-un-tutelaje-en-cuba-como-hizo-en-venezuela",
-   "medio": "France 24",
-   "fecha": "2026-12-30T01:46:09.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Habitantes de La Habana viven entre miedo e incertidumbre ante posibles nuevos ataques de EE. UU.",
-   "url": "https://www.france24.com/es/video/20261230-la-habana-vive-entre-el-miedo-y-la-incertidumbre-ante-posibles-nuevos-ataques-de-ee-uu",
-   "medio": "France 24",
-   "fecha": "2026-12-30T01:22:28.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "¿Por qué Cuba es un punto estratégico para el comercio marítimo mundial?",
-   "url": "https://www.france24.com/es/video/20261230-por-qu%C3%A9-cuba-es-un-punto-estrat%C3%A9gico-para-el-comercio-mar%C3%ADtimo-mundial",
-   "medio": "France 24",
-   "fecha": "2026-12-30T01:20:38.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Chile: miles protestan por derrames de residuos mineros en el río Mapocho",
-   "url": "https://www.france24.com/es/video/20261230-chile-miles-protestan-por-derrames-de-residuos-mineros-en-el-r%C3%ADo-mapocho",
-   "medio": "France 24",
-   "fecha": "2026-12-30T01:05:25.000Z",
-   "tema": "Chile"
-  },
-  {
-   "titulo": "Dos cazas F-16 se incendian tras chocar en aeropuerto de Arizona",
-   "url": "https://www.dw.com/es/dos-cazas-f-16-se-incendian-tras-chocar-en-aeropuerto-de-arizona/a-80317755",
-   "medio": "DW Español",
-   "fecha": "2026-12-30T00:58:00.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "España: el rey Felipe VI encarga a Feijóo formar Gobierno tras las elecciones",
-   "url": "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
-   "medio": "France 24",
-   "fecha": "2026-12-29T22:53:17.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN?",
-   "url": "https://www.france24.com/es/europa/20261229-por-qu%C3%A9-vladimir-putin-ha-reconocido-que-uno-de-sus-misiles-ha-cruzado-la-frontera-de-la-otan",
-   "medio": "France 24",
-   "fecha": "2026-12-29T22:39:14.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "El rey de España encarga al conservador Alberto Núñez Feijóo la formación de un nuevo Gobierno",
-   "url": "https://www.france24.com/es/europa/20261229-el-rey-de-espa%C3%B1a-encarga-al-conservador-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-la-formaci%C3%B3n-de-un-nuevo-gobierno",
-   "medio": "France 24",
-   "fecha": "2026-12-29T22:04:57.000Z",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Ataque de EE. UU. contra Cuba reabre debate sobre los poderes de guerra de Trump",
-   "url": "https://www.france24.com/es/video/20261229-ataque-de-ee-uu-contra-cuba-reabre-debate-sobre-los-poderes-de-guerra-de-trump",
-   "medio": "France 24",
-   "fecha": "2026-12-29T21:54:29.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
@@ -537,32 +523,18 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "3 posibles respuestas de Cuba al ataque de EE.UU.",
-   "url": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-29T10:57:18.000Z",
-   "tema": "Internacional"
+   "titulo": "Conaf y Seremi de Gobierno piden despejar viviendas ante alerta de incendios en el Maule",
+   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/28/conaf-y-seremi-de-gobierno-piden-despejar-viviendas-ante-alerta-de-incendios-en-el-maule/",
+   "medio": "VLN Radio",
+   "fecha": "2026-12-28T20:12:43.000Z",
+   "tema": "Maule"
   },
   {
-   "titulo": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
-   "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-28T22:58:02.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Más que döner: 65 años de gastronomía turca en Alemania",
-   "url": "https://www.dw.com/es/m%C3%A1s-que-d%C3%B6ner-65-a%C3%B1os-de-gastronom%C3%ADa-turca-en-alemania/a-80302204",
-   "medio": "DW Español",
-   "fecha": "2026-12-28T20:46:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Berlín pone en duda la legalidad del ataque de Trump contra Cuba",
-   "url": "https://www.dw.com/es/berl%C3%ADn-pone-en-duda-la-legalidad-del-ataque-de-trump-contra-cuba/a-80309521",
-   "medio": "DW Español",
-   "fecha": "2026-12-28T20:27:00.000Z",
-   "tema": "Internacional"
+   "titulo": "Seremi de Salud prohíbe el baño en playa San Pedro de Pelluhue por Fragata Portuguesa",
+   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/28/seremi-de-salud-prohibe-el-bano-en-playa-san-pedro-de-pelluhue-por-fragata-portuguesa/",
+   "medio": "VLN Radio",
+   "fecha": "2026-12-28T15:12:13.000Z",
+   "tema": "Maule"
   }
  ]
 }
