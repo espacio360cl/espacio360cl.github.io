@@ -1,6 +1,41 @@
 {
- "actualizado": "2027-01-01T12:21:15.890Z",
+ "actualizado": "2027-01-01T12:50:20.172Z",
  "noticias": [
+  {
+   "titulo": "Politico: líder opositora prepara un golpe definitivo contra Merz",
+   "url": "https://actualidad-rt.com/actualidad/645740-politico-weidel-prepara-golpe-definitivo",
+   "medio": "RT en Español",
+   "fecha": "2027-01-01T12:47:06.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Bruno Rodríguez por el aniversario de la Revolución: \"En la unidad está la fuerza para resistir\"",
+   "url": "https://actualidad-rt.com/actualidad/645744-bruno-rodriguez-aniversario-revolucion-unidad",
+   "medio": "RT en Español",
+   "fecha": "2027-01-01T12:46:48.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+   "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T12:41:23.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "\"Mucha foto en tu IA\": imagen de Año Nuevo de Petro desata burlas en redes",
+   "url": "https://actualidad-rt.com/viral/645742-mucha-foto-ia-petro-burlas-redes",
+   "medio": "RT en Español",
+   "fecha": "2027-01-01T12:39:26.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Varios ataques de Israel matan al menos a 15 gazatíes, entre ellos ocho miembros de una misma familia",
+   "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T12:26:48.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
   {
    "titulo": "\"Las pruebas son contundentes\": Kim Dotcom sobre la presencia de nazis en Ucrania",
    "url": "https://actualidad-rt.com/actualidad/645735-son-contundentes-kim-dotcom-evidencias",
@@ -30,45 +65,10 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Primer ministro de una Francia sumida en problemas teme que la próxima presidencia \"sea la peor\"",
-   "url": "https://actualidad-rt.com/actualidad/645723-primer-ministro-frances-teme-consecuencias",
-   "medio": "RT en Español",
-   "fecha": "2027-01-01T10:49:28.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Denuncian que Europa importa de manera descontrolada órganos que se extraen ilegalmente en Ucrania",
-   "url": "https://actualidad-rt.com/actualidad/645725-ucrania-tejido-humano-empresas-medicas-europa",
-   "medio": "RT en Español",
-   "fecha": "2027-01-01T10:30:45.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "De la Espriella ordena bombardeo contra objetivos \"narcoterroristas\" en pleno Año Nuevo",
-   "url": "https://actualidad-rt.com/actualidad/645734-espriella-ordena-bombardeo-objetivos-narcoterroristas",
-   "medio": "RT en Español",
-   "fecha": "2027-01-01T10:22:51.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
    "titulo": "El presidente taiwanés responde a Trump: “Taiwán es Taiwán y China es China”",
    "url": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html",
    "medio": "El País",
    "fecha": "2027-01-01T10:15:15.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Varios ataques de Israel matan al menos a 12 gazatíes, entre ellos siete miembros de una misma familia",
-   "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
-   "medio": "El País",
-   "fecha": "2027-01-01T10:13:51.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
-   "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
-   "medio": "El País",
-   "fecha": "2027-01-01T09:30:00.000Z",
    "tema": "Internacional"
   },
   {
@@ -188,13 +188,6 @@
    "url": "https://diariotalca.cl/carabineros-de-la-tenencia-centauro-talca-detuvo-a-traficante-con-cargamento-de-droga/",
    "medio": "Diario Talca",
    "fecha": "2027-01-01T09:00:16.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Presidente José Antonio Kast: “El año 2027 será el año del crecimiento y del empleo”",
-   "url": "https://diariotalca.cl/presidente-jose-antonio-kast-el-ano-2027-sera-el-ano-del-crecimiento-y-del-empleo/",
-   "medio": "Diario Talca",
-   "fecha": "2027-01-01T09:00:05.000Z",
    "tema": "Maule"
   },
   {
@@ -565,6 +558,13 @@
    "fecha": "2026-12-29T15:39:13.000Z",
    "tema": "Internacional",
    "video": true
+  },
+  {
+   "titulo": "Suspenden espectáculo de fuegos artificiales en Pelluhue y Curanipe por marejadas",
+   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/29/suspension-de-fuegos-artificiales-en-pelluhue-y-curanipe-por-marejadas/",
+   "medio": "VLN Radio",
+   "fecha": "2026-12-29T12:29:53.000Z",
+   "tema": "Maule"
   }
  ]
 }
