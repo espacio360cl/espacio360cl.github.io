@@ -385,5 +385,37 @@
     "url": "https://www.ajupress.com/view/20261229162026479"
    }
   ]
+ },
+ "ES": {
+  "titulo": "España: crece más que sus vecinos, pero con más freno en 2027",
+  "fecha": "2026-12-31",
+  "imagen": "madrid",
+  "resumen": "El Banco de España calcula que la economía creció 2,6 % en 2026 y espera 2,2 % para 2027. Es más que la zona euro, que avanzaría 1,4 % según el Banco Central Europeo. El turismo y el consumo empujan. El desempleo sigue sobre el 10 %.",
+  "sectores": [
+   {
+    "d": "Es uno de los motores del país, con una temporada que ya dura casi todo el año, según el medio digital Moncloa.com.",
+    "t": "Turismo"
+   },
+   {
+    "d": "Sigue dinámico. Lo ayuda el empleo, que habría crecido 2 % en 2026 y subiría 1,7 % en 2027, según las cifras del Banco de España que recoge Idealista.",
+    "t": "Consumo de las familias"
+   },
+   {
+    "d": "El Banco de España espera que esta inversión tome fuerza en 2027, porque han aumentado los permisos y las obras iniciadas.",
+    "t": "Construcción de viviendas"
+   }
+  ],
+  "ciencia": "El Banco de España ve en la inteligencia artificial una de las razones por las que las empresas invertirían más en 2027, según Idealista. Las notas consultadas no dan montos. El banco calcula que la productividad, es decir, cuánto se produce por cada persona o cada hora de trabajo, creció 0,6 % en 2026 y repetiría esa cifra en 2027. Es un avance pequeño.",
+  "riesgos": "El desempleo bajaría muy poco, de 10,2 % en 2026 a 10,1 % en 2027, según el Banco de España. La deuda pública es alta: equivale a 98,6 % de lo que produce el país en un año, y bajaría a 96,3 %. Los precios subieron 3,6 % en 2026 y aumentarían 3,1 % en 2027. Moncloa.com menciona otros peligros: una Europa que crece menos, créditos más caros y un nuevo golpe en el precio de la energía.",
+  "fuentes": [
+   {
+    "t": "Idealista, con información de Europa Press: previsiones del Banco de España (18 dic 2026)",
+    "url": "https://www.idealista.com/news/finanzas/economia/2026/12/18/929871-el-banco-de-espana-mantiene-las-previsiones-de-crecimiento-pero-empeora-las-del-paro-y"
+   },
+   {
+    "t": "Moncloa.com, medio digital privado: turismo, consumo e inmigración (20 dic 2026)",
+    "url": "https://www.moncloa.com/2026/12/20/banco-espana-previsiones-2026-2027-3490275"
+   }
+  ]
  }
 }

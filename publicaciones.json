@@ -1,5 +1,34 @@
 [
   {
+    "id": "arancel-cobre-estados-unidos-que-significa-chile",
+    "imagen": "cobre",
+    "cat": "Economía y comercio exterior",
+    "tambien": [
+      "Chile",
+      "Análisis internacional"
+    ],
+    "fecha": "2026-12-31",
+    "titulo": "Arancel de Estados Unidos al cobre: qué se anunció y qué significa para Chile",
+    "resumen": "Estados Unidos cobrará 15 % al cobre refinado que compre afuera desde el 1 de enero de 2027, y 30 % desde 2028. Chile es su principal proveedor. Qué se sabe, por qué subió el precio y qué falta por aclarar.",
+    "cuerpo": [
+      "Estados Unidos cobrará un arancel de 15 % al cobre refinado que llegue de otros países desde el 1 de enero de 2027. Un año después, el 1 de enero de 2028, subirá a 30 %. Lo informó la Casa Blanca, según una nota de Bloomberg publicada por el Diario Financiero. La medida también incluye las aleaciones de cobre. Un arancel es un impuesto que se paga al entrar un producto a un país.",
+      "La Casa Blanca dice que busca impulsar la producción dentro de Estados Unidos. PortalPortuario, con información de Reuters, explica que ese país importa cerca de la mitad del cobre que consume y que solo tiene dos fundiciones funcionando. El Diario Financiero recuerda que el plan venía de antes: en julio de 2025 ya se había recomendado cobrar 15 % en 2027 y 30 % en 2028.",
+      "Para Chile el tema es directo. Según PortalPortuario, de aquí sale el 46 % del cobre refinado que Estados Unidos compra afuera. Craig Lang, analista de la consultora CRU, espera que Chile y otros proveedores pidan quedar exentos. El Diario Financiero agrega que la norma permite suspender o cambiar el arancel a países con acuerdos comerciales con Estados Unidos, bajo ciertas condiciones. Todavía no está claro a quiénes se aplicará.",
+      "El precio reaccionó al alza. En Londres, el cobre subió hasta 9 % y llegó a 13.088 dólares la tonelada, antes de perder parte de lo ganado. En Nueva York subió hasta 18 %, según el Diario Financiero. ¿Por qué sube, si hay un nuevo impuesto? Los analistas citados creen que las empresas seguirán enviando cobre a Estados Unidos durante 2027, antes de que el cobro llegue a 30 %. Eso dejaría menos metal para el resto del mundo.",
+      "¿Qué significa todo esto? Esta parte es interpretación nuestra. Para Chile hay dos fuerzas que tiran en sentido contrario. Un precio más alto ayuda a las exportaciones. Pero un arancel puede encarecer el cobre chileno en uno de sus mercados y obligar a buscar otros compradores. Habrá que mirar si Chile consigue una exención y si el alza del precio se mantiene. Las dos notas que leímos no recogen todavía la posición del gobierno chileno ni la de Codelco."
+    ],
+    "fuentes": [
+      {
+        "t": "Diario Financiero, con información de Bloomberg: arancel de 15 % al cobre (31 dic 2026)",
+        "url": "https://www.df.cl/internacional/economia/trump-sacude-los-mercados-de-metales-con-un-arancel-del-15-al-cobre"
+      },
+      {
+        "t": "PortalPortuario, con información de Reuters: efecto en las exportaciones chilenas (31 dic 2026)",
+        "url": "https://portalportuario.cl/exportaciones-chilenas-de-cobre-refinado-se-verian-afectadas-por-imposicion-de-arancel-estadounidense-del-15"
+      }
+    ]
+  },
+  {
     "id": "monte-verde-puerto-montt-cuantos-anos-tiene",
     "imagen": "laboratorio",
     "cat": "Arqueología",
