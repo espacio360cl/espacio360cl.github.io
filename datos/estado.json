@@ -1,17 +1,17 @@
 {
- "revisado": "2026-12-31T12:23:16.590Z",
+ "revisado": "2027-01-01T12:21:15.896Z",
  "fuentes": [
-  {
-   "medio": "France 24",
-   "url": "https://www.france24.com/es/rss",
-   "ok": true,
-   "titulares": 24
-  },
   {
    "medio": "BBC News Mundo",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
    "ok": true,
    "titulares": 34
+  },
+  {
+   "medio": "France 24",
+   "url": "https://www.france24.com/es/rss",
+   "ok": true,
+   "titulares": 24
   },
   {
    "medio": "El País",
@@ -23,7 +23,7 @@
    "medio": "El País",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
    "ok": true,
-   "titulares": 42
+   "titulares": 41
   },
   {
    "medio": "El País",
@@ -38,20 +38,14 @@
    "titulares": 27
   },
   {
-   "medio": "El País",
-   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "medio": "DW Español",
+   "url": "https://rss.dw.com/xml/rss-sp-all",
    "ok": true,
-   "titulares": 112
+   "titulares": 16
   },
   {
    "medio": "Diario Talca",
    "url": "https://diariotalca.cl/feed/",
-   "ok": true,
-   "titulares": 10
-  },
-  {
-   "medio": "RT en Español",
-   "url": "https://actualidad-rt.com/feeds/all.rss",
    "ok": true,
    "titulares": 10
   },
@@ -62,10 +56,16 @@
    "titulares": 15
   },
   {
-   "medio": "DW Español",
-   "url": "https://rss.dw.com/xml/rss-sp-all",
+   "medio": "RT en Español",
+   "url": "https://actualidad-rt.com/feeds/all.rss",
    "ok": true,
-   "titulares": 13
+   "titulares": 10
+  },
+  {
+   "medio": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "ok": true,
+   "titulares": 104
   },
   {
    "medio": "VLN Radio",

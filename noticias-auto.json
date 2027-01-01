@@ -1,61 +1,447 @@
 {
- "actualizado": "2026-12-31T12:23:16.584Z",
+ "actualizado": "2027-01-01T12:21:15.890Z",
  "noticias": [
   {
-   "titulo": "VIDEOS: Cocodrilo ataca a joven por la espalda y la atrapa entre sus fauces",
-   "url": "https://actualidad-rt.com/viral/645583-videos-escalofriantes-cocodrilo-atrapa-fauces",
+   "titulo": "\"Las pruebas son contundentes\": Kim Dotcom sobre la presencia de nazis en Ucrania",
+   "url": "https://actualidad-rt.com/actualidad/645735-son-contundentes-kim-dotcom-evidencias",
    "medio": "RT en Español",
-   "fecha": "2026-12-31T12:12:08.000Z",
+   "fecha": "2027-01-01T11:39:36.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-   "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+   "titulo": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
+   "url": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html",
    "medio": "El País",
-   "fecha": "2026-12-31T12:06:15.000Z",
+   "fecha": "2027-01-01T11:36:53.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "De Beethoven a García Márquez: las grandes citas culturales de 2027",
+   "url": "https://www.dw.com/es/de-beethoven-a-garc%C3%ADa-m%C3%A1rquez-las-grandes-citas-culturales-de-2027/a-80330423",
+   "medio": "DW Español",
+   "fecha": "2027-01-01T11:21:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Ucrania acusa a Rusia de violar el alto al fuego más de 5.700 veces",
+   "url": "https://www.dw.com/es/ucrania-acusa-a-rusia-de-violar-el-alto-al-fuego-m%C3%A1s-de-5-700-veces/a-80330777",
+   "medio": "DW Español",
+   "fecha": "2027-01-01T11:09:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Primer ministro de una Francia sumida en problemas teme que la próxima presidencia \"sea la peor\"",
+   "url": "https://actualidad-rt.com/actualidad/645723-primer-ministro-frances-teme-consecuencias",
+   "medio": "RT en Español",
+   "fecha": "2027-01-01T10:49:28.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Denuncian que Europa importa de manera descontrolada órganos que se extraen ilegalmente en Ucrania",
+   "url": "https://actualidad-rt.com/actualidad/645725-ucrania-tejido-humano-empresas-medicas-europa",
+   "medio": "RT en Español",
+   "fecha": "2027-01-01T10:30:45.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "De la Espriella ordena bombardeo contra objetivos \"narcoterroristas\" en pleno Año Nuevo",
+   "url": "https://actualidad-rt.com/actualidad/645734-espriella-ordena-bombardeo-objetivos-narcoterroristas",
+   "medio": "RT en Español",
+   "fecha": "2027-01-01T10:22:51.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "El presidente taiwanés responde a Trump: “Taiwán es Taiwán y China es China”",
+   "url": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T10:15:15.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Varios ataques de Israel matan al menos a 12 gazatíes, entre ellos siete miembros de una misma familia",
+   "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T10:13:51.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+   "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "2026: el año “perro” que vivimos en Venezuela",
+   "url": "https://elpais.com/america/2027-01-01/2026-el-ano-perro-que-vivimos-en-venezuela.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "2026, un año mortal para la inmigración en Estados Unidos",
+   "url": "https://elpais.com/us/migracion/2027-01-01/2026-un-ano-mortal-para-la-inmigracion-en-estados-unidos.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El duro camino a casa de un inmigrante que eligió autodeportarse antes que ser enviado a un tercer país",
+   "url": "https://elpais.com/us/migracion/2027-01-01/el-duro-camino-a-casa-de-un-inmigrante-que-eligio-autodeportarse-antes-que-ser-enviado-a-un-tercer-pais.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T09:30:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Luis Araya, maestro sombrerero: “Ni los hermanos gemelos tienen la misma cabeza”",
+   "url": "https://elpais.com/chile/2027-01-01/luis-araya-maestro-sombrerero-ni-los-hermanos-gemelos-tienen-la-misma-cabeza.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T09:30:00.000Z",
+   "tema": "Chile"
+  },
+  {
+   "titulo": "Economía 2027: de parcial a nublado",
+   "url": "https://elpais.com/chile/2027-01-01/economia-2027-de-parcial-a-nublado.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T09:30:00.000Z",
    "tema": "Economía"
   },
   {
-   "titulo": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
-   "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+   "titulo": "Colombia llega a 2027 con otro presidente y los mismos problemas",
+   "url": "https://elpais.com/america-colombia/2027-01-01/colombia-llega-a-2027-con-otro-presidente-y-los-mismos-problemas.html",
    "medio": "El País",
-   "fecha": "2026-12-31T12:00:56.000Z",
+   "fecha": "2027-01-01T09:30:00.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Elecciones 2027, el “six-seven” en el que Morena y Sheinbaum se juegan el futuro",
+   "url": "https://elpais.com/mexico/2027-01-01/elecciones-2027-el-six-seven-en-el-que-morena-y-sheinbaum-se-juegan-el-futuro.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T09:30:00.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Menos dinero para parques, bomberos y salvavidas: la reforma fiscal que aprieta a las pequeñas ciudades de Florida",
+   "url": "https://elpais.com/us/2027-01-01/menos-dinero-para-parques-bomberos-y-salvavidas-la-reforma-fiscal-que-aprieta-a-las-pequenas-ciudades-de-florida.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T09:30:00.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "De los descartes de batata a un bioplástico que podría volver a la tierra",
+   "url": "https://elpais.com/america-futura/2027-01-01/de-los-descartes-de-batata-a-un-bioplastico-que-podria-volver-a-la-tierra.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T09:30:00.000Z",
+   "tema": "Ciencia"
+  },
+  {
+   "titulo": "Donald Trump cree que el régimen cubano \"se acabará yendo\"",
+   "url": "https://www.dw.com/es/donald-trump-cree-que-el-r%C3%A9gimen-cubano-se-acabar%C3%A1-yendo/a-80330261",
+   "medio": "DW Español",
+   "fecha": "2027-01-01T09:29:00.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+   "url": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o",
+   "medio": "BBC News Mundo",
+   "fecha": "2027-01-01T09:12:11.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Mes por mes: las 12 noticia que marcaron el 2026",
+   "url": "https://diariotalca.cl/mes-por-mes-las-12-noticia-que-marcaron-el-2026/",
+   "medio": "Diario Talca",
+   "fecha": "2027-01-01T09:05:36.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Lo bueno, lo malo y lo pendiente de 2026 en Talca y el Maule",
+   "url": "https://diariotalca.cl/lo-bueno-lo-malo-y-lo-pendiente-de-2026-en-talca-y-el-maule/",
+   "medio": "Diario Talca",
+   "fecha": "2027-01-01T09:05:12.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "REPORTAJE Talca 2026: un año de avances que fortalecen la calidad de vida de sus vecinos",
+   "url": "https://diariotalca.cl/reportaje-talca-2026-un-ano-de-avances-que-fortalecen-la-calidad-de-vida-de-sus-vecinos/",
+   "medio": "Diario Talca",
+   "fecha": "2027-01-01T09:00:44.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Teatro Regional del Maule cierra 2026 con más de 90 mil participantes",
+   "url": "https://diariotalca.cl/teatro-regional-del-maule-cierra-2026-con-mas-de-90-mil-participantes/",
+   "medio": "Diario Talca",
+   "fecha": "2027-01-01T09:00:23.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "COEVA Maule cerró 2026 con 30 proyectos aprobados y una inversión superior a US$ 851 millones",
+   "url": "https://diariotalca.cl/coeva-maule-cerro-2026-con-30-proyectos-aprobados-y-una-inversion-superior-a-us-851-millones/",
+   "medio": "Diario Talca",
+   "fecha": "2027-01-01T09:00:20.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Carabineros de la Tenencia Centauro Talca detuvo a traficante con cargamento de droga",
+   "url": "https://diariotalca.cl/carabineros-de-la-tenencia-centauro-talca-detuvo-a-traficante-con-cargamento-de-droga/",
+   "medio": "Diario Talca",
+   "fecha": "2027-01-01T09:00:16.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Presidente José Antonio Kast: “El año 2027 será el año del crecimiento y del empleo”",
+   "url": "https://diariotalca.cl/presidente-jose-antonio-kast-el-ano-2027-sera-el-ano-del-crecimiento-y-del-empleo/",
+   "medio": "Diario Talca",
+   "fecha": "2027-01-01T09:00:05.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Jenniffer González Colón, gobernadora de Puerto Rico: “Trump acaba de darle una luz de esperanza grande al pueblo cubano”",
+   "url": "https://elpais.com/us/2026-12-31/jenniffer-gonzalez-colon-gobernadora-de-puerto-rico-trump-acaba-de-darle-una-luz-de-esperanza-grande-al-pueblo-cubano.html",
+   "medio": "El País",
+   "fecha": "2027-01-01T08:57:53.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Pekín: habrá contramedidas por ley de EE.UU. que prohíbe autos chinos",
+   "url": "https://www.dw.com/es/pek%C3%ADn-habr%C3%A1-contramedidas-por-ley-de-ee-uu-que-proh%C3%ADbe-autos-chinos/a-80329979",
+   "medio": "DW Español",
+   "fecha": "2027-01-01T07:59:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Fuerte explosión de hoguera de Año Nuevo en Francia deja 20 heridos",
+   "url": "https://www.dw.com/es/fuerte-explosi%C3%B3n-de-hoguera-de-a%C3%B1o-nuevo-en-francia-deja-20-heridos/a-80329520",
+   "medio": "DW Español",
+   "fecha": "2027-01-01T04:32:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+   "url": "https://www.dw.com/es/el-mundo-recibe-el-2027-entre-la-esperanza-y-la-incertidumbre/a-80329088",
+   "medio": "DW Español",
+   "fecha": "2027-01-01T02:49:00.000Z",
    "tema": "Tecnología"
   },
   {
-   "titulo": "Irán advierte a Trump de que está “más preparado que nunca” para la guerra",
-   "url": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T11:58:28.000Z",
+   "titulo": "Informe desde Río de Janeiro: todo preparado para recibir el Año Nuevo en Copacabana",
+   "url": "https://www.france24.com/es/video/20270101-informe-desde-r%C3%ADo-de-janeiro-todo-preparado-para-recibir-el-a%C3%B1o-nuevo-en-copacabana",
+   "medio": "France 24",
+   "fecha": "2027-01-01T01:33:37.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Once turistas quedan atrapados tras derrumbe en una cueva en Rusia",
-   "url": "https://actualidad-rt.com/actualidad/645580-once-turistas-quedan-atrapados-derrumbe",
-   "medio": "RT en Español",
-   "fecha": "2026-12-31T11:55:04.000Z",
+   "titulo": "Israel: Netanyahu sigue sin desalojar un departamento financiado por el estado",
+   "url": "https://www.france24.com/es/video/20270101-israel-netanyahu-sigue-sin-desalojar-un-departamento-financiado-por-el-estado",
+   "medio": "France 24",
+   "fecha": "2027-01-01T01:32:08.000Z",
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Camboya detiene a un ciudadano norcoreano acusado de robar 1.100 millones en criptomonedas",
-   "url": "https://elpais.com/internacional/2026-12-31/camboya-detiene-a-un-ciudadano-norcoreano-acusado-de-robar-1100-millones-en-criptomonedas.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T11:50:36.000Z",
+   "titulo": "¿Es posible un diálogo entre Cuba y EE. UU.? Díaz-Canel abre la puerta a negociar",
+   "url": "https://www.france24.com/es/video/20270101-es-posible-un-di%C3%A1logo-entre-cuba-y-ee-uu-d%C3%ADaz-canel-abre-la-puerta-a-negociar",
+   "medio": "France 24",
+   "fecha": "2027-01-01T01:28:15.000Z",
    "tema": "Internacional"
   },
   {
-   "titulo": "Díaz-Canel felicita al \"mil veces heroico pueblo de Cuba\" con motivo del año nuevo",
-   "url": "https://actualidad-rt.com/actualidad/645584-diaz-canel-felicitar-mil-veces-cuba",
-   "medio": "RT en Español",
-   "fecha": "2026-12-31T11:46:17.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Trump anuncia arancel del 15% a las importaciones de cobre",
-   "url": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952",
+   "titulo": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba",
+   "url": "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006",
    "medio": "DW Español",
-   "fecha": "2026-12-31T11:41:00.000Z",
+   "fecha": "2027-01-01T01:22:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Inteligencia israelí y llamado a la resistencia: en vísperas del aniversario de la Revolución, Cuba sigue revuelta",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-inteligencia-israel%C3%AD-y-llamado-a-la-resistencia-en-v%C3%ADsperas-del-aniversario-de-la-revoluci%C3%B3n-cuba-sigue-revuelta",
+   "medio": "France 24",
+   "fecha": "2026-12-31T23:58:39.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
+   "url": "https://www.dw.com/es/ee-uu-subir%C3%A1-a-35-aranceles-adicionales-a-autom%C3%B3viles-de-canad%C3%A1/a-80328728",
+   "medio": "DW Español",
+   "fecha": "2026-12-31T23:45:00.000Z",
    "tema": "Economía"
+  },
+  {
+   "titulo": "Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones",
+   "url": "https://www.france24.com/es/video/20261231-informe-desde-guayaquil-ecuador-declara-emergencia-en-manab%C3%AD-por-inundaciones",
+   "medio": "France 24",
+   "fecha": "2026-12-31T23:42:42.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Exiliados cubanos en Miami manifiestan incertidumbre tras ataques de EE. UU.",
+   "url": "https://www.france24.com/es/video/20261231-exiliados-cubanos-en-miami-manifiestan-incertidumbre-tras-ataques-de-ee-uu",
+   "medio": "France 24",
+   "fecha": "2026-12-31T23:41:47.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
+   "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-31T23:32:27.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "¿Por qué todo se ve igual?: la estética de la IA invade el espacio público",
+   "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261231-por-qu%C3%A9-todo-se-ve-igual-la-est%C3%A9tica-de-la-ia-invade-el-espacio-p%C3%BAblico",
+   "medio": "France 24",
+   "fecha": "2026-12-31T22:44:06.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Alemania celebra la llegada del Año Nuevo 2027",
+   "url": "https://www.dw.com/es/alemania-celebra-la-llegada-del-a%C3%B1o-nuevo-2027/a-80328337",
+   "medio": "DW Español",
+   "fecha": "2026-12-31T22:05:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "🎸 ¿Estamos viviendo la mejor temporada del rock chileno en el siglo XXI?",
+   "url": "https://www.youtube.com/shorts/-LvJpw5uOi0",
+   "medio": "Sonar FM",
+   "fecha": "2026-12-31T21:41:54.000Z",
+   "tema": "Chile",
+   "video": true
+  },
+  {
+   "titulo": "Llaman a prevenir accidentes en celebración de Año Nuevo e inicio de vacaciones",
+   "url": "https://diariotalca.cl/llaman-a-prevenir-accidentes-en-celebracion-de-ano-nuevo-e-inicio-de-vacaciones/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-31T21:35:42.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "El origen de las tradiciones de Año Nuevo en Chile y el mundo",
+   "url": "https://diariotalca.cl/el-origen-de-las-tradiciones-de-ano-nuevo-en-chile-y-el-mundo/",
+   "medio": "Diario Talca",
+   "fecha": "2026-12-31T21:31:09.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
+   "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-31T21:27:31.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?",
+   "url": "https://www.france24.com/es/video/20261231-qu%C3%A9-le-espera-a-cuba-en-2027-ante-la-pol%C3%ADtica-de-m%C3%A1xima-presi%C3%B3n-de-donald-trump",
+   "medio": "France 24",
+   "fecha": "2026-12-31T21:10:14.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "António Guterres se despide de la ONU: logros, críticas y conflictos que marcaron su gestión",
+   "url": "https://www.france24.com/es/video/20261231-ant%C3%B3nio-guterres-se-despide-de-la-onu-logros-cr%C3%ADticas-y-conflictos-que-marcaron-su-gesti%C3%B3n",
+   "medio": "France 24",
+   "fecha": "2026-12-31T21:08:48.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Ucrania y Rusia intercambian 700 prisioneros en medio de una frágil tregua de Año Nuevo",
+   "url": "https://www.france24.com/es/video/20261231-ucrania-y-rusia-intercambian-700-prisioneros-en-medio-de-una-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo",
+   "medio": "France 24",
+   "fecha": "2026-12-31T21:06:29.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "Elecciones a la vista, balance de sus mandatos: lo que hay que recordar de los últimos deseos de Macron",
+   "url": "https://www.france24.com/es/europa/20261231-elecciones-a-la-vista-balance-de-sus-mandatos-lo-que-hay-que-recordar-de-los-%C3%BAltimos-deseos-de-macron",
+   "medio": "France 24",
+   "fecha": "2026-12-31T20:44:04.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "🔴 En directo: Emmanuel Macron pronuncia su último discurso de Año Nuevo como presidente de Francia",
+   "url": "https://www.france24.com/es/francia/20261231-en-directo-emmanuel-macron-se-prepara-para-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo-como-presidente-de-francia",
+   "medio": "France 24",
+   "fecha": "2026-12-31T19:00:50.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Emmanuel Macron pronunciará su último discurso de Año Nuevo",
+   "url": "https://www.france24.com/es/video/20261231-emmanuel-macron-pronunciar%C3%A1-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo",
+   "medio": "France 24",
+   "fecha": "2026-12-31T18:59:11.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Irán dice estar \"más preparado que nunca\" ante la posibilidad de que EE. UU. reanude sus ataques",
+   "url": "https://www.france24.com/es/medio-oriente/20261231-ir%C3%A1n-dice-estar-m%C3%A1s-preparado-que-nunca-ante-la-posibilidad-de-que-ee-uu-reanude-sus-ataques",
+   "medio": "France 24",
+   "fecha": "2026-12-31T18:42:11.000Z",
+   "tema": "Geopolítica y conflictos"
+  },
+  {
+   "titulo": "​​​​​​​Guterres se despide de la ONU sin hacerse muchas \"ilusiones\"",
+   "url": "https://www.dw.com/es/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bguterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681",
+   "medio": "DW Español",
+   "fecha": "2026-12-31T18:27:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
+   "url": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-31T17:59:52.000Z",
+   "tema": "Medio ambiente"
+  },
+  {
+   "titulo": "\"Alemania se mantiene unida\", dice Merz en su discurso de Año Nuevo",
+   "url": "https://www.dw.com/es/alemania-se-mantiene-unida-dice-merz-en-su-discurso-de-a%C3%B1o-nuevo/a-80327174",
+   "medio": "DW Español",
+   "fecha": "2026-12-31T17:25:00.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "Evacuada la catedral de Estrasburgo por una falsa alarma yihadista",
+   "url": "https://www.dw.com/es/evacuada-la-catedral-de-estrasburgo-por-una-falsa-alarma-yihadista/a-80327486",
+   "medio": "DW Español",
+   "fecha": "2026-12-31T16:58:00.000Z",
+   "tema": "Política"
+  },
+  {
+   "titulo": "¿Está África en condiciones de fabricar sus propios robots humanoides?",
+   "url": "https://www.dw.com/es/%C2%BFest%C3%A1-%C3%A1frica-en-condiciones-de-fabricar-sus-propios-robots-humanoides/a-80324201",
+   "medio": "DW Español",
+   "fecha": "2026-12-31T16:27:00.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
+   "url": "https://www.bbc.com/mundo/articles/c6d914vv78dyo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-31T16:18:13.000Z",
+   "tema": "Internacional"
+  },
+  {
+   "titulo": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
+   "url": "https://www.bbc.com/mundo/articles/cm700zjyz64wo",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-31T14:38:28.000Z",
+   "tema": "Tecnología"
+  },
+  {
+   "titulo": "Ministro del Trabajo adelanta reforma al Sence, ajustes a subsidios y mesa agrícola",
+   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/31/ministro-del-trabajo-adelanta-reforma-al-sence-ajustes-a-subsidios-y-mesa-agricola/",
+   "medio": "VLN Radio",
+   "fecha": "2026-12-31T14:11:02.000Z",
+   "tema": "Maule"
+  },
+  {
+   "titulo": "Escucha BBC Mundo | Los consejos de una neurocientífica para \"deshabituar\" el cerebro y evitar situaciones dañinas",
+   "url": "https://www.bbc.com/mundo/watch/cr5yyjyd31w3o",
+   "medio": "BBC News Mundo",
+   "fecha": "2026-12-31T12:50:46.000Z",
+   "tema": "Ciencia"
   },
   {
    "titulo": "Cómo funciona la química que da color a los fuegos artificiales",
@@ -65,118 +451,6 @@
    "tema": "Ciencia"
   },
   {
-   "titulo": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
-   "url": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T11:09:22.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "La verdad sobre los propósitos de Año Nuevo: la ciencia hace un hallazgo inesperado",
-   "url": "https://actualidad-rt.com/actualidad/645573-verdad-propositos-ano-nuevo-ciencia",
-   "medio": "RT en Español",
-   "fecha": "2026-12-31T11:01:38.000Z",
-   "tema": "Ciencia"
-  },
-  {
-   "titulo": "¿Por qué los rusos tienen hasta 12 días de vacaciones por Año Nuevo?",
-   "url": "https://actualidad-rt.com/a-fondo/645574-rusos-dias-vacaciones-navidad-ano-nuevo",
-   "medio": "RT en Español",
-   "fecha": "2026-12-31T11:00:50.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Uvas, maletas y baldazos de agua: los curiosos rituales latinoamericanos para recibir el año nuevo",
-   "url": "https://actualidad-rt.com/a-fondo/645299-uvas-maletas-baldazos-agua-tradiciones-latinoamerica",
-   "medio": "RT en Español",
-   "fecha": "2026-12-31T10:51:51.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Irán informa que 13 barcos impactaron minas en el estrecho de Ormuz",
-   "url": "https://www.dw.com/es/ir%C3%A1n-informa-que-13-barcos-impactaron-minas-en-el-estrecho-de-ormuz/a-80324161",
-   "medio": "DW Español",
-   "fecha": "2026-12-31T10:51:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Irán da un nuevo paso para contrarrestar las sanciones petroleras",
-   "url": "https://actualidad-rt.com/actualidad/645569-iran-da-nuevo-paso-contrarrestar-sanciones",
-   "medio": "RT en Español",
-   "fecha": "2026-12-31T10:50:31.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
-   "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T10:45:05.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Autoridades indias temen unos 60 muertos tras avalancha en Cachemira",
-   "url": "https://www.dw.com/es/autoridades-indias-temen-unos-60-muertos-tras-avalancha-en-cachemira/a-80324350",
-   "medio": "DW Español",
-   "fecha": "2026-12-31T09:59:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "La primera ministra de Japón alerta de mensajes “fraudulentos” mandados en su nombre a gobiernos extranjeros",
-   "url": "https://elpais.com/internacional/2026-12-31/la-primera-ministra-de-japon-alerta-de-mensajes-fraudulentos-mandados-en-su-nombre-a-gobiernos-extranjeros.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T09:52:31.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Diez cubanos, diez miradas sobre el ataque: “¿Entran los Estados Unidos o continúan los dictadores en el poder?”",
-   "url": "https://elpais.com/us/2026-12-31/diez-cubanos-diez-miradas-sobre-el-ataque-entran-los-estados-unidos-o-continuan-los-dictadores-en-el-poder.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El ataque de Estados Unidos a Cuba provoca la última escaramuza política de 2026 en México",
-   "url": "https://elpais.com/mexico/2026-12-31/el-ataque-de-estados-unidos-a-cuba-provoca-la-ultima-escaramuza-politica-de-2026-en-mexico.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "La guerra contra el ELN da una entrada a De la Espriella para apoyar una intervención de Washington en Cuba",
-   "url": "https://elpais.com/america-colombia/2026-12-31/la-guerra-contra-el-eln-da-una-entrada-a-de-la-espriella-para-apoyar-una-intervencion-de-washington-en-cuba.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T09:30:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Jenniffer González Colón, gobernadora de Puerto Rico: “Trump acaba de darle una luz de esperanza grande al pueblo cubano”",
-   "url": "https://elpais.com/us/2026-12-31/jenniffer-gonzalez-colon-gobernadora-de-puerto-rico-trump-acaba-de-darle-una-luz-de-esperanza-grande-al-pueblo-cubano.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "La agresión de Trump contra Cuba",
-   "url": "https://elpais.com/america-colombia/2026-12-31/la-agresion-de-trump-contra-cuba.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "América Latina y Estados Unidos: más allá de la indiferencia y la intervención",
-   "url": "https://elpais.com/america/2026-12-31/america-latina-y-estados-unidos-mas-alla-de-la-indiferencia-y-la-intervencion.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T09:30:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Contaminación en el Mapocho: “Esta situación ha afectado la reputación y la confianza en la minería chilena”",
-   "url": "https://elpais.com/chile/2026-12-31/contaminacion-en-el-mapocho-esta-situacion-ha-afectado-la-reputacion-y-la-confianza-en-la-mineria-chilena.html",
-   "medio": "El País",
-   "fecha": "2026-12-31T09:30:00.000Z",
-   "tema": "Chile"
-  },
-  {
    "titulo": "Cuerpo de Bomberos de Talca activó Fase 2 Monitoreo de la Fuerza de Tarea Forestal ante riesgo de incendios",
    "url": "https://diariotalca.cl/cuerpo-de-bomberos-de-talca-activo-fase-2-monitoreo-de-la-fuerza-de-tarea-forestal-ante-riesgo-de-incendios/",
    "medio": "Diario Talca",
@@ -184,137 +458,11 @@
    "tema": "Maule"
   },
   {
-   "titulo": "Municipalidad de Talca convoca a tres celebraciones gratuitas de Año Nuevo para recibir el 2027",
-   "url": "https://diariotalca.cl/municipalidad-de-talca-convoca-a-tres-celebraciones-gratuitas-de-ano-nuevo-para-recibir-el-2027/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-31T09:15:01.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Cena de Año Nuevo: tres propuestas de menú para celebrar sin gastar de más y enfrentar las altas temperaturas",
-   "url": "https://diariotalca.cl/cena-de-ano-nuevo-tres-propuestas-de-menu-para-celebrar-sin-gastar-de-mas-y-enfrentar-las-altas-temperaturas/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-31T09:10:40.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "San Clemente cierra el 2026 con históricos avances, importantes inversiones y una gestión comprometida con sus comunidades",
-   "url": "https://diariotalca.cl/san-clemente-cierra-el-2026-con-historicos-avances-importantes-inversiones-y-una-gestion-comprometida-con-sus-comunidades/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-31T09:10:12.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Más de 600 detenidos y 63 vehículos recuperados fue el balance anual de la Tenencia Centauro Talca",
-   "url": "https://diariotalca.cl/mas-de-600-detenidos-y-63-vehiculos-recuperados-fue-el-balance-anual-de-la-tenencia-centauro-talca/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-31T09:05:31.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "LOS AVANCES QUE NOS IMPULSAN Y LOS DESAFÍOS QUE NOS ESPERAN EN 2027 por Hans Heyer",
-   "url": "https://diariotalca.cl/los-avances-que-nos-impulsan-y-los-desafios-que-nos-esperan-en-2027-por-hans-heyer/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-31T09:00:54.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "En prisión preventiva queda imputado por homicidio frustrado en Talca",
-   "url": "https://diariotalca.cl/en-prision-preventiva-queda-imputado-por-homicidio-frustrado-en-talca/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-31T09:00:49.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "LA INFRAESTRUCTURA QUE NECESITA LA MINERÍA EN LA PRÓXIMA DÉCADA por Reinaldo Salazar",
-   "url": "https://diariotalca.cl/la-infraestructura-que-necesita-la-mineria-en-la-proxima-decada-por-reinaldo-salazar/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-31T09:00:44.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Gobierno amplía plazo para que adultos mayores postulen a la exención de contribuciones",
-   "url": "https://diariotalca.cl/gobierno-amplia-plazo-para-que-adultos-mayores-postulen-a-la-exencion-de-contribuciones/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-31T09:00:39.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Destacan que exusuario Teletón Luis Flores da nombre al nuevo polideportivo de Yerbas Buenas",
-   "url": "https://diariotalca.cl/destacan-que-exusuario-teleton-luis-flores-da-nombre-al-nuevo-polideportivo-de-yerbas-buenas/",
-   "medio": "Diario Talca",
-   "fecha": "2026-12-31T09:00:38.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Cómo Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
+   "titulo": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
    "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-31T04:58:00.000Z",
    "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Ley que restringe vehículos chinos en EE.UU. es firmada por Trump",
-   "url": "https://www.dw.com/es/ley-que-restringe-veh%C3%ADculos-chinos-en-ee-uu-es-firmada-por-trump/a-80323570",
-   "medio": "DW Español",
-   "fecha": "2026-12-31T04:29:00.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Trump sopesa lanzar nuevos ataques contra Irán, según medios de EE.UU.",
-   "url": "https://www.dw.com/es/trump-sopesa-lanzar-nuevos-ataques-contra-ir%C3%A1n-seg%C3%BAn-medios-de-ee-uu/a-80323561",
-   "medio": "DW Español",
-   "fecha": "2026-12-31T03:48:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Xi dice a Putin que se mantendrán los \"intercambios cercanos\" en 2027",
-   "url": "https://www.dw.com/es/xi-dice-a-putin-que-se-mantendr%C3%A1n-los-intercambios-cercanos-en-2027/a-80323554",
-   "medio": "DW Español",
-   "fecha": "2026-12-31T03:22:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Tensión entre Cuba y EE. UU.: Díaz-Canel advierte que no se rendirán ante Trump",
-   "url": "https://www.france24.com/es/video/20261231-tensi%C3%B3n-entre-cuba-y-ee-uu-d%C3%ADaz-canel-advierte-que-no-se-rendir%C3%A1n-ante-trump",
-   "medio": "France 24",
-   "fecha": "2026-12-31T01:28:45.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Informe desde Járkiv: entra en vigor la tregua entre Rusia y Ucrania",
-   "url": "https://www.france24.com/es/video/20261231-informe-desde-j%C3%A1rkiv-entra-en-vigor-la-tregua-entre-rusia-y-ucrania",
-   "medio": "France 24",
-   "fecha": "2026-12-31T01:26:39.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Informe desde Río de Janeiro: Supremo rechaza reducir condena de Jair Bolsonaro",
-   "url": "https://www.france24.com/es/video/20261231-informe-desde-r%C3%ADo-de-janeiro-supremo-rechaza-reducir-condena-de-jair-bolsonaro",
-   "medio": "France 24",
-   "fecha": "2026-12-31T01:25:56.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Cuba detiene y acosa a disidentes tras el ataque de EE. UU., según grupos de derechos humanos",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-cuba-detiene-y-acosa-a-disidentes-tras-el-ataque-de-ee-uu-seg%C3%BAn-grupos-de-derechos-humanos",
-   "medio": "France 24",
-   "fecha": "2026-12-31T01:23:46.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "90 vidas apagadas cada semana: más de 4.000 migrantes murieron en el mar en 2026, según ACNUR",
-   "url": "https://www.france24.com/es/europa/20261231-90-vidas-apagadas-cada-semana-m%C3%A1s-de-4-000-migrantes-murieron-en-el-mar-en-2026-seg%C3%BAn-acnur",
-   "medio": "France 24",
-   "fecha": "2026-12-31T01:01:50.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Fin de año en Río de Janeiro, la noche en que Brasil le pide deseos al mar",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-fin-de-a%C3%B1o-en-r%C3%ADo-de-janeiro-la-noche-en-que-brasil-le-pide-deseos-al-mar",
-   "medio": "France 24",
-   "fecha": "2026-12-31T00:43:22.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses",
@@ -331,20 +479,6 @@
    "tema": "Internacional"
   },
   {
-   "titulo": "Comienza tregua entre Rusia y Ucrania marcada por ataques previos",
-   "url": "https://www.dw.com/es/comienza-tregua-entre-rusia-y-ucrania-marcada-por-ataques-previos/a-80323505",
-   "medio": "DW Español",
-   "fecha": "2026-12-30T22:46:00.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "¿Podrá EE. UU. imponer un tutelaje en Cuba como hizo en Venezuela?",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-podr%C3%A1-ee-uu-imponer-un-tutelaje-en-cuba-como-hizo-en-venezuela",
-   "medio": "France 24",
-   "fecha": "2026-12-30T22:19:28.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
    "url": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o",
    "medio": "BBC News Mundo",
@@ -352,60 +486,11 @@
    "tema": "Geopolítica y conflictos"
   },
   {
-   "titulo": "Irak, 20 años después de la ejecución de Saddam Hussein: ¿qué ha cambiado?",
-   "url": "https://www.france24.com/es/video/20261230-irak-20-a%C3%B1os-despu%C3%A9s-de-la-ejecuci%C3%B3n-de-saddam-hussein-qu%C3%A9-ha-cambiado",
-   "medio": "France 24",
-   "fecha": "2026-12-30T21:07:04.000Z",
-   "tema": "Economía"
-  },
-  {
-   "titulo": "Israel debate nuevos asentamientos en Cisjordania pese al cambio de Gobierno",
-   "url": "https://www.france24.com/es/video/20261230-israel-debate-nuevos-asentamientos-en-cisjordania-pese-al-cambio-de-gobierno",
-   "medio": "France 24",
-   "fecha": "2026-12-30T21:04:07.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Rusia y Ucrania esperan con incertidumbre la tregua de Año Nuevo",
-   "url": "https://www.france24.com/es/video/20261230-rusia-y-ucrania-esperan-el-alto-el-fuego-de-a%C3%B1o-nuevo-entre-la-esperanza-y-el-escepticismo",
-   "medio": "France 24",
-   "fecha": "2026-12-30T21:01:58.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Cuba frente a Trump: el poder de los Castro y los intereses estratégicos en la isla",
-   "url": "https://www.france24.com/es/video/20261230-cuba-frente-a-trump-el-poder-de-los-castro-y-los-intereses-estrat%C3%A9gicos-en-la-isla",
-   "medio": "France 24",
-   "fecha": "2026-12-30T20:59:22.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
-   "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-30T20:53:34.000Z",
-   "tema": "Internacional"
-  },
-  {
    "titulo": "Un ejecutivo de la empresa propietaria de Gucci se disculpa por decir que \"ordeñan\" como vacas a sus ricos clientes",
    "url": "https://www.bbc.com/mundo/articles/cw244q57l40vo",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-30T20:11:28.000Z",
    "tema": "Economía"
-  },
-  {
-   "titulo": "Una década turbulenta y un mundo cada vez más dividido empañan el legado de Guterres en la ONU",
-   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261230-una-d%C3%A9cada-turbulenta-y-un-mundo-cada-vez-m%C3%A1s-dividido-empa%C3%B1an-el-legado-de-guterres-en-la-onu",
-   "medio": "France 24",
-   "fecha": "2026-12-30T19:51:56.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El Supremo de Brasil decide mantener la pena de 27 años por golpismo para Bolsonaro",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-el-supremo-de-brasil-decide-mantener-la-pena-de-27-a%C3%B1os-por-golpismo-para-bolsonaro",
-   "medio": "France 24",
-   "fecha": "2026-12-30T19:30:18.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Rock Chileno 2026: ¿El Mejor Año del Siglo XXI? | Mesa Sonar",
@@ -423,20 +508,6 @@
    "tema": "Economía"
   },
   {
-   "titulo": "Perú: habitantes de los Andes demandan a un gigante eléctrico por el deshielo de los glaciares",
-   "url": "https://www.france24.com/es/video/20261230-per%C3%BA-habitantes-de-los-andes-demandan-a-un-gigante-el%C3%A9ctrico-por-el-deshielo-de-los-glaciares",
-   "medio": "France 24",
-   "fecha": "2026-12-30T18:08:08.000Z",
-   "tema": "Medio ambiente"
-  },
-  {
-   "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
-   "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-30T17:30:49.000Z",
-   "tema": "Chile"
-  },
-  {
    "titulo": "Nuevos trenes del ramal Talca–Constitución entrarían en servicio en cinco meses tras incidentes de 2026",
    "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/30/nuevos-trenes-del-ramal-talca-constitucion-entrarian-en-servicio-en-cinco-meses-tras-incidentes-de-2026/",
    "medio": "VLN Radio",
@@ -448,34 +519,6 @@
    "url": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o",
    "medio": "BBC News Mundo",
    "fecha": "2026-12-30T04:58:22.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
-   "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-30T03:14:55.000Z",
-   "tema": "Geopolítica y conflictos"
-  },
-  {
-   "titulo": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-   "url": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-29T21:48:51.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-   "url": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-29T21:44:30.000Z",
-   "tema": "Internacional"
-  },
-  {
-   "titulo": "Los momentos más tensos de la turbulenta relación entre EE.UU. y Cuba",
-   "url": "https://www.bbc.com/mundo/articles/cm3vvwz6v4wpo",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-29T17:35:22.000Z",
    "tema": "Internacional"
   },
   {
@@ -492,13 +535,6 @@
    "medio": "VLN Radio",
    "fecha": "2026-12-29T16:49:28.000Z",
    "tema": "Maule"
-  },
-  {
-   "titulo": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
-   "url": "https://www.bbc.com/mundo/articles/cmd99274dw1go",
-   "medio": "BBC News Mundo",
-   "fecha": "2026-12-29T16:46:53.000Z",
-   "tema": "Internacional"
   },
   {
    "titulo": "Senapred declara alerta temprana preventiva por calor extremo y riesgo de incendios en el Maule",
@@ -528,35 +564,6 @@
    "medio": "Sonar FM",
    "fecha": "2026-12-29T15:39:13.000Z",
    "tema": "Internacional",
-   "video": true
-  },
-  {
-   "titulo": "Suspenden espectáculo de fuegos artificiales en Pelluhue y Curanipe por marejadas",
-   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/29/suspension-de-fuegos-artificiales-en-pelluhue-y-curanipe-por-marejadas/",
-   "medio": "VLN Radio",
-   "fecha": "2026-12-29T12:29:53.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Conaf y Seremi de Gobierno piden despejar viviendas ante alerta de incendios en el Maule",
-   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/28/conaf-y-seremi-de-gobierno-piden-despejar-viviendas-ante-alerta-de-incendios-en-el-maule/",
-   "medio": "VLN Radio",
-   "fecha": "2026-12-28T20:12:43.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Seremi de Salud prohíbe el baño en playa San Pedro de Pelluhue por Fragata Portuguesa",
-   "url": "https://www.vlnradio.cl/noticias/nacional/region-del-maule/2026/12/28/seremi-de-salud-prohibe-el-bano-en-playa-san-pedro-de-pelluhue-por-fragata-portuguesa/",
-   "medio": "VLN Radio",
-   "fecha": "2026-12-28T15:12:13.000Z",
-   "tema": "Maule"
-  },
-  {
-   "titulo": "Origen del Viejito Pascuero: ¿Cómo se celebraba antes la Navidad en Chile? | Sonar Informativo",
-   "url": "https://www.youtube.com/watch?v=8Eji0lCRKWs",
-   "medio": "Sonar FM",
-   "fecha": "2026-12-28T13:55:10.000Z",
-   "tema": "Chile",
    "video": true
   }
  ]
