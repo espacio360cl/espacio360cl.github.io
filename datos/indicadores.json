@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T12:50:21.559Z",
+ "actualizado": "2027-01-02T12:09:58.264Z",
  "indicadores": [
   {
    "grupo": "Monedas y reajustes",
@@ -146,11 +146,10 @@
    "nombre": "UF",
    "unidad": "pesos",
    "fuente": "Banco Central",
-   "ultimo_valor": 41686.55,
-   "valor_texto": "41.686,55",
-   "ultimo_periodo": "1 de enero de 2027",
+   "ultimo_valor": 41694.59,
+   "valor_texto": "41.694,59",
+   "ultimo_periodo": "2 de enero de 2027",
    "forma": [
-    41501.94,
     41509.95,
     41517.96,
     41525.97,
@@ -173,7 +172,8 @@
     41662.42,
     41670.46,
     41678.5,
-    41686.55
+    41686.55,
+    41694.59
    ]
   },
   {
